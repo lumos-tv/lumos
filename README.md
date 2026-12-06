@@ -8,11 +8,11 @@
 
 ### A fast, cinematic, privacy-respecting home screen for Android TV & Google TV.
 
-[![Latest Release](https://img.shields.io/github/v/release/exeramosm/lumos-tv-releases?style=for-the-badge&color=f5cf76&labelColor=14161d&logo=android)](https://github.com/exeramosm/lumos-tv-releases/releases/latest)
-[![Android TV 9+](https://img.shields.io/badge/Android%20TV-9.0%2B-14161d?style=for-the-badge&logo=android&logoColor=f5cf76)](https://github.com/exeramosm/lumos-tv-releases/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/lumos-tv/lumos?style=for-the-badge&color=f5cf76&labelColor=14161d&logo=android)](https://github.com/lumos-tv/lumos/releases/latest)
+[![Android TV 9+](https://img.shields.io/badge/Android%20TV-9.0%2B-14161d?style=for-the-badge&logo=android&logoColor=f5cf76)](https://github.com/lumos-tv/lumos/releases/latest)
 [![Zero Telemetry](https://img.shields.io/badge/Telemetry-Zero-14161d?style=for-the-badge&labelColor=14161d&color=81c995)](PRIVACY.md)
 
-[Website](https://exeramosm.github.io/lumos-tv-releases/) · [Download Latest APK](https://github.com/exeramosm/lumos-tv-releases/releases/latest) · [Privacy Policy](PRIVACY.md) · [FAQ](#frequently-asked-questions)
+[Website](https://lumos-tv.github.io/lumos/) · [Download Latest APK](https://github.com/lumos-tv/lumos/releases/latest) · [Privacy Policy](PRIVACY.md) · [FAQ](#frequently-asked-questions)
 
 </div>
 
@@ -61,7 +61,7 @@ Connect **Stremio**, **Trakt**, or **Simkl** in seconds using a QR code from you
 
 ## Getting Started
 
-1. Download the latest `lumos-vX.Y.apk` from [**GitHub Releases**](https://github.com/exeramosm/lumos-tv-releases/releases/latest) onto your Android TV (or transfer it with your preferred TV file transfer / Downloader app).
+1. Download the latest `lumos-vX.Y.apk` from [**GitHub Releases**](https://github.com/lumos-tv/lumos/releases/latest) onto your Android TV (or transfer it with your preferred TV file transfer / Downloader app).
 2. Install and launch **Lumos**.
 3. Follow the quick **Welcome** walkthrough to scan a QR code on your phone and connect your preferred services.
 4. *(Optional)* Set Lumos as your Home screen from **Settings › Home › Lumos as Home**, and enable music access for synced lyrics from **Settings › Screensaver › Music & lyrics access** — everything works straight from your TV remote.

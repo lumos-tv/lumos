@@ -36,4 +36,4 @@ Features such as **Phone Setup**, **Wrapped Poster Share**, and **Share Debug Re
 
 ## 5. Contact
 
-If you have questions about this Privacy Policy, please open an issue at [github.com/exeramosm/lumos-tv-releases/issues](https://github.com/exeramosm/lumos-tv-releases/issues).
+If you have questions about this Privacy Policy, please open an issue at [github.com/lumos-tv/lumos/issues](https://github.com/lumos-tv/lumos/issues).
