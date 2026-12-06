@@ -1,0 +1,50 @@
+name: Bug Report
+description: Report something that isn't working properly on your TV
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **Lumos**! Please fill out the details below so we can reproduce and fix the issue quickly.
+  - type: input
+    id: device
+    attributes:
+      label: TV / Streaming Device & Android TV Version
+      description: e.g., TCL Google TV (Android 14), Nvidia Shield Pro (Android 11), Chromecast with Google TV 4K, Onn 4K Pro
+      placeholder: "TCL C755 · Android TV 14"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Lumos Version
+      description: Found in Settings › About
+      placeholder: "2.1.1"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Home / Discover / Details
+        2. Press ...
+        3. See error
+    validations:
+      required: false
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Local Debug Report (optional, super helpful)
+      description: Go to Settings › About › Share debug report on your TV, scan the QR on your phone, and paste or attach the sanitized report here.
+      render: text
+    validations:
+      required: false

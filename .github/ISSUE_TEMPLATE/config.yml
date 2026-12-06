@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Lumos Website & FAQ
+    url: https://lumos-tv.github.io/lumos/#faq
+    about: Setup guide, supported devices, and frequently asked questions.
+  - name: Privacy Policy
+    url: https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md
+    about: Zero telemetry and on-device privacy details.
