@@ -2,43 +2,38 @@
 
 **Last updated:** December 6, 2026
 
-Lumos is a privacy-first Android TV launcher. **Lumos does not collect, store, sell, or transmit your personal data to any Lumos server.** There is no Lumos backend, no analytics SDK, no advertising SDK, and no crash telemetry upload.
+Lumos is built from the ground up with privacy as a core principle. **Lumos does not collect, store, sell, or transmit your personal data to any Lumos server.** There is no Lumos backend, no analytics SDK, no advertising SDK, and no automatic crash or usage telemetry.
 
-## 1. Data Stored Locally on Your TV
+## 1. Information Stored Locally on Your TV
 
-All settings and credentials you choose to configure stay strictly inside your TV's private app storage (`SharedPreferences` / local cache):
+Any settings, accounts, or preferences you configure remain strictly inside your television's local app storage:
 
-- Optional API keys you enter via Phone Setup (such as TMDB or MDBList keys).
-- OAuth access/refresh tokens for watch-tracking services you explicitly connect (**Stremio**, **Trakt**, **Simkl**).
-- Local UI preferences (pinned apps, row order, weather city & units, screensaver preferences) and your on-device recommendation model (`SmartRecs`).
-- A rolling local diagnostic log and last-crash stacktrace stored only on your TV's storage, automatically scrubbed of API keys, tokens, and authorization headers.
+- Account sign-in tokens for watch-tracking services you explicitly choose to connect (such as **Stremio**, **Trakt**, or **Simkl**).
+- Optional API keys and preferences you enter through the local Phone Setup screen.
+- Local layout choices (pinned apps, row order, weather city and temperature unit, screensaver preferences) and your on-device recommendation preferences.
+- An optional rolling diagnostic log stored only on your TV, automatically scrubbed of keys, tokens, and authorization headers.
 
-You can disconnect any account, clear local logs, or uninstall Lumos at any time to permanently erase all locally stored data.
+You can sign out of any connected service, clear local diagnostic logs, or uninstall Lumos at any time to permanently remove all locally stored data.
 
-## 2. Direct Third-Party API Connections
+## 2. Direct Third-Party Connections
 
-When you enable a feature or connect an account, your TV communicates **directly over HTTPS** with that third-party service under their respective privacy policies:
+When you enable a feature or sign in to a connected service, your TV communicates directly over encrypted HTTPS with that provider under their own privacy policy:
 
-- **Trakt** (`api.trakt.tv`) — only if you sign in via Device Code, to sync your watch history, Continue Watching, and watched marks. *Lumos uses Trakt but is not endorsed or certified by Trakt.*
-- **TMDB** (`api.themoviedb.org`) — metadata, artwork, logos, trailers, and discovery filters. *This product uses the TMDB API but is not endorsed or certified by TMDB.*
-- **Stremio / Cinemeta** — only if you sign in or configure addon URLs.
-- **Simkl** (`api.simkl.com`) — only if you sign in via Device Code.
-- **MDBList** — only if you provide your own MDBList API key.
-- **Open-Meteo** — weather forecasts for your selected city.
-- **Wikidata** — film/TV awards metadata.
-- **LRCLIB** — synced lyrics lookup for the currently playing song in Ambient mode.
-- **GitHub Releases** (`api.github.com`) — optional version checks for app updates.
+- **Trakt**: Used only if you explicitly sign in, to sync your watch progress, history, and watched status across devices. *Lumos uses Trakt but is not endorsed or certified by Trakt.*
+- **TMDB**: Used to fetch movie and TV show metadata, artwork, and trailers. *This product uses the TMDB API but is not endorsed or certified by TMDB.*
+- **Stremio & Simkl**: Used only if you explicitly connect your account to sync watch progress and library items.
+- **GitHub Releases**: Used when checking for or downloading app updates.
 
-## 3. Local Wi-Fi Features
+## 3. Local Wi-Fi Companion Features
 
-Phone Setup, Wrapped Poster Share, and Local Debug Report start temporary HTTP servers bound strictly to your home Wi-Fi network while their QR dialog is open on screen and shut down immediately when closed. Nothing is uploaded to the internet.
+Features such as **Phone Setup**, **Wrapped Poster Share**, and **Share Debug Report** start a temporary web page accessible solely on your home Wi-Fi network while the QR code dialog is open on your TV, and shut down immediately when you close the dialog. Nothing is uploaded to the internet.
 
-## 4. Permissions
+## 4. Optional Device Permissions
 
-- **Accessibility Service (`HomeButtonService`)** *(optional)*: Used solely to detect the remote's Home key and return to Lumos. It never reads screen content, passwords, or text input.
-- **Notification Listener (`MediaListener`)** *(optional)*: Used solely to read active media session metadata (song title, artist, album art, playback state) for Ambient mode synced lyrics. Regular notifications are ignored.
-- **Install Unknown Apps (`REQUEST_INSTALL_PACKAGES`)** *(optional)*: Used only when you manually choose to install a newer release from GitHub Releases.
+- **Accessibility (Home button)** *(optional)*: Used solely to detect the remote's Home key so pressing Home returns to Lumos. It never reads on-screen text, passwords, or other keys.
+- **Notification Access (Now Playing)** *(optional)*: Used solely to read currently playing song metadata (title, artist, album artwork, playback state) for Ambient mode. Regular notifications are ignored.
+- **Install App Updates** *(optional)*: Used only when you manually choose to install a newer Lumos release from Settings › About.
 
 ## 5. Contact
 
-For questions or privacy requests, open an issue at [github.com/lumos-tv/lumos/issues](https://github.com/lumos-tv/lumos/issues).
+If you have questions about this Privacy Policy, please open an issue at [github.com/lumos-tv/lumos/issues](https://github.com/lumos-tv/lumos/issues).

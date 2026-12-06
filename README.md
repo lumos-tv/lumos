@@ -1,16 +1,18 @@
 <div align="center">
 
-<img src="assets/lumos-mark.png" alt="Lumos" width="84" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lumos-wordmark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/lumos-wordmark-light.png" />
+  <img src="assets/lumos-wordmark.png" alt="lumos" width="210" />
+</picture>
 
-# Lumos for Android TV
-
-**A fast, cinematic, privacy-respecting home screen launcher for Android TV & Google TV.**
+### A fast, cinematic, privacy-respecting home screen for Android TV & Google TV.
 
 [![Latest Release](https://img.shields.io/github/v/release/lumos-tv/lumos?style=for-the-badge&color=f5cf76&labelColor=14161d&logo=android)](https://github.com/lumos-tv/lumos/releases/latest)
 [![Android TV 9+](https://img.shields.io/badge/Android%20TV-9.0%2B-14161d?style=for-the-badge&logo=android&logoColor=f5cf76)](https://github.com/lumos-tv/lumos/releases/latest)
 [![Zero Telemetry](https://img.shields.io/badge/Telemetry-Zero-14161d?style=for-the-badge&labelColor=14161d&color=81c995)](PRIVACY.md)
 
-[Download APK](https://github.com/lumos-tv/lumos/releases/latest) · [Website](https://lumostv.app-releases/) · [Privacy Policy](PRIVACY.md) · [Trakt Notice](#third-party-notices)
+[Website](https://lumostv.app-releases/) · [Download Latest APK](https://github.com/lumos-tv/lumos/releases/latest) · [Privacy Policy](PRIVACY.md) · [FAQ](#frequently-asked-questions)
 
 </div>
 
@@ -20,46 +22,65 @@
 
 ---
 
-## Why Lumos?
+## What is Lumos?
 
-Lumos replaces cluttered, ad-heavy TV home screens with full-bleed artwork, on-device recommendations, unified watch-progress sync across **Stremio**, **Trakt**, and **Simkl**, an interactive **Discover** hub, **Lumos Ambient** screensaver, and **Lumos Wrapped** — engineered to run smoothly even on 2 GB RAM TVs, with **zero ADB required** and **zero telemetry**.
+**Lumos** is a modern home screen launcher built specifically for **Android TV** and **Google TV** devices. Most stock TV launchers bury your movies, shows, and apps under sponsored banners, cluttered carousels, and sluggish menus. Lumos replaces that noise with a calm, full-bleed cinematic experience designed for effortless D-pad navigation, rapid startup, and complete privacy.
 
-### SmartRecs & Interactive Discover
-Filter movies and series by **Mood**, **Genre**, **People**, **Decade**, **Rating**, **Runtime**, or **For you** match score — plus one-click **Pick random**. The `SmartRecs` engine learns locally from your watch history on-device with zero cloud profiling.
+Whether you use a flagship 4K Google TV, an Nvidia Shield, a Chromecast, an Onn box, or a modest 2 GB RAM television, Lumos automatically adapts to your hardware so scrolling, artwork transitions, and inline previews stay fluid and responsive.
 
-![SmartRecs & Interactive Discover](assets/feature-discover-recs.png)
+---
 
-### Rich Details & Multi-Service Watch Sync
-View IMDb, TMDB, and MDBList ratings, Emmy & Oscar awards, full episode guides, inline trailer previews, and **Instant Play**. Connect **Stremio**, **Trakt**, and **Simkl** via QR Device Code from your phone — Lumos merges and deduplicates your Continue Watching automatically and fans out watch marks to all connected trackers.
+## Core Features
 
-![Rich Details & Multi-Service Watch Sync](assets/feature-details-sync.png)
+### 1. Personalized Discovery — Completely On-Device
+Lumos learns from what you watch and love directly on your TV — never uploading your viewing habits to any cloud profiling server. Dedicated **Home**, **Movies**, **Series**, **Discover**, and **Apps** views put tailored picks, mood-based browsing, match scores, and a one-click random title picker right at your fingertips.
 
-### Lumos Ambient & Yearly Wrapped
-- **Lumos Ambient**: Full-bleed artwork slideshow with live weather (°C / °F), glass clock, optional seasonal effects, and **synced lyrics** while music plays — works automatically on idle or double-Back with **zero ADB**.
-- **Lumos Wrapped**: Interactive year-in-review stories, viewing stats, quizzes, and shareable posters downloadable over local Wi-Fi QR.
+![Personalized Discovery](assets/feature-discover-recs.png)
+
+### 2. Rich Title Details & Unified Watch Sync
+Every movie and series opens into a full-screen editorial details view featuring ratings, awards, episode guides, trailers, cast & creator browsing, and instant playback.
+
+Connect **Stremio**, **Trakt**, or **Simkl** in seconds using a QR code from your phone. Lumos automatically merges and deduplicates your Continue Watching row across connected services, and marking an episode or film as watched stays in sync everywhere.
+
+![Rich Details & Unified Sync](assets/feature-details-sync.png)
+
+### 3. Lumos Ambient & Yearly Wrapped
+- **Lumos Ambient**: When your TV sits idle — or anytime you double-press Back on Home — Lumos turns your screen into a living gallery of full-bleed artwork, local weather (°C or °F), a minimal glass clock, optional seasonal touches, and live synced lyrics whenever music is playing.
+- **Lumos Wrapped**: At any time, revisit your year on screen through interactive stories, viewing highlights, trivia quizzes, and shareable summary posters you can save straight to your phone over your home Wi-Fi.
 
 ![Lumos Ambient & Lumos Wrapped](assets/feature-ambient-wrapped.png)
 
----
+### 4. Phone Setup, In-App Updates & Local Diagnostics
+- **Setup from Phone**: Scan a local Wi-Fi QR code to configure keys, addons, and preferences comfortably from your phone's keyboard instead of typing on a TV remote.
+- **Built-in Updates**: Check for and install new releases directly from **Settings › About › Check for updates**.
+- **100% Local Debug Reports**: If you ever want to report an issue, **Settings › About › Share debug report** creates a sanitized plain-text report downloadable over your local Wi-Fi — with zero background telemetry.
 
-## Installation (Zero ADB Required)
-
-1. Download the latest `lumos-vX.Y.apk` from [**GitHub Releases**](https://github.com/lumos-tv/lumos/releases/latest) (or via Downloader / Send Files to TV on your Android TV).
-2. Install the APK and open **Lumos**.
-3. Follow the built-in **Welcome Flow** to scan a QR code on your phone and configure your optional API keys, addons, and trackers (Stremio, Trakt, Simkl).
-4. *(Optional)* Make Lumos your default Home button via **Settings › Home › Lumos as Home**, and allow music access for synced lyrics via **Settings › Screensaver › Music & lyrics access** — all with your TV remote, no computer or ADB needed.
-5. Future updates can be installed directly from **Settings › About › Check for updates**.
+![Lumos Settings About & Notices](assets/settings-about-trakt.png)
 
 ---
 
-## Privacy & Diagnostics
+## Getting Started
 
-Lumos collects **zero analytics, zero telemetry, and runs no backend server**. See our full [**Privacy Policy**](PRIVACY.md) for details.
+1. Download the latest `lumos-vX.Y.apk` from [**GitHub Releases**](https://github.com/lumos-tv/lumos/releases/latest) onto your Android TV (or transfer it with your preferred TV file transfer / Downloader app).
+2. Install and launch **Lumos**.
+3. Follow the quick **Welcome** walkthrough to scan a QR code on your phone and connect your preferred services.
+4. *(Optional)* Set Lumos as your Home screen from **Settings › Home › Lumos as Home**, and enable music access for synced lyrics from **Settings › Screensaver › Music & lyrics access** — everything works straight from your TV remote.
 
-- All API keys, OAuth tokens, preferences, and watch-taste models remain strictly on your TV.
-- If you ever need to report a bug, **Settings › About › Share debug report** generates a sanitized, 100% local `lumos-debug-report.txt` over your home Wi-Fi QR — never uploaded automatically.
+---
 
-![Lumos Settings About & Trakt Notice](assets/settings-about-trakt.png)
+## Frequently Asked Questions
+
+**Which devices are supported?**
+Any Android TV or Google TV device running **Android 9.0 or newer**, including Google TV sets (TCL, Sony, Hisense, Philips), Nvidia Shield TV, Chromecast with Google TV, Onn 4K boxes, and Xiaomi TV devices.
+
+**Does Lumos replace or delete my stock TV launcher?**
+Never. Lumos runs safely alongside your TV's built-in launcher and can be uninstalled anytime like any normal app.
+
+**Does Lumos track what I watch or show ads?**
+No. Lumos has zero ads, zero analytics, zero telemetry, and no Lumos backend server. Read our full [**Privacy Policy**](PRIVACY.md) for complete details.
+
+**How do updates work?**
+Open **Settings › About › Check for updates** inside Lumos to check GitHub Releases and install newer versions directly on your TV.
 
 ---
 
@@ -68,4 +89,3 @@ Lumos collects **zero analytics, zero telemetry, and runs no backend server**. S
 - **Trakt**: *Lumos uses Trakt but is not endorsed or certified by Trakt.*
 - **TMDB**: *This product uses the TMDB API but is not endorsed or certified by TMDB.*
 - **Simkl**: *Lumos uses the Simkl API but is not endorsed or certified by Simkl.*
-- Additional data & media services used directly by your TV when enabled: Stremio, Cinemeta, MDBList, Wikidata, Open-Meteo (CC BY 4.0), and LRCLIB.
