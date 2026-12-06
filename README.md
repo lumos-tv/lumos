@@ -12,7 +12,7 @@
 [![Android TV 9+](https://img.shields.io/badge/Android%20TV-9.0%2B-14161d?style=for-the-badge&logo=android&logoColor=f5cf76)](https://github.com/lumos-tv/lumos/releases/latest)
 [![Zero Telemetry](https://img.shields.io/badge/Telemetry-Zero-14161d?style=for-the-badge&labelColor=14161d&color=81c995)](PRIVACY.md)
 
-[Website](https://lumos-tv.github.io/lumos/) · [Download Latest APK](https://github.com/lumos-tv/lumos/releases/latest) · [Privacy Policy](PRIVACY.md) · [FAQ](#frequently-asked-questions)
+[Website](https://lumos-tv.github.io/lumos/) · [Download Latest APK](https://github.com/lumos-tv/lumos/releases/latest) · [Report a Bug](https://github.com/lumos-tv/lumos/issues/new?template=bug_report.yml) · [Request a Feature](https://github.com/lumos-tv/lumos/issues/new?template=feature_request.yml) · [Privacy Policy](PRIVACY.md)
 
 </div>
 
@@ -64,7 +64,7 @@ Connect **Stremio**, **Trakt**, or **Simkl** in seconds using a QR code from you
 Every new TV starts with **7 days of Lumos Maxima free** — no account or credit card required.
 
 - **Lumos Basic (Free forever)**: Clean cinematic Home screen, Continue Watching with one connected tracker, pinned apps, Trending picks, search, trailers, and full title details.
-- **Lumos Maxima**: Personalized recommendation rows, Discover moods & deep filters, Lumos Ambient screensaver with synced lyrics, Instant Play, multi-tracker sync, custom Home rows, and Lumos Wrapped. Activate anytime via **Settings › Lumos Maxima** from your phone.
+- **Lumos Maxima (One-time lifetime unlock · up to 2 TVs · $9.99 early bird / $14.99 regular)**: Personalized recommendation rows, Discover moods & deep filters, Lumos Ambient screensaver with synced lyrics, Instant Play, multi-tracker sync, custom Home rows, and Lumos Wrapped. Activate anytime via **Settings › Lumos Maxima** from your phone.
 
 ---
 

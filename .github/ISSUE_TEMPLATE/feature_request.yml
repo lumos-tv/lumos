@@ -1,0 +1,23 @@
+name: Feature Request
+description: Suggest a new feature, tracker integration, or UI improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea that would make **Lumos** even better on your TV? Share it below!
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like Lumos to do?
+      description: Describe the feature or improvement clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is this useful on a TV?
+      description: How would this fit into your daily watching experience?
+    validations:
+      required: false
