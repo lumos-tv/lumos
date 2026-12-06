@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lumos — A Cinematic Home for Android TV</title>
+  <meta name="description" content="Lumos is a fast, cinematic, privacy-respecting home screen launcher for Android TV & Google TV. Full-bleed artwork, on-device recommendations, Stremio, Trakt & Simkl sync, and zero telemetry." />
+  <link rel="icon" type="image/png" href="assets/lumos-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #07080d;
+      --surface: rgba(255, 255, 255, 0.045);
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f4f6fa;
+      --muted: rgba(232, 236, 245, 0.72);
+      --gold: #f5cf76;
+      --gold-soft: rgba(245, 207, 118, 0.14);
+      --green: #81c995;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(900px 600px at 15% 0%, rgba(245, 207, 118, 0.11), transparent 60%),
+        radial-gradient(900px 600px at 85% 15%, rgba(86, 118, 255, 0.12), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    /* Nav */
+    nav {
+      position: sticky; top: 0; z-index: 40;
+      backdrop-filter: blur(18px);
+      background: rgba(7, 8, 13, 0.78);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 70px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 21px; letter-spacing: -0.03em; }
+    .brand img { width: 34px; height: 34px; filter: drop-shadow(0 0 14px rgba(245, 207, 118, 0.4)); }
+    .nav-links { display: flex; align-items: center; gap: 26px; font-size: 14px; font-weight: 600; color: var(--muted); }
+    .nav-links a:hover { color: #fff; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 999px; font-weight: 700; font-size: 14.5px;
+      transition: transform 0.15s ease, opacity 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: linear-gradient(135deg, #fbe29b 0%, #f5cf76 60%, #e0a846 100%); color: #111318; }
+    .btn-ghost { background: var(--surface); border: 1px solid var(--border); color: var(--text); }
+
+    /* Hero */
+    .hero { padding: 72px 0 40px; text-align: center; }
+    .kicker {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--gold-soft); border: 1px solid rgba(245, 207, 118, 0.3);
+      color: var(--gold); font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 66px);
+      font-weight: 800; letter-spacing: -0.04em; line-height: 1.05;
+      max-width: 820px; margin: 0 auto 20px;
+    }
+    .hero h1 span {
+      background: linear-gradient(120deg, #fff5d6 0%, #f5cf76 52%, #d79c3f 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      font-size: clamp(16px, 2vw, 20px); color: var(--muted);
+      max-width: 680px; margin: 0 auto 32px;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 44px; }
+    .showcase-img {
+      width: 100%; border-radius: 22px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 40px 100px rgba(0, 0, 0, 0.72);
+      display: block;
+    }
+
+    /* Sections */
+    section { padding: 76px 0; }
+    .section-head { text-align: center; max-width: 720px; margin: 0 auto 44px; }
+    .section-head h2 { font-size: clamp(28px, 4vw, 44px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 14px; }
+    .section-head p { color: var(--muted); font-size: 17px; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 20px; padding: 26px;
+    }
+    .card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .card p { font-size: 14.5px; color: var(--muted); }
+
+    .feature-stack { display: flex; flex-direction: column; gap: 36px; }
+
+    /* Privacy & Trakt Notice */
+    .legal-box {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 22px; padding: 34px;
+    }
+    .legal-box h3 { font-size: 20px; font-weight: 700; margin-bottom: 12px; }
+    .legal-box p, .legal-box li { color: var(--muted); font-size: 15px; margin-bottom: 10px; }
+    .legal-box ul { padding-left: 20px; margin-bottom: 18px; }
+    .trakt-banner {
+      margin-top: 24px; padding: 18px 22px; border-radius: 16px;
+      background: rgba(245, 207, 118, 0.08); border: 1px solid rgba(245, 207, 118, 0.28);
+      font-size: 15.5px; font-weight: 600; color: #fff;
+    }
+    .trakt-banner span { display: block; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+
+    footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 40px 0 56px; text-align: center; color: var(--muted); font-size: 14px;
+    }
+    footer .notices { max-width: 780px; margin: 14px auto 0; font-size: 13px; color: rgba(232, 236, 245, 0.56); }
+
+    @media (max-width: 700px) {
+      .nav-links .hide-sm { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a href="#" class="brand"><img src="assets/lumos-mark.png" alt="Lumos logo" />lumos</a>
+      <div class="nav-links">
+        <a class="hide-sm" href="#features">Features</a>
+        <a class="hide-sm" href="#privacy">Privacy</a>
+        <a class="hide-sm" href="#notices">Notices</a>
+        <a class="btn btn-primary" href="https://github.com/lumos-tv/lumos/releases/latest">Download APK</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="hero">
+      <div class="kicker">Android TV 9+ · Zero ADB · Zero Telemetry</div>
+      <h1>A <span>cinematic</span> home screen for your TV.</h1>
+      <p>Full-bleed artwork, on-device recommendations, unified watch sync across Stremio, Trakt &amp; Simkl, an ambient screensaver with synced lyrics, and Lumos Wrapped — built to fly even on 2 GB RAM TVs.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/lumos-tv/lumos/releases/latest">Download Latest Release</a>
+        <a class="btn btn-ghost" href="https://github.com/lumos-tv/lumos">View on GitHub</a>
+      </div>
+      <img class="showcase-img" src="assets/hero-showcase.png" alt="Lumos Android TV Hero Showcase" />
+    </header>
+
+    <section id="features">
+      <div class="section-head">
+        <h2>Engineered for movie &amp; TV lovers</h2>
+        <p>Every screen is crafted for D-pad speed, hardware-adaptive memory budgets, and complete privacy.</p>
+      </div>
+      <div class="feature-stack">
+        <img class="showcase-img" src="assets/feature-discover-recs.png" alt="SmartRecs and Interactive Discover" />
+        <img class="showcase-img" src="assets/feature-details-sync.png" alt="Title Details, Awards and Multi-Tracker Sync" />
+        <img class="showcase-img" src="assets/feature-ambient-wrapped.png" alt="Lumos Ambient Screensaver and Wrapped" />
+      </div>
+      <div class="grid-3" style="margin-top: 32px;">
+        <div class="card">
+          <h3>Zero ADB Required</h3>
+          <p>Lumos Ambient, Home button, Now Playing synced lyrics, QR Phone Setup, and in-app GitHub Releases updates all work straight from your TV remote.</p>
+        </div>
+        <div class="card">
+          <h3>2 GB RAM Hardware-Adaptive</h3>
+          <p>Automatically detects low-RAM TVs to tune image decode sizes, RGB_565 bitmaps, and caches so scrolling stays butter-smooth.</p>
+        </div>
+        <div class="card">
+          <h3>100% Local Diagnostics</h3>
+          <p>Need help troubleshooting? Export a sanitized debug report over local Wi-Fi QR in Settings › About — zero analytics, zero automatic uploads.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <div class="section-head">
+        <h2>Privacy Policy</h2>
+        <p>No accounts required. No Lumos servers. No tracking of any kind.</p>
+      </div>
+      <div class="legal-box">
+        <h3>Zero Telemetry &amp; Local-Only Storage</h3>
+        <p>Lumos collects no analytics, runs no backend server, and never transmits personal data to Lumos. All API keys, OAuth tokens (Stremio, Trakt, Simkl), preferences, watch-taste models, and optional debug logs stay strictly on your TV.</p>
+        <ul>
+          <li><strong>Direct HTTPS only:</strong> Your TV talks directly to the services you choose to enable (TMDB, Trakt, Stremio, Simkl, MDBList, Open-Meteo, Wikidata, LRCLIB, GitHub Releases).</li>
+          <li><strong>Phone Setup &amp; Debug QR:</strong> Runs a temporary local HTTP server solely on your home Wi-Fi while the QR modal is visible and shuts down immediately on close.</li>
+          <li><strong>Full control:</strong> Sign out of any service, clear local diagnostic logs, or uninstall Lumos at any time to erase all local data.</li>
+        </ul>
+        <p>Read the complete standalone policy in <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md" style="color:var(--gold); text-decoration:underline;">PRIVACY.md</a>.</p>
+
+        <div id="notices" class="trakt-banner">
+          <span>Third-Party API Notices</span>
+          Lumos uses Trakt but is not endorsed or certified by Trakt.
+        </div>
+        <img class="showcase-img" src="assets/settings-about-trakt.png" alt="Lumos Settings About screen showing the Trakt notice" style="margin-top: 24px;" />
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div><strong>Lumos for Android TV</strong> · Privacy-respecting TV Launcher</div>
+      <div class="notices">
+        Lumos uses Trakt but is not endorsed or certified by Trakt. This product uses the TMDB API but is not endorsed or certified by TMDB. Lumos uses the Simkl API but is not endorsed or certified by Simkl.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
