@@ -12,7 +12,7 @@
 [![Android TV 9+](https://img.shields.io/badge/Android%20TV-9.0%2B-14161d?style=for-the-badge&logo=android&logoColor=f5cf76)](https://github.com/lumos-tv/lumos/releases/latest)
 [![Zero Telemetry](https://img.shields.io/badge/Telemetry-Zero-14161d?style=for-the-badge&labelColor=14161d&color=81c995)](PRIVACY.md)
 
-[Website](https://lumostv.app-releases/) · [Download Latest APK](https://github.com/lumos-tv/lumos/releases/latest) · [Privacy Policy](PRIVACY.md) · [FAQ](#frequently-asked-questions)
+[Website](https://lumos-tv.github.io/lumos/) · [Download Latest APK](https://github.com/lumos-tv/lumos/releases/latest) · [Privacy Policy](PRIVACY.md) · [FAQ](#frequently-asked-questions)
 
 </div>
 
