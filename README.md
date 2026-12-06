@@ -59,6 +59,15 @@ Connect **Stremio**, **Trakt**, or **Simkl** in seconds using a QR code from you
 
 ---
 
+## Lumos Basic & Lumos Maxima
+
+Every new TV starts with **7 days of Lumos Maxima free** — no account or credit card required.
+
+- **Lumos Basic (Free forever)**: Clean cinematic Home screen, Continue Watching with one connected tracker, pinned apps, Trending picks, search, trailers, and full title details.
+- **Lumos Maxima**: Personalized recommendation rows, Discover moods & deep filters, Lumos Ambient screensaver with synced lyrics, Instant Play, multi-tracker sync, custom Home rows, and Lumos Wrapped. Activate anytime via **Settings › Lumos Maxima** from your phone.
+
+---
+
 ## Getting Started
 
 1. Download the latest `lumos-vX.Y.apk` from [**GitHub Releases**](https://github.com/lumos-tv/lumos/releases/latest) onto your Android TV (or transfer it with your preferred TV file transfer / Downloader app).
