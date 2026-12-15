@@ -12,7 +12,7 @@
 [![Android TV 9+](https://img.shields.io/badge/Android%20TV-9.0%2B-14161d?style=for-the-badge&logo=android&logoColor=f5cf76)](https://github.com/lumos-tv/lumos/releases/latest)
 [![Zero telemetry](https://img.shields.io/badge/Telemetry-Zero-14161d?style=for-the-badge&labelColor=14161d&color=81c995)](PRIVACY.md)
 
-**[Website](https://lumos-tv.github.io/lumos/)** · **[Download the APK](https://github.com/lumos-tv/lumos/releases/latest)** · [Privacy](PRIVACY.md) · [FAQ](#faq)
+**[Website](https://lumos-tv.github.io/lumos/)** · **[Download Lumos Setup](https://lumos-tv.github.io/lumos/LumosSetup.apk)** · [Privacy](PRIVACY.md) · [FAQ](#faq)
 
 <br />
 
@@ -75,8 +75,8 @@ No subscriptions. Every install starts with a 7-day Maxima trial, and a Maxima l
 
 ## Getting started
 
-1. Download the latest APK from [**Releases**](https://github.com/lumos-tv/lumos/releases/latest) on your TV with a downloader app, or send it from your phone.
-2. Install and open **Lumos**, then scan the welcome QR code to set it up from your phone.
+1. Get **Lumos Setup** on your TV: open a downloader app and enter `lumos-tv.github.io/lumos/LumosSetup.apk`, or send [the file](https://lumos-tv.github.io/lumos/LumosSetup.apk) from your phone.
+2. Open Lumos Setup and press **Install Lumos**. It installs the latest version the way an app store does, so the Home button works on every TV. Then open **Lumos** and scan the welcome QR code to set it up from your phone.
 3. Connect Stremio, Trakt or Simkl if you use them. All optional.
 4. Make it your Home screen from **Settings › Home › Lumos as Home**. Your stock launcher stays installed, untouched.
 
@@ -87,6 +87,9 @@ No. Lumos is built for Stremio for the full experience, but it works great with 
 
 **Which devices work?**
 Any Android TV or Google TV on **Android 9.0 or newer**: TCL, Sony, Hisense, Philips and Xiaomi TVs, Nvidia Shield, Chromecast with Google TV and Onn 4K boxes.
+
+**Why install with Lumos Setup?**
+On newer Android TVs, apps installed straight from a downloaded file can't turn on the Home button. Lumos Setup installs Lumos the way an app store does, so everything works. It's tiny, does nothing in the background, and you can uninstall it afterwards. Installed Lumos from the APK already? Open **Settings › Home › Lumos as Home**: Lumos walks you through a one-minute reinstall that keeps your settings. The plain APK stays on [Releases](https://github.com/lumos-tv/lumos/releases/latest) too.
 
 **Does Lumos replace or delete my TV's launcher?**
 No. It runs alongside the built-in launcher and uninstalls like any other app.
