@@ -100,6 +100,10 @@ No. No ads, no analytics, no Lumos server. Your picks are computed on the TV, an
 **How do updates work?**
 **Settings › About › Check for updates** downloads the newest release from GitHub and installs it.
 
+## Feedback & bugs
+
+Something not working, or an idea that would make Lumos better? [Open an issue](https://github.com/lumos-tv/lumos/issues/new/choose) and pick **Bug report** or **Feature request**. Include your TV model and the Lumos version from **Settings › About**. Already reported? Add a 👍 to it so we know what to fix first.
+
 ## Third-party notices
 
 - *Lumos uses Trakt but is not endorsed or certified by Trakt.*
