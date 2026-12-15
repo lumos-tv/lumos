@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lumos-tv.github.io/lumos/sitemap.xml
