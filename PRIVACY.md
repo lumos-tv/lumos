@@ -1,6 +1,6 @@
 # Privacy Policy — Lumos for Android TV
 
-**Last updated:** December 14, 2026
+**Last updated:** December 15, 2026
 
 Lumos is built from the ground up with privacy as a core principle. **Lumos does not collect, store, sell, or transmit your personal data to any Lumos server.** There is no Lumos backend, no analytics SDK, no advertising SDK, and no automatic crash or usage telemetry.
 
@@ -39,10 +39,18 @@ Features such as **Phone Setup**, **Maxima activation**, **Wrapped Poster Share*
 
 ## 4. Optional Device Permissions
 
-- **Accessibility (Home button)** *(optional)*: Used solely to detect the remote's Home key so pressing Home returns to Lumos. It never reads on-screen text, passwords, or other keys.
-- **Notification Access (Now Playing)** *(optional)*: Used solely to read currently playing song metadata (title, artist, album artwork, playback state) for Ambient mode. Regular notifications are ignored.
-- **Install App Updates** *(optional)*: Used only when you manually choose to install a newer Lumos release from Settings › About.
+None of these permissions send anything off your TV. What they see is used on the spot and is not stored or logged.
 
-## 5. Contact
+- **Accessibility (Home button and player controls)** *(optional)*: Lets Lumos react to a few remote keys and know which app is in front. It cannot read anything on screen (`canRetrieveWindowContent` is off) and never sees passwords or text you type.
+  - **Keys it acts on:** Home (to open Lumos); and, only while Lumos's own skip button or "Opening…" screen is showing over another app: OK, Back, Left and Right (to press Skip, close it, or go back to Lumos). While a player is open, Lumos also notices *that* a key was pressed (not which, apart from volume, Home and power, which are ignored) so it can move its skip button out of the way of the player's controls, and any key closes the "Opening…" screen. Every key is passed on to your TV as normal unless Lumos uses it.
+  - **Which app is open:** the name of the app that comes to the front, so Lumos can send Home back to Lumos and know when Stremio's player opens or closes.
+- **Notification Access (Now Playing and player)** *(optional)*: Reads what's playing through Android's media controls: song title, artist, artwork and playback state for Ambient mode and lyrics, and the position in the episode playing in Stremio so Lumos can show Skip intro, Skip recap and Next episode. It also pauses Lumos's trailers when another app starts playing. Regular notifications are ignored.
+- **Install App Updates** *(optional)*: Lets Lumos install its own updates from GitHub Releases. **Automatic updates are on by default**: when a new release is out, Lumos downloads it and installs it while you're not using it. You can turn this off in **Settings › About › Automatic updates**, and then Lumos only installs an update when you choose it.
+
+## 5. How Lumos Is Built
+
+Lumos is made by one independent developer with the help of AI coding tools (such as Cursor and Claude). Every feature is designed, reviewed and tested on real TVs by a person before it ships. If anything in this policy doesn't match what the app does, please tell us and we'll fix whichever one is wrong.
+
+## 6. Contact
 
 If you have questions about this Privacy Policy, please open an issue at [github.com/lumos-tv/lumos/issues](https://github.com/lumos-tv/lumos/issues).
