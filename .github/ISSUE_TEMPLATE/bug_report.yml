@@ -20,7 +20,7 @@ body:
     attributes:
       label: Lumos Version
       description: Found in Settings › About
-      placeholder: "2.1.1"
+      placeholder: "0.9.5"
     validations:
       required: true
   - type: textarea
