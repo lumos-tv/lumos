@@ -162,11 +162,11 @@ Ves su imagen, su logo, las calificaciones y una línea sobre la historia. No ha
 Você vê a arte, o logo, as avaliações e uma linha sobre a história. Não há banners de coisas que você não pediu, e é você quem decide quais fileiras aparecem e em que ordem.
 
 Lumos Home with Hawkeye in full-bleed artwork
-Inicio de Lumos con Hawkeye a pantalla completa
+Inicio de Lumos con En el corazón del mar a pantalla completa
 Início do Lumos com Hawkeye em tela cheia
 
 Lumos Home with Lanterns
-Inicio de Lumos con Lanterns
+Inicio de Lumos con Stranger Things
 Início do Lumos com Lanterns
 
 Lumos Home with your apps and Picked for you
@@ -174,7 +174,7 @@ Inicio de Lumos con tus apps y Elegidos para ti
 Início do Lumos com seus apps e Escolhidos para você
 
 Lumos Home with Peacemaker and Continue watching
-Inicio de Lumos con Peacemaker y Seguir viendo
+Inicio de Lumos con Palomas negras y Seguir viendo
 Início do Lumos com Peacemaker e Continuar assistindo
 
 Artwork first
