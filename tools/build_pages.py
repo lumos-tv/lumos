@@ -163,8 +163,23 @@ def render(lang, p):
 """
     out = DOCS / prefix(lang) / p["path"] / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(html)
+    out.write_text(localize_assets(html, lang))
     return p["path"]
+
+
+# --------------------------------------------------------------------------- screenshots
+# A language can have its own screenshots (the TV in that language) in docs/assets/v3/<lang>/, under the
+# same names; its pages use those, and the English ones for anything it doesn't have.
+ASSET_RE = re.compile(r'assets/v3/([A-Za-z0-9_-]+\.(?:webp|jpg|png))')
+
+
+def localize_assets(html, lang):
+    if lang is DEFAULT:
+        return html
+    def swap(m):
+        own = DOCS / "assets" / "v3" / lang.LANG / m.group(1)
+        return "assets/v3/%s/%s" % (lang.LANG, m.group(1)) if own.exists() else m.group(0)
+    return ASSET_RE.sub(swap, html)
 
 
 # --------------------------------------------------------------------------- home page
@@ -238,7 +253,7 @@ def build_home(lang):
         problems.append("docs/index.html is missing the hreflang links; they should be:\n" + hreflang_links("", "  "))
     target = DOCS / prefix(lang) / "index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(out)
+    target.write_text(localize_assets(out, lang))
     return problems
 
 
