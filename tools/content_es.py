@@ -73,7 +73,7 @@ page(
 <tr><th>Código abierto</th><td>No.</td><td>No.</td><td>Sí (GPL).</td><td>No.</td></tr>
 <tr><th>Idea principal</th><td>Primero películas y series, después las apps.</td><td>Primero las apps, con mucha personalización.</td><td>Tus apps y tu siguiente episodio, lo más liviano posible.</td><td>Las recomendaciones de Google entre tus servicios.</td></tr>
 <tr><th>Recomendaciones</th><td>Calculadas en la TV a partir de lo que ves.</td><td>Muestra las filas que publican tus apps.</td><td>Ninguna.</td><td>Desde tu cuenta de Google.</td></tr>
-<tr><th>Seguir viendo</th><td>De Stremio, Trakt y Simkl, combinados en una sola fila.</td><td>De las apps que lo publican en Android TV.</td><td>De las apps que lo publican en Android TV.</td><td>De las apps que lo publican en Android TV.</td></tr>
+<tr><th>Seguir viendo</th><td>De Stremio, Trakt y Simkl, más las apps que lo comparten, como Netflix y Disney+, combinados en una sola fila.</td><td>De las apps que lo publican en Android TV.</td><td>De las apps que lo publican en Android TV.</td><td>De las apps que lo publican en Android TV.</td></tr>
 <tr><th>Stremio</th><td>Reproducción con un solo botón, saltar intro y resumen, siguiente episodio.</td><td>Lo abre como una app.</td><td>Lo abre como una app y muestra su Seguir viendo.</td><td>Lo abre como una app.</td></tr>
 <tr><th>Personalización</th><td>Las filas y su orden, apps fijadas.</td><td>La mayor de todos los launchers.</td><td>Muy poca, a propósito.</td><td>Muy poca.</td></tr>
 <tr><th>Idiomas</th><td>Inglés, español y portugués de Brasil.</td><td>Muchos.</td><td>Varios.</td><td>Muchos.</td></tr>
@@ -127,7 +127,7 @@ page(
 <tr><th>Recomendaciones</th><td>Propias, calculadas en la TV.</td><td>Lo que tus apps publiquen en Android TV.</td></tr>
 <tr><th>Personalización</th><td>Qué filas, su orden, apps fijadas.</td><td>Casi todo.</td></tr>
 <tr><th>Entradas HDMI</th><td>No.</td><td>Sí.</td></tr>
-<tr><th>Idiomas</th><td>Inglés.</td><td>Muchos.</td></tr>
+<tr><th>Idiomas</th><td>Inglés, español y portugués de Brasil.</td><td>Muchos.</td></tr>
 <tr><th>Trayectoria</th><td>Nuevo. Todavía en la versión 0.9.</td><td>Varios años, con una gran base de usuarios.</td></tr>
 </tbody></table></div>
 
@@ -181,11 +181,11 @@ page(
 <tr><th>Código fuente</th><td>Cerrado.</td><td>Abierto (GPL).</td></tr>
 <tr><th>Tamaño</th><td>Unos 7 MB.</td><td>Unos 0.5 MB.</td></tr>
 <tr><th>Pantalla de inicio</th><td>La imagen del título seleccionado, filas de películas y series, apps.</td><td>Tus apps favoritas y tu siguiente episodio.</td></tr>
-<tr><th>Seguir viendo</th><td>Se lee de tus cuentas de Stremio, Trakt y Simkl.</td><td>Se lee de la lista Watch Next de Android TV, que incluye Stremio y Nuvio.</td></tr>
+<tr><th>Seguir viendo</th><td>Se lee de tus cuentas de Stremio, Trakt y Simkl, y de las apps que lo comparten con la TV, como Netflix y Disney+.</td><td>Se lee de la lista Watch Next de Android TV, que incluye Stremio y Nuvio.</td></tr>
 <tr><th>Recomendaciones y búsqueda</th><td>Sí, ambas propias.</td><td>No.</td></tr>
 <tr><th>Uso de red</th><td>Descarga imágenes y calificaciones, y se comunica con los servicios que conectas.</td><td>Muy poco.</td></tr>
 <tr><th>Botón de inicio en Android 13+</th><td>Lumos Setup se encarga. No hace falta una computadora.</td><td>Necesita un permiso otorgado con adb, o la opción de permitir en Ajustes donde la TV la tenga.</td></tr>
-<tr><th>Idiomas</th><td>Inglés.</td><td>Varios, incluido el español.</td></tr>
+<tr><th>Idiomas</th><td>Inglés, español y portugués de Brasil.</td><td>Varios, incluido el español.</td></tr>
 </tbody></table></div>
 
 <h2>Sobre memoria y velocidad</h2>

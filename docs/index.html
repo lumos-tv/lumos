@@ -45,7 +45,7 @@
     "applicationCategory": "EntertainmentApplication",
     "applicationSubCategory": "Home screen launcher",
     "operatingSystem": "Android TV 9.0+, Google TV",
-    "description": "A home screen (launcher) for Android TV and Google TV with no ads or sponsored rows. Recommendations are computed on the TV. Adds one-press play, skip intro and next episode to Stremio, and merges Stremio, Trakt and Simkl history into one Continue watching row.",
+    "description": "A home screen (launcher) for Android TV and Google TV with no ads or sponsored rows. Recommendations are computed on the TV. Adds one-press play, skip intro and next episode to Stremio, and merges Stremio, Trakt and Simkl history into one Continue watching row. Opens the exact episode in Netflix, Disney+, Prime Video, Apple TV and Hulu. In English, Spanish and Brazilian Portuguese.",
     "softwareVersion": "0.9.7",
     "author": { "@type": "Person", "name": "The Lumos developer", "url": "https://github.com/lumos-tv" },
     "url": "https://lumos-tv.github.io/lumos/",
@@ -68,7 +68,8 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "Do I need Stremio?", "acceptedAnswer": { "@type": "Answer", "text": "No. Lumos is built for Stremio for the full experience, with Instant Play and skipping, but it works great with the streaming apps you already have. Trakt or Simkl can bring in your history from anywhere." } },
+      { "@type": "Question", "name": "Do I need Stremio?", "acceptedAnswer": { "@type": "Answer", "text": "No. Lumos is built for Stremio for the full experience, with Instant Play and skipping, but it works great with the streaming apps you already have. It opens the exact episode in Netflix, Disney+, Prime Video, Apple TV and Hulu, and shows what you left halfway in Netflix and Disney+. Trakt or Simkl can bring in your history from anywhere." } },
+      { "@type": "Question", "name": "Is Lumos available in Spanish and Portuguese?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Lumos is in English, Spanish and Brazilian Portuguese. It follows your TV's language, or you can pick one in Settings, Appearance, Language. Titles, story lines and title logos come from TMDB in that language, and in English when TMDB has no translation." } },
       { "@type": "Question", "name": "Which TVs and streaming boxes work with Lumos?", "acceptedAnswer": { "@type": "Answer", "text": "Any Android TV or Google TV device on Android 9.0 or newer: TCL, Sony, Hisense, Philips and Xiaomi TVs, Nvidia Shield, Chromecast with Google TV and Onn 4K boxes. Lumos adapts to your hardware, so it stays smooth on modest TVs too." } },
       { "@type": "Question", "name": "Does Lumos track what I watch or show ads?", "acceptedAnswer": { "@type": "Answer", "text": "No. Lumos has no ads, no analytics and no Lumos server. Recommendations are computed on your TV, and your history and accounts stay on it." } },
       { "@type": "Question", "name": "Is Lumos free?", "acceptedAnswer": { "@type": "Answer", "text": "Lumos Basic is free forever: Home, Apps, Continue watching and Search. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial." } },
@@ -313,11 +314,14 @@
     .nextep b { display: block; font-size: 14.5px; }
     .nextep span { font-size: 12.5px; color: var(--muted); }
     .nextep .ring .bg { stroke: rgba(255,255,255,.15); } .nextep .ring .fg { stroke: #fff; }
-    .apps-line { margin-top: 72px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 40px; align-items: center; padding: 34px 38px; border-radius: 26px; border: 1px solid var(--line); background: var(--glass); }
-    .apps-line h3 { font-size: 24px; letter-spacing: -.02em; margin-bottom: 6px; }
-    .apps-line p { color: var(--muted); }
     .svcs { display: flex; flex-wrap: wrap; gap: 8px; max-width: 420px; justify-content: flex-end; }
     .svcs span { padding: 8px 14px; border-radius: 12px; background: rgba(255,255,255,.06); border: 1px solid var(--line); font-weight: 700; font-size: 14px; }
+    .openin { border-radius: 26px; padding: 30px; background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); border: 1px solid var(--line); }
+    .openin .lbl { font-size: 13px; font-weight: 700; color: var(--faint); letter-spacing: .04em; text-transform: uppercase; margin-bottom: 14px; }
+    .openin .menu { display: grid; gap: 8px; max-width: 340px; }
+    .openin .menu span { padding: 12px 18px; border-radius: 14px; background: rgba(20,22,32,.9); border: 1px solid var(--line); font-weight: 700; font-size: 15px; color: var(--muted); }
+    .openin .menu span.on { background: #fff; color: #111; border-color: #fff; }
+    .openin .svcs { margin-top: 26px; max-width: none; justify-content: flex-start; }
 
     /* Sync */
     .sync { border-radius: 26px; padding: 30px; background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); border: 1px solid var(--line); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0; align-items: center; }
@@ -412,7 +416,7 @@
       .together { gap: 40px; }
       .steps-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
       .st { padding: 12px 14px; } .st small { display: none; }
-      .apps-line { grid-template-columns: 1fr; } .svcs { justify-content: flex-start; max-width: none; }
+      .svcs { justify-content: flex-start; max-width: none; }
       .plans, .duo-tiles { grid-template-columns: 1fr; }
       .steps { grid-template-columns: 1fr 1fr; }
     }
@@ -433,7 +437,7 @@
       .sync { grid-template-columns: 1fr; }
       .flow { display: none; }
       .steps, .perks { grid-template-columns: 1fr; }
-      .tile, .engine, .sync { padding: 24px; }
+      .tile, .engine, .sync, .openin { padding: 24px; }
       .recrow { margin: 0 -24px; } .recrow .why { left: 24px; } .track { left: 30px; }
       .seek .box { min-width: 0; }
       .skipbtn, .nextep { bottom: 24%; transform-origin: right bottom; scale: .8; }
@@ -457,14 +461,13 @@
     body { font-weight: 400; letter-spacing: -0.005em; }
     ::selection { background: rgba(205, 182, 138, .3); }
 
-    h1, h2, .tile h3, .apps-line h3, .plan h3, .final h2 {
+    h1, h2, .tile h3, .plan h3, .final h2 {
       font-family: var(--serif); font-weight: 400; letter-spacing: -0.015em;
     }
     .hero h1 { font-size: clamp(52px, 6.4vw, 92px); line-height: 1; margin: 26px 0 26px; }
     h2 { font-size: clamp(38px, 4.8vw, 62px); line-height: 1.04; margin-bottom: 20px; }
     .copy h2 { font-size: clamp(36px, 4vw, 54px); }
     .tile h3 { font-size: 32px; }
-    .apps-line h3 { font-size: 30px; }
     .plan h3 { font-size: 30px; }
     em.g { background: none; -webkit-background-clip: initial; background-clip: initial; color: inherit; font-style: italic; }
     .hero p.lead, .head p, .copy > p { font-weight: 400; color: var(--muted); }
@@ -504,9 +507,9 @@
     .final h2 { font-size: clamp(40px, 5vw, 64px); }
 
     /* Cards and panels: flat, hairline, smaller radii */
-    .mini, .engine, .sync, .tile, .plan, .step, details, .apps-line { border-radius: 16px; background: var(--glass); }
+    .mini, .engine, .sync, .openin, .tile, .plan, .step, details { border-radius: 16px; background: var(--glass); }
     .mini b, .step h3 { font-weight: 600; }
-    .engine, .sync, .tile { background: rgba(239,237,232,.02); }
+    .engine, .sync, .openin, .tile { background: rgba(239,237,232,.02); }
 
     /* Lists: a quiet rule instead of gold check bubbles */
     .ticks li { padding-left: 26px; }
@@ -593,7 +596,7 @@
           <a class="btn btn-glass" href="#why">See how it works</a>
         </div>
         <p class="dl-code">On your TV: open <b>Downloader</b> and enter <b class="code">5170614</b></p>
-        <div class="chips"><span>No ads</span><span>Everything stays on your TV</span><span>Built for Stremio</span></div>
+        <div class="chips"><span>No ads</span><span>Everything stays on your TV</span><span>Built for Stremio</span><span>In English, Spanish and Portuguese</span></div>
       </div>
       <div class="stage" id="stage" role="img" aria-label="The Lumos home screen on a TV, changing between titles">
         <div class="rig" id="rig">
@@ -672,6 +675,7 @@
             <ul class="ticks">
               <li>Each title shows a match score based on your taste</li>
               <li>Universes list a franchise or saga in watch order</li>
+              <li>A Watchlist tab puts what you saved in rows, with tonight's best picks first</li>
             </ul>
           </div>
           <div class="tv rv">
@@ -729,6 +733,7 @@
           <ul class="ticks">
             <li>A recap of last season sits next to Play</li>
             <li>You can resume, start over or play a random episode</li>
+            <li>Titles and story lines in your language: English, Spanish or Portuguese</li>
           </ul>
         </div>
         <div class="tv rv">
@@ -763,12 +768,25 @@
             <div class="bottom"><div class="prog"><i id="prog"></i></div><div class="times"><span id="tnow">0:00</span><span>1:01:12</span></div></div>
           </div>
         </div>
-        <div class="apps-line rv">
-          <div>
-            <h3>Don't use Stremio? Lumos still works.</h3>
-            <p>Titles open in the streaming apps you already have, a row shows what's new on your services, and your apps sit on Home.</p>
-          </div>
-          <div class="svcs"><span>Netflix</span><span>Prime Video</span><span>Disney+</span><span>Apple TV+</span><span>YouTube</span><span>and more</span></div>
+      </div>
+    </section>
+
+    <!-- 5b. Streaming apps -->
+    <section id="apps" style="padding-top:40px">
+      <div class="wrap split">
+        <div class="copy rv">
+          <h2>Netflix, Disney+ and your other apps, too.</h2>
+          <p>You don't need Stremio. A title opens in the streaming app that has it, and an episode opens on that episode in Netflix, Disney+, Prime Video, Apple TV and Hulu, not on the first one. What you left halfway in Disney+ or Netflix shows up in Continue watching, with Lumos's artwork, and resumes in that app.</p>
+          <ul class="ticks">
+            <li>Hold OK on a card to choose which app opens it</li>
+            <li>Finish something you started from Lumos and it counts as watched</li>
+            <li>A row shows what's new on your services</li>
+          </ul>
+        </div>
+        <div class="openin rv" aria-hidden="true">
+          <div class="lbl">Hold OK on a card</div>
+          <div class="menu"><span class="on">Watch on Netflix</span><span>Watch on Disney+</span><span>Watch on Prime Video</span></div>
+          <div class="svcs"><span>Netflix</span><span>Disney+</span><span>Prime Video</span><span>Apple TV</span><span>Hulu</span><span>YouTube</span><span>and more</span></div>
         </div>
       </div>
     </section>
@@ -778,7 +796,7 @@
       <div class="wrap split">
         <div class="copy rv">
           <h2>One Continue watching for everything.</h2>
-          <p>Connect Stremio, Trakt or Simkl with a code from your phone. Lumos merges them into a single Continue watching row, without duplicates, and keeps what you've watched in sync. New seasons of the shows you follow show up there too.</p>
+          <p>Connect Stremio, Trakt or Simkl with a code from your phone. Lumos merges them into a single Continue watching row, without duplicates, and keeps what you've watched in sync. New seasons of the shows you follow show up there too, and so does what you left halfway in Netflix or Disney+.</p>
         </div>
         <div class="sync rv" aria-hidden="true">
           <div class="srcs">
@@ -845,7 +863,7 @@
             <p class="note">One payment, for life, on up to two TVs. Unlock it from Settings on your TV.</p>
             <ul class="ticks perks">
               <li><b>Personal picks</b> and every row, your way</li>
-              <li><b>Discover</b>, Universes and Pick together</li>
+              <li><b>Discover</b>, Universes, Watchlist and Pick together</li>
               <li><b>Stremio, Trakt and Simkl</b> in one row</li>
               <li><b>Instant Play</b> with the best stream</li>
               <li><b>Skip intros and recaps</b>, Next episode</li>
@@ -877,7 +895,8 @@
           <h2>Questions</h2>
         </div>
         <div class="faq rv">
-          <details open><summary>Do I need Stremio?</summary><p>No. Lumos is built for Stremio for the full experience, with Instant Play and skipping, but it works great with the streaming apps you already have. Trakt or Simkl can bring in your history from anywhere.</p></details>
+          <details open><summary>Do I need Stremio?</summary><p>No. Lumos is built for Stremio for the full experience, with Instant Play and skipping, but it works great with the streaming apps you already have. It opens the exact episode in Netflix, Disney+, Prime Video, Apple TV and Hulu, and shows what you left halfway in Netflix and Disney+. Trakt or Simkl can bring in your history from anywhere.</p></details>
+          <details><summary>Is Lumos available in Spanish and Portuguese?</summary><p>Yes. Lumos is in English, Spanish and Brazilian Portuguese, and so are Lumos Setup and the pages you open on your phone. It follows your TV's language, or you can pick one in Settings › Appearance › Language. Titles, story lines and title logos come from TMDB in that language, and in English when TMDB has no translation.</p></details>
           <details><summary>Which TVs and streaming boxes work with Lumos?</summary><p>Any Android TV or Google TV device on Android 9.0 or newer: TCL, Sony, Hisense, Philips and Xiaomi TVs, Nvidia Shield, Chromecast with Google TV and Onn 4K boxes. Lumos adapts to your hardware, so it stays smooth on modest TVs too.</p></details>
           <details><summary>Does Lumos track what I watch or show ads?</summary><p>No. Lumos has no ads, no analytics and no Lumos server. Recommendations are computed on your TV, and your history and accounts stay on it. Read the <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">privacy policy</a>.</p></details>
           <details><summary>Is Lumos free?</summary><p>Lumos Basic is free forever: Home, Apps, Continue watching and Search. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial. The license is checked with Polar.sh, the payment provider.</p></details>
@@ -944,7 +963,7 @@
         <a href="es/" lang="es" hreflang="es">Español</a>
         <a href="pt/" lang="pt-BR" hreflang="pt-BR">Português</a>
       </nav>
-      <p class="notices">Lumos uses Trakt but is not endorsed or certified by Trakt. This product uses the TMDB API but is not endorsed or certified by TMDB. Lumos uses the Simkl API but is not endorsed or certified by Simkl. Stremio is a trademark of its owners; Lumos is an independent project. Movie and series artwork in the screenshots comes from TMDB and belongs to its owners. Android TV and Google TV are trademarks of Google LLC.</p>
+      <p class="notices">Lumos uses Trakt but is not endorsed or certified by Trakt. This product uses the TMDB API but is not endorsed or certified by TMDB. Lumos uses the Simkl API but is not endorsed or certified by Simkl. Stremio is a trademark of its owners; Lumos is an independent project. Movie and series artwork in the screenshots comes from TMDB and belongs to its owners. Android TV and Google TV are trademarks of Google LLC. Netflix, Disney+, Prime Video, Apple TV, Hulu and YouTube are trademarks of their owners, named here only to say which apps Lumos can open. Lumos is not affiliated with or endorsed by any of them.</p>
     </div>
   </footer>
 

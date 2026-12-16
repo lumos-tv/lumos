@@ -26,9 +26,9 @@ Home screen launcher
 Launcher de pantalla de inicio
 Launcher de tela inicial
 
-A home screen (launcher) for Android TV and Google TV with no ads or sponsored rows. Recommendations are computed on the TV. Adds one-press play, skip intro and next episode to Stremio, and merges Stremio, Trakt and Simkl history into one Continue watching row.
-Una pantalla de inicio (launcher) para Android TV y Google TV sin anuncios ni filas patrocinadas. Las recomendaciones se calculan en la TV. Le suma a Stremio reproducción con un solo botón, saltar intro y siguiente episodio, y combina el historial de Stremio, Trakt y Simkl en una sola fila Seguir viendo.
-Uma tela inicial (launcher) para Android TV e Google TV sem anúncios nem fileiras patrocinadas. As recomendações são calculadas na TV. Leva ao Stremio reprodução em um toque, pular abertura e próximo episódio, e reúne o histórico do Stremio, do Trakt e do Simkl em uma só fileira Continuar assistindo.
+A home screen (launcher) for Android TV and Google TV with no ads or sponsored rows. Recommendations are computed on the TV. Adds one-press play, skip intro and next episode to Stremio, and merges Stremio, Trakt and Simkl history into one Continue watching row. Opens the exact episode in Netflix, Disney+, Prime Video, Apple TV and Hulu. In English, Spanish and Brazilian Portuguese.
+Una pantalla de inicio (launcher) para Android TV y Google TV sin anuncios ni filas patrocinadas. Las recomendaciones se calculan en la TV. Le suma a Stremio reproducción con un solo botón, saltar intro y siguiente episodio, y combina el historial de Stremio, Trakt y Simkl en una sola fila Seguir viendo. Abre el episodio exacto en Netflix, Disney+, Prime Video, Apple TV y Hulu. En español, inglés y portugués de Brasil.
+Uma tela inicial (launcher) para Android TV e Google TV sem anúncios nem fileiras patrocinadas. As recomendações são calculadas na TV. Leva ao Stremio reprodução em um toque, pular abertura e próximo episódio, e reúne o histórico do Stremio, do Trakt e do Simkl em uma só fileira Continuar assistindo. Abre o episódio exato na Netflix, no Disney+, no Prime Video, na Apple TV e no Hulu. Em português do Brasil, inglês e espanhol.
 
 The Lumos developer
 El desarrollador de Lumos
@@ -42,9 +42,9 @@ Lumos Maxima (lifetime)
 Lumos Maxima (de por vida)
 Lumos Maxima (para sempre)
 
-No. Lumos is built for Stremio for the full experience, with Instant Play and skipping, but it works great with the streaming apps you already have. Trakt or Simkl can bring in your history from anywhere.
-No. Lumos está hecho para Stremio si quieres la experiencia completa, con Instant Play y los saltos, pero funciona muy bien con las apps de streaming que ya tienes. Trakt o Simkl pueden traer tu historial desde cualquier lugar.
-Não. O Lumos é feito para o Stremio na experiência completa, com Instant Play e pular trechos, mas funciona muito bem com os apps de streaming que você já tem. O Trakt ou o Simkl podem trazer seu histórico de qualquer lugar.
+No. Lumos is built for Stremio for the full experience, with Instant Play and skipping, but it works great with the streaming apps you already have. It opens the exact episode in Netflix, Disney+, Prime Video, Apple TV and Hulu, and shows what you left halfway in Netflix and Disney+. Trakt or Simkl can bring in your history from anywhere.
+No. Lumos está hecho para Stremio si quieres la experiencia completa, con Instant Play y los saltos, pero funciona muy bien con las apps de streaming que ya tienes. Abre el episodio exacto en Netflix, Disney+, Prime Video, Apple TV y Hulu, y muestra lo que dejaste a la mitad en Netflix y Disney+. Trakt o Simkl pueden traer tu historial desde cualquier lugar.
+Não. O Lumos é feito para o Stremio na experiência completa, com Instant Play e pular trechos, mas funciona muito bem com os apps de streaming que você já tem. Ele abre o episódio exato na Netflix, no Disney+, no Prime Video, na Apple TV e no Hulu, e mostra o que você parou no meio na Netflix e no Disney+. O Trakt ou o Simkl podem trazer seu histórico de qualquer lugar.
 
 Any Android TV or Google TV device on Android 9.0 or newer: TCL, Sony, Hisense, Philips and Xiaomi TVs, Nvidia Shield, Chromecast with Google TV and Onn 4K boxes. Lumos adapts to your hardware, so it stays smooth on modest TVs too.
 Cualquier dispositivo Android TV o Google TV con Android 9.0 o posterior: TV de TCL, Sony, Hisense, Philips y Xiaomi, Nvidia Shield, Chromecast con Google TV y los Onn 4K. Lumos se adapta a tu equipo, así que también va fluido en TV modestas.
@@ -385,14 +385,6 @@ English
 Español
 Português
 
-Don't use Stremio? Lumos still works.
-¿No usas Stremio? Lumos funciona igual.
-Não usa o Stremio? O Lumos funciona do mesmo jeito.
-
-Titles open in the streaming apps you already have, a row shows what's new on your services, and your apps sit on Home.
-Los títulos se abren en las apps de streaming que ya tienes, una fila muestra las novedades en tus servicios y tus apps están en Inicio.
-Os títulos abrem nos apps de streaming que você já tem, uma fileira mostra as novidades nos seus serviços e seus apps ficam no Início.
-
 and more
 y más
 e mais
@@ -402,9 +394,9 @@ One Continue watching for everything.
 Un solo Seguir viendo para todo.
 Um só Continuar assistindo para tudo.
 
-Connect Stremio, Trakt or Simkl with a code from your phone. Lumos merges them into a single Continue watching row, without duplicates, and keeps what you've watched in sync. New seasons of the shows you follow show up there too.
-Conecta Stremio, Trakt o Simkl con un código desde tu teléfono. Lumos los combina en una sola fila Seguir viendo, sin duplicados, y mantiene sincronizado lo que ya viste. Las nuevas temporadas de las series que sigues también aparecen ahí.
-Conecte o Stremio, o Trakt ou o Simkl com um código pelo celular. O Lumos reúne tudo em uma só fileira Continuar assistindo, sem duplicatas, e mantém sincronizado o que você já assistiu. As novas temporadas das séries que você acompanha também aparecem ali.
+Connect Stremio, Trakt or Simkl with a code from your phone. Lumos merges them into a single Continue watching row, without duplicates, and keeps what you've watched in sync. New seasons of the shows you follow show up there too, and so does what you left halfway in Netflix or Disney+.
+Conecta Stremio, Trakt o Simkl con un código desde tu teléfono. Lumos los combina en una sola fila Seguir viendo, sin duplicados, y mantiene sincronizado lo que ya viste. Las nuevas temporadas de las series que sigues también aparecen ahí, igual que lo que dejaste a la mitad en Netflix o Disney+.
+Conecte o Stremio, o Trakt ou o Simkl com um código pelo celular. O Lumos reúne tudo em uma só fileira Continuar assistindo, sem duplicatas, e mantém sincronizado o que você já assistiu. As novas temporadas das séries que você acompanha também aparecem ali, assim como o que você parou no meio na Netflix ou no Disney+.
 
 Connected
 Conectado
@@ -500,9 +492,9 @@ Um único pagamento, para sempre, em até duas TVs. Desbloqueie em Configuraçõ
 <b>Recomendaciones personales</b> y todas las filas, a tu manera
 <b>Recomendações pessoais</b> e todas as fileiras, do seu jeito
 
-<b>Discover</b>, Universes and Pick together
-<b>Descubrir</b>, Universos y Elegir juntos
-<b>Descobrir</b>, Universos e Escolher juntos
+<b>Discover</b>, Universes, Watchlist and Pick together
+<b>Descubrir</b>, Universos, Mi lista y Elegir juntos
+<b>Descobrir</b>, Universos, Minha lista e Escolher juntos
 
 <b>Stremio, Trakt and Simkl</b> in one row
 <b>Stremio, Trakt y Simkl</b> en una sola fila
@@ -724,6 +716,67 @@ Privacy
 Privacidad
 Privacidade
 
-Lumos uses Trakt but is not endorsed or certified by Trakt. This product uses the TMDB API but is not endorsed or certified by TMDB. Lumos uses the Simkl API but is not endorsed or certified by Simkl. Stremio is a trademark of its owners; Lumos is an independent project. Movie and series artwork in the screenshots comes from TMDB and belongs to its owners. Android TV and Google TV are trademarks of Google LLC.
-Lumos usa Trakt, pero no está avalado ni certificado por Trakt. Este producto usa la API de TMDB, pero no está avalado ni certificado por TMDB. Lumos usa la API de Simkl, pero no está avalado ni certificado por Simkl. Stremio es una marca comercial de sus dueños; Lumos es un proyecto independiente. Las imágenes de películas y series de las capturas vienen de TMDB y pertenecen a sus dueños. Android TV y Google TV son marcas comerciales de Google LLC.
-O Lumos usa o Trakt, mas não é endossado nem certificado pelo Trakt. Este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB. O Lumos usa a API do Simkl, mas não é endossado nem certificado pelo Simkl. Stremio é uma marca registrada dos seus donos; o Lumos é um projeto independente. As imagens de filmes e séries nas capturas de tela vêm do TMDB e pertencem aos seus donos. Android TV e Google TV são marcas registradas da Google LLC.
+Lumos uses Trakt but is not endorsed or certified by Trakt. This product uses the TMDB API but is not endorsed or certified by TMDB. Lumos uses the Simkl API but is not endorsed or certified by Simkl. Stremio is a trademark of its owners; Lumos is an independent project. Movie and series artwork in the screenshots comes from TMDB and belongs to its owners. Android TV and Google TV are trademarks of Google LLC. Netflix, Disney+, Prime Video, Apple TV, Hulu and YouTube are trademarks of their owners, named here only to say which apps Lumos can open. Lumos is not affiliated with or endorsed by any of them.
+Lumos usa Trakt, pero no está avalado ni certificado por Trakt. Este producto usa la API de TMDB, pero no está avalado ni certificado por TMDB. Lumos usa la API de Simkl, pero no está avalado ni certificado por Simkl. Stremio es una marca comercial de sus dueños; Lumos es un proyecto independiente. Las imágenes de películas y series de las capturas vienen de TMDB y pertenecen a sus dueños. Android TV y Google TV son marcas comerciales de Google LLC. Netflix, Disney+, Prime Video, Apple TV, Hulu y YouTube son marcas comerciales de sus dueños y se nombran aquí solo para decir qué apps puede abrir Lumos. Lumos no está afiliado a ninguna de ellas ni cuenta con su aval.
+O Lumos usa o Trakt, mas não é endossado nem certificado pelo Trakt. Este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB. O Lumos usa a API do Simkl, mas não é endossado nem certificado pelo Simkl. Stremio é uma marca registrada dos seus donos; o Lumos é um projeto independente. As imagens de filmes e séries nas capturas de tela vêm do TMDB e pertencem aos seus donos. Android TV e Google TV são marcas registradas da Google LLC. Netflix, Disney+, Prime Video, Apple TV, Hulu e YouTube são marcas registradas dos seus donos e aparecem aqui só para dizer quais apps o Lumos consegue abrir. O Lumos não é afiliado a nenhuma delas nem endossado por elas.
+
+# ---- 0.9.7: languages, streaming apps, Watchlist
+In English, Spanish and Portuguese
+En español, inglés y portugués
+Em português, inglês e espanhol
+
+A Watchlist tab puts what you saved in rows, with tonight's best picks first
+La pestaña Mi lista ordena lo que guardaste en filas, con lo mejor para esta noche primero
+A aba Minha lista organiza o que você salvou em fileiras, com as melhores escolhas para hoje à noite primeiro
+
+Titles and story lines in your language: English, Spanish or Portuguese
+Títulos y sinopsis en tu idioma: español, inglés o portugués
+Títulos e sinopses no seu idioma: português, inglês ou espanhol
+
+Netflix, Disney+ and your other apps, too.
+Netflix, Disney+ y tus otras apps también.
+Netflix, Disney+ e seus outros apps também.
+
+You don't need Stremio. A title opens in the streaming app that has it, and an episode opens on that episode in Netflix, Disney+, Prime Video, Apple TV and Hulu, not on the first one. What you left halfway in Disney+ or Netflix shows up in Continue watching, with Lumos's artwork, and resumes in that app.
+No necesitas Stremio. Un título se abre en la app de streaming que lo tiene, y un episodio se abre en ese mismo episodio en Netflix, Disney+, Prime Video, Apple TV y Hulu, no en el primero. Lo que dejaste a la mitad en Disney+ o Netflix aparece en Seguir viendo, con las imágenes de Lumos, y sigue en esa app.
+Você não precisa do Stremio. Um título abre no app de streaming que o tem, e um episódio abre nesse mesmo episódio na Netflix, no Disney+, no Prime Video, na Apple TV e no Hulu, não no primeiro. O que você parou no meio no Disney+ ou na Netflix aparece em Continuar assistindo, com as imagens do Lumos, e continua nesse app.
+
+Hold OK on a card to choose which app opens it
+Mantén OK sobre una tarjeta para elegir qué app la abre
+Segure OK em um card para escolher qual app abre
+
+Finish something you started from Lumos and it counts as watched
+Si terminas algo que empezaste desde Lumos, cuenta como visto
+Terminou algo que começou pelo Lumos? Conta como assistido
+
+A row shows what's new on your services
+Una fila muestra las novedades en tus servicios
+Uma fileira mostra as novidades nos seus serviços
+
+Hold OK on a card
+Mantén OK sobre una tarjeta
+Segure OK em um card
+
+Watch on Netflix
+Ver en Netflix
+Assistir na Netflix
+
+Watch on Disney+
+Ver en Disney+
+Assistir no Disney+
+
+Watch on Prime Video
+Ver en Prime Video
+Assistir no Prime Video
+
+Is Lumos available in Spanish and Portuguese?
+¿Lumos está en español y portugués?
+O Lumos está em português e espanhol?
+
+Yes. Lumos is in English, Spanish and Brazilian Portuguese. It follows your TV's language, or you can pick one in Settings, Appearance, Language. Titles, story lines and title logos come from TMDB in that language, and in English when TMDB has no translation.
+Sí. Lumos está en español, inglés y portugués de Brasil. Sigue el idioma de tu TV, o puedes elegir uno en Ajustes, Apariencia, Idioma. Los títulos, las sinopsis y los logos de los títulos vienen de TMDB en ese idioma, y en inglés cuando TMDB no tiene la traducción.
+Sim. O Lumos está em português do Brasil, inglês e espanhol. Ele segue o idioma da sua TV, ou você pode escolher um em Configurações, Aparência, Idioma. Os títulos, as sinopses e os logos dos títulos vêm do TMDB nesse idioma, e em inglês quando o TMDB não tem a tradução.
+
+Yes. Lumos is in English, Spanish and Brazilian Portuguese, and so are Lumos Setup and the pages you open on your phone. It follows your TV's language, or you can pick one in Settings › Appearance › Language. Titles, story lines and title logos come from TMDB in that language, and in English when TMDB has no translation.
+Sí. Lumos está en español, inglés y portugués de Brasil, igual que Lumos Setup y las páginas que abres en tu teléfono. Sigue el idioma de tu TV, o puedes elegir uno en Ajustes › Apariencia › Idioma. Los títulos, las sinopsis y los logos de los títulos vienen de TMDB en ese idioma, y en inglés cuando TMDB no tiene la traducción.
+Sim. O Lumos está em português do Brasil, inglês e espanhol, assim como o Lumos Setup e as páginas que você abre no celular. Ele segue o idioma da sua TV, ou você pode escolher um em Configurações › Aparência › Idioma. Os títulos, as sinopses e os logos dos títulos vêm do TMDB nesse idioma, e em inglês quando o TMDB não tem a tradução.

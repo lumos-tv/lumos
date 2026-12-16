@@ -9,6 +9,8 @@ Key facts:
 - Lumos Setup makes the Home button work on Android 13+ without adb.
 - No Lumos account, no server, no analytics. Closed source. In English, Spanish and Brazilian Portuguese.
 - Works with the official Stremio app, Stremio Origin and Nuvio. It does not provide streams or addons.
+- Works without Stremio too: opens the exact episode in Netflix, Disney+, Prime Video, Apple TV and Hulu, and shows Continue watching from apps that share it with the TV (Netflix and Disney+ so far). Not affiliated with any of these services.
+- Titles and story lines come from TMDB in the app's language (English, Spanish or Brazilian Portuguese).
 - The stock launcher is never removed or disabled.
 
 ## Pages
