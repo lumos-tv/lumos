@@ -1,0 +1,26 @@
+# Lumos
+
+> Lumos is a home screen (launcher) for Android TV and Google TV. It has no ads or sponsored rows, computes recommendations on the TV itself, and adds one-press play, skip intro and next episode to Stremio. It is made by one independent developer.
+
+Key facts:
+- Works on Android TV and Google TV devices with Android 9.0 or newer.
+- Lumos Basic is free. Lumos Maxima is a one-time $9.99 upgrade (no subscription), with a 7-day trial on every install.
+- Not on the Play Store. Install with Lumos Setup: in the Downloader app on the TV, enter code 5170614.
+- Lumos Setup makes the Home button work on Android 13+ without adb.
+- No Lumos account, no server, no analytics. Closed source. English only.
+- Works with the official Stremio app, Stremio Origin and Nuvio. It does not provide streams or addons.
+- The stock launcher is never removed or disabled.
+
+## Pages
+- [Home](https://lumos-tv.github.io/lumos/): features, pricing, install steps and FAQ
+- [Lumos compared with other launchers](https://lumos-tv.github.io/lumos/compare/): Projectivy, Plume and the Google TV home screen side by side
+- [Lumos vs Projectivy Launcher](https://lumos-tv.github.io/lumos/compare/projectivy-launcher/)
+- [Lumos vs Plume Launcher](https://lumos-tv.github.io/lumos/compare/plume-launcher/)
+- [Lumos vs the Google TV home screen](https://lumos-tv.github.io/lumos/compare/google-tv-home/)
+- [How to remove ads from the Google TV home screen](https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/)
+- [Why the Home button ignores your new launcher](https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/): restricted settings on Android 13+
+- [Stremio on your TV's home screen](https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/)
+
+## Other
+- [Privacy policy](https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md)
+- [Releases](https://github.com/lumos-tv/lumos/releases)

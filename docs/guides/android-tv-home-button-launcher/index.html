@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Why the Home button ignores your new Android TV launcher, and how to fix it</title>
+<meta name="description" content="On Android 13 and newer TVs, the accessibility switch a launcher needs is blocked for sideloaded apps (restricted settings). Three fixes: allow restricted settings, one adb command, or a store-style installer." />
+<link rel="canonical" href="https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0b0b0d" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Lumos" />
+<meta property="og:title" content="Why the Home button ignores your new launcher" />
+<meta property="og:description" content="On Android 13 and newer TVs, the accessibility switch a launcher needs is blocked for sideloaded apps (restricted settings). Three fixes: allow restricted settings, one adb command, or a store-style installer." />
+<meta property="og:url" content="https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/" />
+<meta property="og:image" content="https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" sizes="512x512" href="../../assets/lumos-mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../assets/pages.css" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Why the Home button ignores your new launcher", "description": "On Android 13 and newer TVs, the accessibility switch a launcher needs is blocked for sideloaded apps (restricted settings). Three fixes: allow restricted settings, one adb command, or a store-style installer.", "url": "https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/", "mainEntityOfPage": "https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/", "dateModified": "2026-12-16", "datePublished": "2026-12-16", "inLanguage": "en", "image": "https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg", "author": {"@type": "Person", "name": "The Lumos developer", "url": "https://github.com/lumos-tv"}, "publisher": {"@type": "Organization", "name": "Lumos", "url": "https://lumos-tv.github.io/lumos/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumos", "item": "https://lumos-tv.github.io/lumos/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://lumos-tv.github.io/lumos/guides/"}, {"@type": "ListItem", "position": 3, "name": "Home button and launchers", "item": "https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does the Home button still open Google TV after I install a launcher?", "acceptedAnswer": {"@type": "Answer", "text": "Google TV has no default home app setting. Launchers use an accessibility service to catch the Home key, and on Android 13 and newer that switch is blocked for apps installed from a file until you allow restricted settings."}}, {"@type": "Question", "name": "How do I allow restricted settings on Android TV?", "acceptedAnswer": {"@type": "Answer", "text": "Try to enable the accessibility service once, then open Settings, Apps, the launcher, and choose Allow restricted settings. If your TV does not show it, run: adb shell appops set PACKAGE_NAME ACCESS_RESTRICTED_SETTINGS allow."}}, {"@type": "Question", "name": "Why does a Play Store launcher work when a sideloaded one does not?", "acceptedAnswer": {"@type": "Answer", "text": "The restricted settings rule only applies to apps installed from a downloaded file. Apps installed by a store, or by an installer that uses the same method such as Lumos Setup, are not restricted."}}]}</script>
+</head>
+<body>
+<header class="bar">
+  <a class="wm" href="../../" aria-label="Lumos home"><svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px"><defs><radialGradient id="ng" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFDF5" stop-opacity=".95"/><stop offset="30%" stop-color="#FFEAA6" stop-opacity=".55"/><stop offset="100%" stop-color="#F5CF76" stop-opacity="0"/></radialGradient></defs><circle cx="27" cy="20" r="36" fill="url(#ng)"/><path d="M23.5 24 L30.5 24 L32.2 102 L21.8 102 Z" fill="#fff"/><circle cx="27" cy="102" r="5.2" fill="#fff"/><circle cx="27" cy="20" r="5.6" fill="#FFFDF5"/></svg><span>umos</span></a>
+  <nav class="links" aria-label="Main">
+    <a href="../../#why">Features</a>
+    <a href="../../compare/">Compare</a>
+    <a href="../../guides/">Guides</a>
+    <a class="btn" href="../../LumosSetup.apk">Download</a>
+  </nav>
+</header>
+<main>
+<p class="crumbs"><a href="../../">Lumos</a> / <a href="../../guides/">Guides</a> / Home button and launchers</p>
+<h1>Why the Home button ignores your new launcher</h1>
+<p class="by">By the developer of Lumos · Updated December 2026</p>
+<p class="lede">You installed a launcher on your Google TV, opened it, liked it, and pressed Home. Google's home screen came back. This is the most common problem with launchers on newer TVs, and it has a specific cause.</p>
+
+<h2>Why it happens</h2>
+<p>Phones let you choose a default home app. Most Android TV and Google TV devices don't. So launchers use a workaround: an <b>accessibility service</b> that notices when you press Home and opens the launcher instead.</p>
+<p>Since Android 13, the system blocks that switch for apps installed from a downloaded file. When you try to turn the service on, it is greyed out, or you see <b>Restricted setting: for your security, this setting is currently unavailable</b>. Google added this to stop malware on phones. On a TV, it mostly stops launchers.</p>
+<p>Apps installed from the Play Store are not restricted. That is why a Play Store launcher works on the first try and a sideloaded one doesn't.</p>
+
+<h2>Fix 1: allow restricted settings</h2>
+<ol>
+  <li>Try to turn on the launcher's accessibility service once, so the warning appears. Android only offers the next step after that.</li>
+  <li>Open <b>Settings › Apps</b>, choose the launcher, and look for <b>Allow restricted settings</b>. On phones it is in the three-dot menu at the top right.</li>
+  <li>Go back to <b>Accessibility</b> and turn the service on.</li>
+</ol>
+<p>Many TVs don't show this option at all, because the TV version of Settings has no three-dot menu. If you can't find it, use one of the next two fixes.</p>
+
+<h2>Fix 2: one adb command</h2>
+<p>If you have a computer with adb, and developer options and network debugging are on, run this with the launcher's package name:</p>
+<p><code>adb shell appops set PACKAGE_NAME ACCESS_RESTRICTED_SETTINGS allow</code></p>
+<p>For Lumos the package name is <code>dev.lumos.launcher</code>. After that the accessibility switch works normally. This is for Android 13 and 14. You have to run it again if you uninstall and reinstall the app.</p>
+
+<h2>Fix 3: install it the way a store does</h2>
+<p>The restriction depends on <i>how</i> the app was installed. An app that arrives through a proper installer session, which is what app stores use, is not restricted.</p>
+<p>This is what <b>Lumos Setup</b> does. It is a small app whose only job is to download Lumos and install it that way, so the Home button works with no computer and no hidden menu. It does nothing in the background and you can uninstall it afterwards.</p>
+
+<h2>It worked, then stopped</h2>
+<p>If the Home button opened your launcher for a while and then went back to Google's, the accessibility service was probably stopped. Check these:</p>
+<ul>
+  <li><b>After a restart or an app update.</b> Some brands, TCL among them, stop apps from starting on their own, so the service never comes back. Look in the TV's app settings for an <b>auto-start</b> permission and allow it for the launcher.</li>
+  <li><b>After a system update.</b> A Google TV update can reset accessibility services. Turn it back on.</li>
+</ul>
+
+<h2>Is the accessibility service safe?</h2>
+<p>It is fair to ask, because accessibility services can be powerful. A launcher needs very little: to know that Home was pressed and which app is in front. Check what the launcher you use declares. Lumos's service cannot read what is on screen and never sees text you type. The details are in its <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">privacy policy</a>.</p>
+<h2>Short answers</h2>
+<h3>Why does the Home button still open Google TV after I install a launcher?</h3>
+<p>Google TV has no default home app setting. Launchers use an accessibility service to catch the Home key, and on Android 13 and newer that switch is blocked for apps installed from a file until you allow restricted settings.</p>
+<h3>How do I allow restricted settings on Android TV?</h3>
+<p>Try to enable the accessibility service once, then open Settings, Apps, the launcher, and choose Allow restricted settings. If your TV does not show it, run: adb shell appops set PACKAGE_NAME ACCESS_RESTRICTED_SETTINGS allow.</p>
+<h3>Why does a Play Store launcher work when a sideloaded one does not?</h3>
+<p>The restricted settings rule only applies to apps installed from a downloaded file. Apps installed by a store, or by an installer that uses the same method such as Lumos Setup, are not restricted.</p>
+
+<section class="get">
+  <h2>If you want to try Lumos</h2>
+  <p>On your TV, open the <b>Downloader</b> app and enter <b class="code">5170614</b>. That downloads Lumos Setup, which installs Lumos. The basic home screen is free and every install starts with seven days of everything. The <a href="../../#install">install steps</a> are on the home page.</p>
+  <p><a class="btn" href="../../LumosSetup.apk">Download Lumos Setup</a></p>
+</section>
+
+</main>
+<footer>
+  <nav aria-label="Footer">
+    <a href="../../">Home</a>
+    <a href="../../compare/">Compare</a>
+    <a href="../../guides/">Guides</a>
+    <a href="https://github.com/lumos-tv/lumos/releases">Releases</a>
+    <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">Privacy</a>
+    <a href="https://github.com/lumos-tv/lumos">GitHub</a>
+  </nav>
+  <p>Lumos is an independent project. Projectivy Launcher, Plume Launcher, Stremio, Nuvio, Trakt and Simkl belong to their owners and are not affiliated with Lumos. Android TV and Google TV are trademarks of Google LLC.</p>
+</footer>
+</body>
+</html>

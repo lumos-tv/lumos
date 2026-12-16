@@ -75,7 +75,7 @@ No subscriptions. Every install starts with a 7-day Maxima trial, and a Maxima l
 
 ## Getting started
 
-1. Get **Lumos Setup** on your TV: open a downloader app and enter `lumos-tv.github.io/lumos/LumosSetup.apk`, or send [the file](https://lumos-tv.github.io/lumos/LumosSetup.apk) from your phone.
+1. Get **Lumos Setup** on your TV: open the **Downloader** app and enter the code **`5170614`**. Or enter `lumos-tv.github.io/lumos/LumosSetup.apk` in any downloader, or send [the file](https://lumos-tv.github.io/lumos/LumosSetup.apk) from your phone.
 2. Open Lumos Setup and press **Install Lumos**. It installs the latest version the way an app store does, so the Home button works on every TV. Then open **Lumos** and scan the welcome QR code to set it up from your phone.
 3. Connect Stremio, Trakt or Simkl if you use them. All optional.
 4. Make it your Home screen from **Settings › Home › Lumos as Home**. Your stock launcher stays installed, untouched.
