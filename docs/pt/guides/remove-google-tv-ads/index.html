@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Como remover os anúncios da tela inicial do Google TV (2026)</title>
+<meta name="description" content="Dois jeitos de se livrar dos anúncios e das fileiras patrocinadas no Google TV: o modo Somente apps nas Configurações, ou um launcher diferente como Projectivy, Plume ou Lumos. O que você perde com cada um." />
+<link rel="canonical" href="https://lumos-tv.github.io/lumos/pt/guides/remove-google-tv-ads/" />
+<link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/" />
+<link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/remove-google-tv-ads/" />
+<link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/remove-google-tv-ads/" />
+<link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0b0b0d" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Lumos" />
+<meta property="og:title" content="Como remover os anúncios da tela inicial do Google TV" />
+<meta property="og:description" content="Dois jeitos de se livrar dos anúncios e das fileiras patrocinadas no Google TV: o modo Somente apps nas Configurações, ou um launcher diferente como Projectivy, Plume ou Lumos. O que você perde com cada um." />
+<meta property="og:url" content="https://lumos-tv.github.io/lumos/pt/guides/remove-google-tv-ads/" />
+<meta property="og:image" content="https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" sizes="512x512" href="../../../assets/lumos-mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../../assets/pages.css" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Como remover os anúncios da tela inicial do Google TV", "description": "Dois jeitos de se livrar dos anúncios e das fileiras patrocinadas no Google TV: o modo Somente apps nas Configurações, ou um launcher diferente como Projectivy, Plume ou Lumos. O que você perde com cada um.", "url": "https://lumos-tv.github.io/lumos/pt/guides/remove-google-tv-ads/", "mainEntityOfPage": "https://lumos-tv.github.io/lumos/pt/guides/remove-google-tv-ads/", "dateModified": "2026-12-16", "datePublished": "2026-12-16", "inLanguage": "pt-BR", "image": "https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg", "author": {"@type": "Person", "name": "O desenvolvedor do Lumos", "url": "https://github.com/lumos-tv"}, "publisher": {"@type": "Organization", "name": "Lumos", "url": "https://lumos-tv.github.io/lumos/pt/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumos", "item": "https://lumos-tv.github.io/lumos/pt/"}, {"@type": "ListItem", "position": 2, "name": "Guias", "item": "https://lumos-tv.github.io/lumos/pt/guides/"}, {"@type": "ListItem", "position": 3, "name": "Remover os anúncios do Google TV", "item": "https://lumos-tv.github.io/lumos/pt/guides/remove-google-tv-ads/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Dá para desativar os anúncios no Google TV?", "acceptedAnswer": {"@type": "Answer", "text": "Não totalmente com uma configuração. O modo Somente apps (Configurações, Contas e login, sua conta) remove as fileiras de recomendações, mas um banner em destaque pode continuar. Um launcher diferente como Projectivy, Plume ou Lumos não tem nenhum anúncio do Google."}}, {"@type": "Question", "name": "O que você perde no modo Somente apps do Google TV?", "acceptedAnswer": {"@type": "Answer", "text": "As recomendações do Google, a fileira Continuar assistindo, sua lista de interesses e os filmes comprados na tela inicial, e os resultados de busca por voz do Assistente."}}, {"@type": "Question", "name": "É seguro desativar o launcher do Google TV com adb?", "acceptedAnswer": {"@type": "Answer", "text": "É arriscado. Em algumas TVs, partes das Configurações e a busca por voz dependem dele, e uma atualização do sistema pode deixar a TV sem tela inicial. Usar outro launcher por cima é mais seguro."}}]}</script>
+</head>
+<body>
+<header class="bar">
+  <a class="wm" href="../../" aria-label="Página inicial do Lumos"><svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px"><defs><radialGradient id="ng" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFDF5" stop-opacity=".95"/><stop offset="30%" stop-color="#FFEAA6" stop-opacity=".55"/><stop offset="100%" stop-color="#F5CF76" stop-opacity="0"/></radialGradient></defs><circle cx="27" cy="20" r="36" fill="url(#ng)"/><path d="M23.5 24 L30.5 24 L32.2 102 L21.8 102 Z" fill="#fff"/><circle cx="27" cy="102" r="5.2" fill="#fff"/><circle cx="27" cy="20" r="5.6" fill="#FFFDF5"/></svg><span>umos</span></a>
+  <nav class="links" aria-label="Principal">
+    <a href="../../#why">Recursos</a>
+    <a href="../../compare/">Comparar</a>
+    <a href="../../guides/">Guias</a>
+    <a class="btn" href="../../../LumosSetup.apk">Baixar</a>
+  </nav>
+</header>
+<main>
+<p class="crumbs"><a href="../../">Lumos</a> / <a href="../../guides/">Guias</a> / Remover os anúncios do Google TV</p>
+<h1>Como remover os anúncios da tela inicial do Google TV</h1>
+<p class="by">Pelo desenvolvedor do Lumos · Atualizado em dezembro de 2026</p>
+<p class="lede">Não dá para desligar os anúncios da tela inicial do Google TV com uma única configuração. Existem duas opções de verdade. Uma já vem na TV e leva um minuto. A outra é usar uma tela inicial diferente.</p>
+
+<h2>Opção 1: modo Somente apps</h2>
+<p>É uma configuração do próprio Google. Ela oculta as fileiras de recomendações e deixa seus apps.</p>
+<ol>
+  <li>Abra as <b>Configurações</b> na TV.</li>
+  <li>Vá em <b>Contas e login</b> e selecione sua conta.</li>
+  <li>Ative o <b>Modo Somente apps</b> e confirme.</li>
+</ol>
+<p>O que você perde:</p>
+<ul>
+  <li>As recomendações do Google e a fileira Continuar assistindo.</li>
+  <li>Sua lista de interesses, e os filmes que você comprou no Google, na tela inicial.</li>
+  <li>Os resultados de busca por voz do Google Assistente.</li>
+</ul>
+<p>A tela inicial fica com um banner em destaque e uma fileira de apps. Em algumas TVs o banner continua mostrando títulos promovidos, então isso reduz os anúncios e nem sempre acaba com eles.</p>
+
+<h3>No Android TV mais antigo (não Google TV)</h3>
+<p>Vá em <b>Configurações › Preferências do dispositivo › Tela inicial</b>. Ali você pode desativar as prévias de vídeo e áudio e remover os canais dos apps que não usa. A fileira patrocinada do topo normalmente continua.</p>
+
+<h2>Opção 2: um launcher diferente</h2>
+<p>Um launcher é um app que desenha a própria tela inicial. Os anúncios pertencem à tela inicial do Google, então eles não aparecem em outra. Seus apps, suas contas e suas configurações continuam iguais.</p>
+<p>Três que valem uma olhada:</p>
+<ul>
+  <li><b>Projectivy Launcher.</b> Está na Play Store, é quase todo grátis e muito personalizável. Uma boa escolha para começar.</li>
+  <li><b>Plume Launcher.</b> De código aberto e com cerca de meio megabyte. Mostra seus apps e seu próximo episódio.</li>
+  <li><b>Lumos.</b> O que eu faço. Mostra recomendações calculadas na TV e tem extras para o Stremio. A versão básica é grátis.</li>
+</ul>
+<p>A <a href="../../compare/">página de comparação</a> coloca os três lado a lado.</p>
+
+<h3>O porém: o botão Início</h3>
+<p>O Google TV não tem uma configuração de app de início padrão. Um launcher só abre com o botão Início por meio de um serviço de acessibilidade, e no Android 13 e nos mais novos essa chave pode ficar bloqueada para apps que você instalou por um arquivo. Se o seu launcher continua perdendo para o do Google quando você aperta Início, leia <a href="../../guides/android-tv-home-button-launcher/">por que o botão Início ignora seu novo launcher</a>.</p>
+
+<h2>O que eu não faria</h2>
+<p>Alguns guias sugerem desativar o pacote do launcher do Google com adb. Funciona até parar de funcionar. Em algumas TVs, partes das Configurações e a busca por voz param de funcionar, e depois de uma atualização do sistema você pode acabar com uma tela preta onde ficava a tela inicial. Um launcher que fica por cima é mais seguro, porque você sempre pode voltar.</p>
+<p>Bloquear servidores de anúncios no roteador ajuda com os anúncios dentro de alguns apps. Faz pouca diferença na tela inicial, porque os títulos promovidos vêm dos mesmos servidores que o resto do conteúdo.</p>
+<h2>Respostas rápidas</h2>
+<h3>Dá para desativar os anúncios no Google TV?</h3>
+<p>Não totalmente com uma configuração. O modo Somente apps (Configurações, Contas e login, sua conta) remove as fileiras de recomendações, mas um banner em destaque pode continuar. Um launcher diferente como Projectivy, Plume ou Lumos não tem nenhum anúncio do Google.</p>
+<h3>O que você perde no modo Somente apps do Google TV?</h3>
+<p>As recomendações do Google, a fileira Continuar assistindo, sua lista de interesses e os filmes comprados na tela inicial, e os resultados de busca por voz do Assistente.</p>
+<h3>É seguro desativar o launcher do Google TV com adb?</h3>
+<p>É arriscado. Em algumas TVs, partes das Configurações e a busca por voz dependem dele, e uma atualização do sistema pode deixar a TV sem tela inicial. Usar outro launcher por cima é mais seguro.</p>
+
+<section class="get">
+  <h2>Se quiser experimentar o Lumos</h2>
+  <p>Na sua TV, abra o app <b>Downloader</b> e digite <b class="code">5170614</b>. Isso baixa o Lumos Setup, que instala o Lumos. A tela inicial básica é grátis e toda instalação começa com sete dias de tudo liberado. Os <a href="../../#install">passos de instalação</a> estão na página inicial.</p>
+  <p><a class="btn" href="../../../LumosSetup.apk">Baixar o Lumos Setup</a></p>
+</section>
+
+</main>
+<footer>
+  <nav aria-label="Rodapé">
+    <a href="../../">Início</a>
+    <a href="../../compare/">Comparar</a>
+    <a href="../../guides/">Guias</a>
+    <a href="https://github.com/lumos-tv/lumos/releases">Versões</a>
+    <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">Privacidade</a>
+    <a href="https://github.com/lumos-tv/lumos">GitHub</a>
+  </nav>
+  <nav class="langs" aria-label="Idioma">
+    <a href="../../../guides/remove-google-tv-ads/" lang="en" hreflang="en">English</a>
+    <a href="../../../es/guides/remove-google-tv-ads/" lang="es" hreflang="es">Español</a>
+    <span aria-current="true">Português</span>
+  </nav>
+  <p>O Lumos é um projeto independente. Projectivy Launcher, Plume Launcher, Stremio, Nuvio, Trakt e Simkl pertencem aos seus donos e não têm afiliação com o Lumos. Android TV e Google TV são marcas registradas da Google LLC.</p>
+</footer>
+</body>
+</html>

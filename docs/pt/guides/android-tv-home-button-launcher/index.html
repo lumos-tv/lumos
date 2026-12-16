@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Por que o botão Início ignora seu novo launcher de Android TV, e como resolver</title>
+<meta name="description" content="Nas TVs com Android 13 e mais novos, a chave de acessibilidade de que um launcher precisa fica bloqueada para apps instalados por um arquivo (configurações restritas). Três soluções: permitir configurações restritas, um comando adb ou um instalador no estilo de loja." />
+<link rel="canonical" href="https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/" />
+<link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/" />
+<link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/android-tv-home-button-launcher/" />
+<link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/" />
+<link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0b0b0d" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Lumos" />
+<meta property="og:title" content="Por que o botão Início ignora seu novo launcher" />
+<meta property="og:description" content="Nas TVs com Android 13 e mais novos, a chave de acessibilidade de que um launcher precisa fica bloqueada para apps instalados por um arquivo (configurações restritas). Três soluções: permitir configurações restritas, um comando adb ou um instalador no estilo de loja." />
+<meta property="og:url" content="https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/" />
+<meta property="og:image" content="https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" sizes="512x512" href="../../../assets/lumos-mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../../assets/pages.css" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Por que o botão Início ignora seu novo launcher", "description": "Nas TVs com Android 13 e mais novos, a chave de acessibilidade de que um launcher precisa fica bloqueada para apps instalados por um arquivo (configurações restritas). Três soluções: permitir configurações restritas, um comando adb ou um instalador no estilo de loja.", "url": "https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/", "mainEntityOfPage": "https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/", "dateModified": "2026-12-16", "datePublished": "2026-12-16", "inLanguage": "pt-BR", "image": "https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg", "author": {"@type": "Person", "name": "O desenvolvedor do Lumos", "url": "https://github.com/lumos-tv"}, "publisher": {"@type": "Organization", "name": "Lumos", "url": "https://lumos-tv.github.io/lumos/pt/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumos", "item": "https://lumos-tv.github.io/lumos/pt/"}, {"@type": "ListItem", "position": 2, "name": "Guias", "item": "https://lumos-tv.github.io/lumos/pt/guides/"}, {"@type": "ListItem", "position": 3, "name": "O botão Início e os launchers", "item": "https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Por que o botão Início continua abrindo o Google TV depois que instalo um launcher?", "acceptedAnswer": {"@type": "Answer", "text": "O Google TV não tem uma configuração de app de início padrão. Os launchers usam um serviço de acessibilidade para capturar a tecla Início, e no Android 13 e nos mais novos essa chave fica bloqueada para apps instalados por um arquivo até você permitir configurações restritas."}}, {"@type": "Question", "name": "Como permito configurações restritas no Android TV?", "acceptedAnswer": {"@type": "Answer", "text": "Tente ativar uma vez o serviço de acessibilidade, depois abra Configurações, Apps, o launcher, e escolha Permitir configurações restritas. Se a sua TV não mostrar a opção, execute: adb shell appops set PACKAGE_NAME ACCESS_RESTRICTED_SETTINGS allow."}}, {"@type": "Question", "name": "Por que um launcher da Play Store funciona e um instalado por arquivo não?", "acceptedAnswer": {"@type": "Answer", "text": "A regra das configurações restritas só vale para apps instalados por um arquivo baixado. Apps instalados por uma loja, ou por um instalador que usa o mesmo método, como o Lumos Setup, não ficam restritos."}}]}</script>
+</head>
+<body>
+<header class="bar">
+  <a class="wm" href="../../" aria-label="Página inicial do Lumos"><svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px"><defs><radialGradient id="ng" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFDF5" stop-opacity=".95"/><stop offset="30%" stop-color="#FFEAA6" stop-opacity=".55"/><stop offset="100%" stop-color="#F5CF76" stop-opacity="0"/></radialGradient></defs><circle cx="27" cy="20" r="36" fill="url(#ng)"/><path d="M23.5 24 L30.5 24 L32.2 102 L21.8 102 Z" fill="#fff"/><circle cx="27" cy="102" r="5.2" fill="#fff"/><circle cx="27" cy="20" r="5.6" fill="#FFFDF5"/></svg><span>umos</span></a>
+  <nav class="links" aria-label="Principal">
+    <a href="../../#why">Recursos</a>
+    <a href="../../compare/">Comparar</a>
+    <a href="../../guides/">Guias</a>
+    <a class="btn" href="../../../LumosSetup.apk">Baixar</a>
+  </nav>
+</header>
+<main>
+<p class="crumbs"><a href="../../">Lumos</a> / <a href="../../guides/">Guias</a> / O botão Início e os launchers</p>
+<h1>Por que o botão Início ignora seu novo launcher</h1>
+<p class="by">Pelo desenvolvedor do Lumos · Atualizado em dezembro de 2026</p>
+<p class="lede">Você instalou um launcher no seu Google TV, abriu, gostou e apertou Início. A tela inicial do Google voltou. Esse é o problema mais comum com launchers nas TVs mais novas, e ele tem uma causa específica.</p>
+
+<h2>Por que acontece</h2>
+<p>Os celulares deixam você escolher um app de início padrão. A maioria dos aparelhos com Android TV e Google TV não deixa. Por isso os launchers usam um atalho: um <b>serviço de acessibilidade</b> que percebe quando você aperta Início e abre o launcher no lugar.</p>
+<p>Desde o Android 13, o sistema bloqueia essa chave para apps instalados por um arquivo baixado. Quando você tenta ativar o serviço, ele aparece esmaecido, ou você vê <b>Configuração restrita: para sua segurança, essa configuração está indisponível no momento</b>. O Google criou isso para barrar malware em celulares. Em uma TV, o que ele mais barra são launchers.</p>
+<p>Os apps instalados pela Play Store não têm essa restrição. É por isso que um launcher da Play Store funciona de primeira e um instalado por arquivo não.</p>
+
+<h2>Solução 1: permitir configurações restritas</h2>
+<ol>
+  <li>Tente ativar uma vez o serviço de acessibilidade do launcher, para o aviso aparecer. O Android só oferece o passo seguinte depois disso.</li>
+  <li>Abra <b>Configurações › Apps</b>, escolha o launcher e procure <b>Permitir configurações restritas</b>. Nos celulares fica no menu de três pontos, no canto superior direito.</li>
+  <li>Volte para <b>Acessibilidade</b> e ative o serviço.</li>
+</ol>
+<p>Muitas TVs nem mostram essa opção, porque a versão das Configurações para TV não tem menu de três pontos. Se você não encontrar, use uma das duas soluções seguintes.</p>
+
+<h2>Solução 2: um comando adb</h2>
+<p>Se você tem um computador com adb, e as opções do desenvolvedor e a depuração de rede estão ativadas, execute isto com o nome do pacote do launcher:</p>
+<p><code>adb shell appops set PACKAGE_NAME ACCESS_RESTRICTED_SETTINGS allow</code></p>
+<p>Para o Lumos, o nome do pacote é <code>dev.lumos.launcher</code>. Depois disso, a chave de acessibilidade funciona normalmente. Isso vale para o Android 13 e o 14. É preciso executar de novo se você desinstalar e reinstalar o app.</p>
+
+<h2>Solução 3: instalar do jeito que uma loja faz</h2>
+<p>A restrição depende de <i>como</i> o app foi instalado. Um app que chega por uma sessão de instalação de verdade, que é o que as lojas de apps usam, não fica restrito.</p>
+<p>É isso que o <b>Lumos Setup</b> faz. É um app pequeno cuja única tarefa é baixar o Lumos e instalar desse jeito, para o botão Início funcionar sem computador e sem menu escondido. Ele não faz nada em segundo plano e você pode desinstalar depois.</p>
+
+<h2>Funcionou e depois parou</h2>
+<p>Se o botão Início abriu seu launcher por um tempo e depois voltou para o do Google, o serviço de acessibilidade provavelmente foi interrompido. Confira o seguinte:</p>
+<ul>
+  <li><b>Depois de reiniciar ou de atualizar o app.</b> Algumas marcas, a TCL entre elas, impedem os apps de iniciarem sozinhos, então o serviço nunca volta. Procure nas configurações de apps da TV uma permissão de <b>início automático</b> e libere para o launcher.</li>
+  <li><b>Depois de uma atualização do sistema.</b> Uma atualização do Google TV pode redefinir os serviços de acessibilidade. Ative de novo.</li>
+</ul>
+
+<h2>O serviço de acessibilidade é seguro?</h2>
+<p>É justo perguntar, porque serviços de acessibilidade podem ser poderosos. Um launcher precisa de muito pouco: saber que Início foi apertado e qual app está na frente. Confira o que o launcher que você usa declara. O serviço do Lumos não consegue ler o que está na tela e nunca vê o texto que você digita. Os detalhes estão na <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">política de privacidade</a>.</p>
+<h2>Respostas rápidas</h2>
+<h3>Por que o botão Início continua abrindo o Google TV depois que instalo um launcher?</h3>
+<p>O Google TV não tem uma configuração de app de início padrão. Os launchers usam um serviço de acessibilidade para capturar a tecla Início, e no Android 13 e nos mais novos essa chave fica bloqueada para apps instalados por um arquivo até você permitir configurações restritas.</p>
+<h3>Como permito configurações restritas no Android TV?</h3>
+<p>Tente ativar uma vez o serviço de acessibilidade, depois abra Configurações, Apps, o launcher, e escolha Permitir configurações restritas. Se a sua TV não mostrar a opção, execute: adb shell appops set PACKAGE_NAME ACCESS_RESTRICTED_SETTINGS allow.</p>
+<h3>Por que um launcher da Play Store funciona e um instalado por arquivo não?</h3>
+<p>A regra das configurações restritas só vale para apps instalados por um arquivo baixado. Apps instalados por uma loja, ou por um instalador que usa o mesmo método, como o Lumos Setup, não ficam restritos.</p>
+
+<section class="get">
+  <h2>Se quiser experimentar o Lumos</h2>
+  <p>Na sua TV, abra o app <b>Downloader</b> e digite <b class="code">5170614</b>. Isso baixa o Lumos Setup, que instala o Lumos. A tela inicial básica é grátis e toda instalação começa com sete dias de tudo liberado. Os <a href="../../#install">passos de instalação</a> estão na página inicial.</p>
+  <p><a class="btn" href="../../../LumosSetup.apk">Baixar o Lumos Setup</a></p>
+</section>
+
+</main>
+<footer>
+  <nav aria-label="Rodapé">
+    <a href="../../">Início</a>
+    <a href="../../compare/">Comparar</a>
+    <a href="../../guides/">Guias</a>
+    <a href="https://github.com/lumos-tv/lumos/releases">Versões</a>
+    <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">Privacidade</a>
+    <a href="https://github.com/lumos-tv/lumos">GitHub</a>
+  </nav>
+  <nav class="langs" aria-label="Idioma">
+    <a href="../../../guides/android-tv-home-button-launcher/" lang="en" hreflang="en">English</a>
+    <a href="../../../es/guides/android-tv-home-button-launcher/" lang="es" hreflang="es">Español</a>
+    <span aria-current="true">Português</span>
+  </nav>
+  <p>O Lumos é um projeto independente. Projectivy Launcher, Plume Launcher, Stremio, Nuvio, Trakt e Simkl pertencem aos seus donos e não têm afiliação com o Lumos. Android TV e Google TV são marcas registradas da Google LLC.</p>
+</footer>
+</body>
+</html>

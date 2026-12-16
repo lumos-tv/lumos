@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Stremio en la pantalla de inicio de tu TV: Seguir viendo, un solo botón, saltar intro</title>
+<meta name="description" content="Cómo tener el Seguir viendo de Stremio en la pantalla de inicio de Android TV o Google TV, iniciar el stream correcto con un solo botón y saltar las intros. Qué hace Lumos, cómo funciona y dónde se queda corto." />
+<link rel="canonical" href="https://lumos-tv.github.io/lumos/es/guides/stremio-android-tv-home-screen/" />
+<link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/" />
+<link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/stremio-android-tv-home-screen/" />
+<link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/stremio-android-tv-home-screen/" />
+<link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0b0b0d" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Lumos" />
+<meta property="og:title" content="Stremio en la pantalla de inicio de tu TV" />
+<meta property="og:description" content="Cómo tener el Seguir viendo de Stremio en la pantalla de inicio de Android TV o Google TV, iniciar el stream correcto con un solo botón y saltar las intros. Qué hace Lumos, cómo funciona y dónde se queda corto." />
+<meta property="og:url" content="https://lumos-tv.github.io/lumos/es/guides/stremio-android-tv-home-screen/" />
+<meta property="og:image" content="https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" sizes="512x512" href="../../../assets/lumos-mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../../assets/pages.css" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Stremio en la pantalla de inicio de tu TV", "description": "Cómo tener el Seguir viendo de Stremio en la pantalla de inicio de Android TV o Google TV, iniciar el stream correcto con un solo botón y saltar las intros. Qué hace Lumos, cómo funciona y dónde se queda corto.", "url": "https://lumos-tv.github.io/lumos/es/guides/stremio-android-tv-home-screen/", "mainEntityOfPage": "https://lumos-tv.github.io/lumos/es/guides/stremio-android-tv-home-screen/", "dateModified": "2026-12-16", "datePublished": "2026-12-16", "inLanguage": "es", "image": "https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg", "author": {"@type": "Person", "name": "El desarrollador de Lumos", "url": "https://github.com/lumos-tv"}, "publisher": {"@type": "Organization", "name": "Lumos", "url": "https://lumos-tv.github.io/lumos/es/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumos", "item": "https://lumos-tv.github.io/lumos/es/"}, {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://lumos-tv.github.io/lumos/es/guides/"}, {"@type": "ListItem", "position": 3, "name": "Stremio en la pantalla de inicio", "item": "https://lumos-tv.github.io/lumos/es/guides/stremio-android-tv-home-screen/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo pongo el Seguir viendo de Stremio en la pantalla de inicio de Google TV?", "acceptedAnswer": {"@type": "Answer", "text": "Usa un launcher que lo muestre. Launchers como Plume leen la lista Watch Next de Android TV. Lumos inicia sesión en tu cuenta de Stremio y muestra directamente el Seguir viendo de tu biblioteca, combinado con Trakt y Simkl si los usas."}}, {"@type": "Question", "name": "¿Se pueden saltar las intros en Stremio en Android TV?", "acceptedAnswer": {"@type": "Answer", "text": "Con Lumos, sí, en los episodios cubiertos por las bases de datos comunitarias de intros. Lumos muestra un botón Saltar sobre el reproductor de Stremio y adelanta hasta después de la intro. Stremio Origin tiene su propio botón para saltar."}}, {"@type": "Question", "name": "¿Lumos ofrece streams o addons?", "acceptedAnswer": {"@type": "Answer", "text": "No. Lumos usa los addons ya instalados en tu cuenta de Stremio y reproduce a través de Stremio, Stremio Origin o Nuvio."}}]}</script>
+</head>
+<body>
+<header class="bar">
+  <a class="wm" href="../../" aria-label="Inicio de Lumos"><svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px"><defs><radialGradient id="ng" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFDF5" stop-opacity=".95"/><stop offset="30%" stop-color="#FFEAA6" stop-opacity=".55"/><stop offset="100%" stop-color="#F5CF76" stop-opacity="0"/></radialGradient></defs><circle cx="27" cy="20" r="36" fill="url(#ng)"/><path d="M23.5 24 L30.5 24 L32.2 102 L21.8 102 Z" fill="#fff"/><circle cx="27" cy="102" r="5.2" fill="#fff"/><circle cx="27" cy="20" r="5.6" fill="#FFFDF5"/></svg><span>umos</span></a>
+  <nav class="links" aria-label="Principal">
+    <a href="../../#why">Funciones</a>
+    <a href="../../compare/">Comparar</a>
+    <a href="../../guides/">Guías</a>
+    <a class="btn" href="../../../LumosSetup.apk">Descargar</a>
+  </nav>
+</header>
+<main>
+<p class="crumbs"><a href="../../">Lumos</a> / <a href="../../guides/">Guías</a> / Stremio en la pantalla de inicio</p>
+<h1>Stremio en la pantalla de inicio de tu TV</h1>
+<p class="by">Por el desarrollador de Lumos · Actualizado en diciembre de 2026</p>
+<p class="lede">Stremio en una TV es bueno para encontrar cosas y no tanto para la rutina diaria. Para seguir una serie abres la app, buscas la serie, eliges el episodio, eliges un stream y esperas. Esta página explica cómo acortar eso, y cómo lo hace Lumos.</p>
+
+<h2>Seguir viendo en la pantalla de inicio</h2>
+<p>Hay dos formas de llevarlo ahí.</p>
+<ul>
+  <li><b>A través de Android TV.</b> Las apps pueden publicar lo que estabas viendo en una lista del sistema llamada Watch Next. Un launcher que lee esa lista, como Plume o la pantalla de inicio de Google TV, muestra lo que la app haya publicado.</li>
+  <li><b>A través de tu cuenta de Stremio.</b> Lumos inicia sesión en Stremio con un código desde tu teléfono y lee tu biblioteca directamente. Así muestra el mismo Seguir viendo que ves dentro de Stremio, con el progreso, en cualquier TV donde hayas iniciado sesión.</li>
+</ul>
+<p>Si también usas Trakt o Simkl, Lumos combina los tres en una sola fila y quita los duplicados.</p>
+
+<h2>Reproducción con un solo botón</h2>
+<p>Stremio te pide que elijas un stream cada vez. Lumos tiene una función llamada Instant Play que elige por ti. Defines una vez tu calidad e idioma preferidos. Cuando presionas Reproducir, Lumos les pide streams a tus addons de Stremio, elige el que mejor coincide y se lo pasa al reproductor de Stremio.</p>
+<p>Solo usa los addons que ya tienes en Stremio. Lumos no ofrece streams ni addons propios. Si prefieres elegir tú, hay un ajuste para que Reproducir abra siempre la lista de streams.</p>
+
+<figure><img src="../../../assets/v3/home-hawkeye-960.webp" alt="Inicio de Lumos con una serie seleccionada y una fila Seguir viendo" width="960" height="540" loading="lazy" /><figcaption>Seguir viendo en el Inicio de Lumos, leído de la biblioteca de Stremio.</figcaption></figure>
+
+<h2>Saltar intro, saltar resumen y siguiente episodio</h2>
+<p>Mientras Stremio reproduce, Lumos muestra un pequeño botón Saltar sobre el reproductor en el momento justo. Así funciona:</p>
+<ul>
+  <li>Los tiempos vienen de bases de datos comunitarias con los tiempos de intros y resúmenes (TheIntroDB, IntroDB y SkipDB). Lumos solo les envía los identificadores del título y del episodio.</li>
+  <li>Lumos lee la posición de reproducción a través de los controles multimedia de Android. Por eso pide acceso a notificaciones.</li>
+  <li>Cuando presionas Saltar, adelanta el reproductor de Stremio hasta el final de la intro.</li>
+</ul>
+<p>El límite es la cobertura. Las series populares están bien cubiertas y las menos conocidas muchas veces no. Cuando no hay tiempos, no aparece ningún botón.</p>
+
+<h2>Stremio Origin y Nuvio</h2>
+<p>Lumos también funciona con los dos clientes alternativos, con diferencias.</p>
+<ul>
+  <li><b>Stremio Origin.</b> Reproducir abre el título directo en Origin. Reanuda el stream que tenías, o inicia el mejor si activaste "Play the best stream automatically" en Origin. Origin muestra sus propios botones para saltar la intro y pasar al siguiente episodio, así que Lumos no interviene. Desactiva Profiles › Ask at start en Origin, o cada inicio se detendrá en el selector de perfiles.</li>
+  <li><b>Nuvio.</b> Reproducir abre la película o el episodio exacto en la lista de streams de Nuvio. Activa la reproducción automática de streams en Nuvio para que empiece al instante. Conecta Trakt en los dos para mantener tu historial sincronizado.</li>
+</ul>
+
+<h2>Lo que Lumos no hace</h2>
+<ul>
+  <li>No es un cliente de Stremio. Sigues necesitando tener instalado Stremio, Origin o Nuvio para reproducir algo.</li>
+  <li>No incluye addons ni contenido.</li>
+  <li>Instant Play y los saltos son parte de la mejora de pago. Están incluidos en la prueba de siete días.</li>
+</ul>
+<h2>Respuestas breves</h2>
+<h3>¿Cómo pongo el Seguir viendo de Stremio en la pantalla de inicio de Google TV?</h3>
+<p>Usa un launcher que lo muestre. Launchers como Plume leen la lista Watch Next de Android TV. Lumos inicia sesión en tu cuenta de Stremio y muestra directamente el Seguir viendo de tu biblioteca, combinado con Trakt y Simkl si los usas.</p>
+<h3>¿Se pueden saltar las intros en Stremio en Android TV?</h3>
+<p>Con Lumos, sí, en los episodios cubiertos por las bases de datos comunitarias de intros. Lumos muestra un botón Saltar sobre el reproductor de Stremio y adelanta hasta después de la intro. Stremio Origin tiene su propio botón para saltar.</p>
+<h3>¿Lumos ofrece streams o addons?</h3>
+<p>No. Lumos usa los addons ya instalados en tu cuenta de Stremio y reproduce a través de Stremio, Stremio Origin o Nuvio.</p>
+
+<section class="get">
+  <h2>Si quieres probar Lumos</h2>
+  <p>En tu TV, abre la app <b>Downloader</b> e ingresa <b class="code">5170614</b>. Eso descarga Lumos Setup, que instala Lumos. La pantalla de inicio básica es gratis y cada instalación empieza con siete días de todo incluido. Los <a href="../../#install">pasos de instalación</a> están en la página principal.</p>
+  <p><a class="btn" href="../../../LumosSetup.apk">Descargar Lumos Setup</a></p>
+</section>
+
+</main>
+<footer>
+  <nav aria-label="Pie de página">
+    <a href="../../">Inicio</a>
+    <a href="../../compare/">Comparar</a>
+    <a href="../../guides/">Guías</a>
+    <a href="https://github.com/lumos-tv/lumos/releases">Versiones</a>
+    <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">Privacidad</a>
+    <a href="https://github.com/lumos-tv/lumos">GitHub</a>
+  </nav>
+  <nav class="langs" aria-label="Idioma">
+    <a href="../../../guides/stremio-android-tv-home-screen/" lang="en" hreflang="en">English</a>
+    <span aria-current="true">Español</span>
+    <a href="../../../pt/guides/stremio-android-tv-home-screen/" lang="pt-BR" hreflang="pt-BR">Português</a>
+  </nav>
+  <p>Lumos es un proyecto independiente. Projectivy Launcher, Plume Launcher, Stremio, Nuvio, Trakt y Simkl pertenecen a sus dueños y no están afiliados a Lumos. Android TV y Google TV son marcas comerciales de Google LLC.</p>
+</footer>
+</body>
+</html>
