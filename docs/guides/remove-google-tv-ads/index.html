@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>How to remove ads from the Google TV home screen (2026)</title>
+<meta name="description" content="Two ways to get rid of ads and sponsored rows on Google TV: apps-only mode in Settings, or a different launcher such as Projectivy, Plume or Lumos. What each one costs you." />
+<link rel="canonical" href="https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0b0b0d" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Lumos" />
+<meta property="og:title" content="How to remove ads from the Google TV home screen" />
+<meta property="og:description" content="Two ways to get rid of ads and sponsored rows on Google TV: apps-only mode in Settings, or a different launcher such as Projectivy, Plume or Lumos. What each one costs you." />
+<meta property="og:url" content="https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/" />
+<meta property="og:image" content="https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" sizes="512x512" href="../../assets/lumos-mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../assets/pages.css" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to remove ads from the Google TV home screen", "description": "Two ways to get rid of ads and sponsored rows on Google TV: apps-only mode in Settings, or a different launcher such as Projectivy, Plume or Lumos. What each one costs you.", "url": "https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/", "mainEntityOfPage": "https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/", "dateModified": "2026-12-16", "datePublished": "2026-12-16", "inLanguage": "en", "image": "https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg", "author": {"@type": "Person", "name": "The Lumos developer", "url": "https://github.com/lumos-tv"}, "publisher": {"@type": "Organization", "name": "Lumos", "url": "https://lumos-tv.github.io/lumos/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumos", "item": "https://lumos-tv.github.io/lumos/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://lumos-tv.github.io/lumos/guides/"}, {"@type": "ListItem", "position": 3, "name": "Remove Google TV ads", "item": "https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can you turn off ads on Google TV?", "acceptedAnswer": {"@type": "Answer", "text": "Not completely with a setting. Apps-only mode (Settings, Accounts & sign-in, your account) removes the recommendation rows, though a featured banner can remain. A different launcher such as Projectivy, Plume or Lumos has no Google ads at all."}}, {"@type": "Question", "name": "What do you lose in Google TV apps-only mode?", "acceptedAnswer": {"@type": "Answer", "text": "Google's recommendations, the Continue watching row, your watchlist and purchased films on the home screen, and Assistant voice search results."}}, {"@type": "Question", "name": "Is it safe to disable the Google TV launcher with adb?", "acceptedAnswer": {"@type": "Answer", "text": "It is risky. Parts of Settings and voice search depend on it on some TVs, and a system update can leave the TV without a home screen. Using another launcher on top is safer."}}]}</script>
+</head>
+<body>
+<header class="bar">
+  <a class="wm" href="../../" aria-label="Lumos home"><svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px"><defs><radialGradient id="ng" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFDF5" stop-opacity=".95"/><stop offset="30%" stop-color="#FFEAA6" stop-opacity=".55"/><stop offset="100%" stop-color="#F5CF76" stop-opacity="0"/></radialGradient></defs><circle cx="27" cy="20" r="36" fill="url(#ng)"/><path d="M23.5 24 L30.5 24 L32.2 102 L21.8 102 Z" fill="#fff"/><circle cx="27" cy="102" r="5.2" fill="#fff"/><circle cx="27" cy="20" r="5.6" fill="#FFFDF5"/></svg><span>umos</span></a>
+  <nav class="links" aria-label="Main">
+    <a href="../../#why">Features</a>
+    <a href="../../compare/">Compare</a>
+    <a href="../../guides/">Guides</a>
+    <a class="btn" href="../../LumosSetup.apk">Download</a>
+  </nav>
+</header>
+<main>
+<p class="crumbs"><a href="../../">Lumos</a> / <a href="../../guides/">Guides</a> / Remove Google TV ads</p>
+<h1>How to remove ads from the Google TV home screen</h1>
+<p class="by">By the developer of Lumos · Updated December 2026</p>
+<p class="lede">You can't switch off the ads on the Google TV home screen with a single setting. There are two real options. One is built in and takes a minute. The other is to use a different home screen.</p>
+
+<h2>Option 1: apps-only mode</h2>
+<p>This is Google's own setting. It hides the recommendation rows and leaves your apps.</p>
+<ol>
+  <li>Open <b>Settings</b> on the TV.</li>
+  <li>Go to <b>Accounts &amp; sign-in</b> and select your account.</li>
+  <li>Turn on <b>Apps-only mode</b> and confirm.</li>
+</ol>
+<p>What you lose:</p>
+<ul>
+  <li>Google's recommendations and the Continue watching row.</li>
+  <li>Your watchlist, and films you bought from Google, on the home screen.</li>
+  <li>Voice search results from Google Assistant.</li>
+</ul>
+<p>The home screen becomes a featured banner and a row of apps. On some TVs the banner still shows promoted titles, so this reduces ads and does not always remove them.</p>
+
+<h3>On older Android TV (not Google TV)</h3>
+<p>Go to <b>Settings › Device Preferences › Home screen</b>. There you can turn off video and audio previews and remove channels from apps you don't use. The sponsored row at the top usually stays.</p>
+
+<h2>Option 2: a different launcher</h2>
+<p>A launcher is an app that draws its own home screen. The ads belong to Google's home screen, so they are not there on another one. Your apps, your accounts and your settings stay the same.</p>
+<p>Three that are worth a look:</p>
+<ul>
+  <li><b>Projectivy Launcher.</b> On the Play Store, mostly free, and very customizable. A good default choice.</li>
+  <li><b>Plume Launcher.</b> Open source and about half a megabyte. It shows your apps and your next episode.</li>
+  <li><b>Lumos.</b> The one I make. It shows recommendations computed on the TV and has extras for Stremio. The basic version is free.</li>
+</ul>
+<p>The <a href="../../compare/">comparison page</a> puts them side by side.</p>
+
+<h3>The catch: the Home button</h3>
+<p>Google TV has no setting for a default home app. A launcher opens with the Home button only through an accessibility service, and on Android 13 and newer that switch can be blocked for apps you installed from a file. If your launcher keeps losing to Google's when you press Home, read <a href="../../guides/android-tv-home-button-launcher/">why the Home button ignores your new launcher</a>.</p>
+
+<h2>What I would not do</h2>
+<p>Some guides suggest disabling Google's launcher package with adb. It works until it doesn't. On some TVs parts of Settings and voice search stop working, and after a system update you can end up with a black screen where the home screen was. A launcher that sits on top is safer, because you can always go back.</p>
+<p>Blocking ad servers on your router helps with ads inside some apps. It does little for the home screen, because the promoted titles come from the same servers as the rest of the content.</p>
+<h2>Short answers</h2>
+<h3>Can you turn off ads on Google TV?</h3>
+<p>Not completely with a setting. Apps-only mode (Settings, Accounts & sign-in, your account) removes the recommendation rows, though a featured banner can remain. A different launcher such as Projectivy, Plume or Lumos has no Google ads at all.</p>
+<h3>What do you lose in Google TV apps-only mode?</h3>
+<p>Google's recommendations, the Continue watching row, your watchlist and purchased films on the home screen, and Assistant voice search results.</p>
+<h3>Is it safe to disable the Google TV launcher with adb?</h3>
+<p>It is risky. Parts of Settings and voice search depend on it on some TVs, and a system update can leave the TV without a home screen. Using another launcher on top is safer.</p>
+
+<section class="get">
+  <h2>If you want to try Lumos</h2>
+  <p>On your TV, open the <b>Downloader</b> app and enter <b class="code">5170614</b>. That downloads Lumos Setup, which installs Lumos. The basic home screen is free and every install starts with seven days of everything. The <a href="../../#install">install steps</a> are on the home page.</p>
+  <p><a class="btn" href="../../LumosSetup.apk">Download Lumos Setup</a></p>
+</section>
+
+</main>
+<footer>
+  <nav aria-label="Footer">
+    <a href="../../">Home</a>
+    <a href="../../compare/">Compare</a>
+    <a href="../../guides/">Guides</a>
+    <a href="https://github.com/lumos-tv/lumos/releases">Releases</a>
+    <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">Privacy</a>
+    <a href="https://github.com/lumos-tv/lumos">GitHub</a>
+  </nav>
+  <p>Lumos is an independent project. Projectivy Launcher, Plume Launcher, Stremio, Nuvio, Trakt and Simkl belong to their owners and are not affiliated with Lumos. Android TV and Google TV are trademarks of Google LLC.</p>
+</footer>
+</body>
+</html>

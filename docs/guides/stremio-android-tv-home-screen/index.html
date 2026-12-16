@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Stremio on your TV's home screen: Continue watching, one-press play, skip intro</title>
+<meta name="description" content="How to get Stremio's Continue watching on the Android TV or Google TV home screen, start the right stream in one press, and skip intros. What Lumos does, how it works and where it falls short." />
+<link rel="canonical" href="https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0b0b0d" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Lumos" />
+<meta property="og:title" content="Stremio on your TV's home screen" />
+<meta property="og:description" content="How to get Stremio's Continue watching on the Android TV or Google TV home screen, start the right stream in one press, and skip intros. What Lumos does, how it works and where it falls short." />
+<meta property="og:url" content="https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/" />
+<meta property="og:image" content="https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" sizes="512x512" href="../../assets/lumos-mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../assets/pages.css" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Stremio on your TV's home screen", "description": "How to get Stremio's Continue watching on the Android TV or Google TV home screen, start the right stream in one press, and skip intros. What Lumos does, how it works and where it falls short.", "url": "https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/", "mainEntityOfPage": "https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/", "dateModified": "2026-12-16", "datePublished": "2026-12-16", "inLanguage": "en", "image": "https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg", "author": {"@type": "Person", "name": "The Lumos developer", "url": "https://github.com/lumos-tv"}, "publisher": {"@type": "Organization", "name": "Lumos", "url": "https://lumos-tv.github.io/lumos/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumos", "item": "https://lumos-tv.github.io/lumos/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://lumos-tv.github.io/lumos/guides/"}, {"@type": "ListItem", "position": 3, "name": "Stremio on the home screen", "item": "https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I get Stremio's Continue watching on the Google TV home screen?", "acceptedAnswer": {"@type": "Answer", "text": "Use a launcher that shows it. Launchers such as Plume read Android TV's Watch Next list. Lumos signs in to your Stremio account and shows your library's Continue watching directly, merged with Trakt and Simkl if you use them."}}, {"@type": "Question", "name": "Can you skip intros in Stremio on Android TV?", "acceptedAnswer": {"@type": "Answer", "text": "With Lumos, yes for episodes covered by community intro databases. Lumos shows a Skip button over Stremio's player and seeks past the intro. Stremio Origin has its own skip button."}}, {"@type": "Question", "name": "Does Lumos provide streams or addons?", "acceptedAnswer": {"@type": "Answer", "text": "No. Lumos uses the addons already installed in your Stremio account and plays through Stremio, Stremio Origin or Nuvio."}}]}</script>
+</head>
+<body>
+<header class="bar">
+  <a class="wm" href="../../" aria-label="Lumos home"><svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px"><defs><radialGradient id="ng" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFDF5" stop-opacity=".95"/><stop offset="30%" stop-color="#FFEAA6" stop-opacity=".55"/><stop offset="100%" stop-color="#F5CF76" stop-opacity="0"/></radialGradient></defs><circle cx="27" cy="20" r="36" fill="url(#ng)"/><path d="M23.5 24 L30.5 24 L32.2 102 L21.8 102 Z" fill="#fff"/><circle cx="27" cy="102" r="5.2" fill="#fff"/><circle cx="27" cy="20" r="5.6" fill="#FFFDF5"/></svg><span>umos</span></a>
+  <nav class="links" aria-label="Main">
+    <a href="../../#why">Features</a>
+    <a href="../../compare/">Compare</a>
+    <a href="../../guides/">Guides</a>
+    <a class="btn" href="../../LumosSetup.apk">Download</a>
+  </nav>
+</header>
+<main>
+<p class="crumbs"><a href="../../">Lumos</a> / <a href="../../guides/">Guides</a> / Stremio on the home screen</p>
+<h1>Stremio on your TV's home screen</h1>
+<p class="by">By the developer of Lumos · Updated December 2026</p>
+<p class="lede">Stremio on a TV is good at finding things and less good at the daily routine. To continue a series you open the app, find the show, pick the episode, pick a stream and wait. This page explains how to shorten that, and how Lumos does it.</p>
+
+<h2>Continue watching on the home screen</h2>
+<p>There are two ways to get it there.</p>
+<ul>
+  <li><b>Through Android TV.</b> Apps can publish what you were watching to a system list called Watch Next. A launcher that reads that list, such as Plume or the Google TV home screen, shows whatever the app published.</li>
+  <li><b>Through your Stremio account.</b> Lumos signs in to Stremio with a code from your phone and reads your library directly. It then shows the same Continue watching you see inside Stremio, with progress, on any TV where you are signed in.</li>
+</ul>
+<p>If you also use Trakt or Simkl, Lumos merges the three into one row and removes the duplicates.</p>
+
+<h2>One-press play</h2>
+<p>Stremio asks you to pick a stream each time. Lumos has a feature called Instant Play that does the picking. You set your preferred quality and language once. When you press Play, Lumos asks your Stremio addons for streams, chooses the best match and hands it to Stremio's player.</p>
+<p>It only uses the addons you already have in Stremio. Lumos does not provide streams or addons of its own. If you prefer to choose, a setting makes Play always open the stream list instead.</p>
+
+<figure><img src="../../assets/v3/home-hawkeye-960.webp" alt="Lumos Home with a series in focus and a Continue watching row" width="960" height="540" loading="lazy" /><figcaption>Continue watching on Lumos Home, read from the Stremio library.</figcaption></figure>
+
+<h2>Skip intro, skip recap and next episode</h2>
+<p>While Stremio is playing, Lumos shows a small Skip button over the player at the right moment. This is how it works:</p>
+<ul>
+  <li>The timestamps come from community databases of intro and recap times (TheIntroDB, IntroDB and SkipDB). Lumos sends them only the title and episode identifiers.</li>
+  <li>Lumos reads the playback position through Android's media controls. That is why it asks for notification access.</li>
+  <li>When you press Skip, it seeks Stremio's player to the end of the intro.</li>
+</ul>
+<p>The limit is coverage. Popular series are well covered and obscure ones often are not. When no timestamp exists, no button appears.</p>
+
+<h2>Stremio Origin and Nuvio</h2>
+<p>Lumos also works with the two alternative clients, with differences.</p>
+<ul>
+  <li><b>Stremio Origin.</b> Play opens the title straight in Origin. It resumes the stream you had, or starts the best one if you turned on "Play the best stream automatically" in Origin. Origin shows its own Skip intro and Next episode, so Lumos stays out of the way. Turn off Profiles › Ask at start in Origin, or every launch stops at the profile picker.</li>
+  <li><b>Nuvio.</b> Play opens the exact film or episode on Nuvio's stream list. Turn on stream auto-play in Nuvio for instant playback. Connect Trakt in both to keep your history in sync.</li>
+</ul>
+
+<h2>What Lumos does not do</h2>
+<ul>
+  <li>It is not a Stremio client. You still need Stremio, Origin or Nuvio installed to play anything.</li>
+  <li>It does not come with addons or content.</li>
+  <li>Instant Play and skipping are part of the paid upgrade. They are included in the seven-day trial.</li>
+</ul>
+<h2>Short answers</h2>
+<h3>How do I get Stremio's Continue watching on the Google TV home screen?</h3>
+<p>Use a launcher that shows it. Launchers such as Plume read Android TV's Watch Next list. Lumos signs in to your Stremio account and shows your library's Continue watching directly, merged with Trakt and Simkl if you use them.</p>
+<h3>Can you skip intros in Stremio on Android TV?</h3>
+<p>With Lumos, yes for episodes covered by community intro databases. Lumos shows a Skip button over Stremio's player and seeks past the intro. Stremio Origin has its own skip button.</p>
+<h3>Does Lumos provide streams or addons?</h3>
+<p>No. Lumos uses the addons already installed in your Stremio account and plays through Stremio, Stremio Origin or Nuvio.</p>
+
+<section class="get">
+  <h2>If you want to try Lumos</h2>
+  <p>On your TV, open the <b>Downloader</b> app and enter <b class="code">5170614</b>. That downloads Lumos Setup, which installs Lumos. The basic home screen is free and every install starts with seven days of everything. The <a href="../../#install">install steps</a> are on the home page.</p>
+  <p><a class="btn" href="../../LumosSetup.apk">Download Lumos Setup</a></p>
+</section>
+
+</main>
+<footer>
+  <nav aria-label="Footer">
+    <a href="../../">Home</a>
+    <a href="../../compare/">Compare</a>
+    <a href="../../guides/">Guides</a>
+    <a href="https://github.com/lumos-tv/lumos/releases">Releases</a>
+    <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">Privacy</a>
+    <a href="https://github.com/lumos-tv/lumos">GitHub</a>
+  </nav>
+  <p>Lumos is an independent project. Projectivy Launcher, Plume Launcher, Stremio, Nuvio, Trakt and Simkl belong to their owners and are not affiliated with Lumos. Android TV and Google TV are trademarks of Google LLC.</p>
+</footer>
+</body>
+</html>
