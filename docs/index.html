@@ -6,6 +6,10 @@
   <title>Lumos: an ad-free launcher for Android TV and Google TV</title>
   <meta name="description" content="Lumos is a home screen (launcher) for Android TV and Google TV with no ads or sponsored rows. It recommends things from what you watch, works that out on the TV itself, and adds one-press play and skip intro to Stremio. Free, with a one-time upgrade." />
   <link rel="canonical" href="https://lumos-tv.github.io/lumos/" />
+  <link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/" />
+  <link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/" />
+  <link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/" />
   <meta name="theme-color" content="#0b0b0d" />
   <meta name="color-scheme" content="dark" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -42,7 +46,7 @@
     "applicationSubCategory": "Home screen launcher",
     "operatingSystem": "Android TV 9.0+, Google TV",
     "description": "A home screen (launcher) for Android TV and Google TV with no ads or sponsored rows. Recommendations are computed on the TV. Adds one-press play, skip intro and next episode to Stremio, and merges Stremio, Trakt and Simkl history into one Continue watching row.",
-    "softwareVersion": "0.9.6",
+    "softwareVersion": "0.9.7",
     "author": { "@type": "Person", "name": "The Lumos developer", "url": "https://github.com/lumos-tv" },
     "url": "https://lumos-tv.github.io/lumos/",
     "downloadUrl": "https://lumos-tv.github.io/lumos/LumosSetup.apk",
@@ -389,6 +393,10 @@
     .foot nav { display: flex; gap: 22px; flex-wrap: wrap; }
     .foot nav a:hover { color: #fff; }
     .notices { margin-top: 22px; font-size: 12.5px; line-height: 1.7; }
+    .langs { display: flex; flex-wrap: wrap; margin-top: 22px; font-size: 13px; }
+    .langs > * + *::before { content: "·"; margin: 0 10px; color: var(--faint); }
+    .langs [aria-current] { color: var(--muted); }
+    .langs a:hover { color: #fff; }
 
     @media (max-width: 1080px) {
       .hero { min-height: 0; }
@@ -931,6 +939,11 @@
           <a href="https://github.com/lumos-tv/lumos">GitHub</a>
         </nav>
       </div>
+      <nav class="langs" aria-label="Language">
+        <span aria-current="true">English</span>
+        <a href="es/" lang="es" hreflang="es">Español</a>
+        <a href="pt/" lang="pt-BR" hreflang="pt-BR">Português</a>
+      </nav>
       <p class="notices">Lumos uses Trakt but is not endorsed or certified by Trakt. This product uses the TMDB API but is not endorsed or certified by TMDB. Lumos uses the Simkl API but is not endorsed or certified by Simkl. Stremio is a trademark of its owners; Lumos is an independent project. Movie and series artwork in the screenshots comes from TMDB and belongs to its owners. Android TV and Google TV are trademarks of Google LLC.</p>
     </div>
   </footer>

@@ -1,0 +1,729 @@
+# Home page texts: English (exactly as in docs/index.html), Spanish, Portuguese. See home_i18n.py.
+
+# ---- head
+Lumos: an ad-free launcher for Android TV and Google TV
+Lumos: un launcher sin anuncios para Android TV y Google TV
+Lumos: um launcher sem anúncios para Android TV e Google TV
+
+Lumos is a home screen (launcher) for Android TV and Google TV with no ads or sponsored rows. It recommends things from what you watch, works that out on the TV itself, and adds one-press play and skip intro to Stremio. Free, with a one-time upgrade.
+Lumos es una pantalla de inicio (launcher) para Android TV y Google TV sin anuncios ni filas patrocinadas. Te recomienda cosas a partir de lo que ves, lo calcula en la propia TV y le suma a Stremio reproducción con un solo botón y saltar intro. Gratis, con una mejora de pago único.
+O Lumos é uma tela inicial (launcher) para Android TV e Google TV sem anúncios nem fileiras patrocinadas. Ele recomenda com base no que você assiste, calcula tudo na própria TV e leva ao Stremio reprodução em um toque e pular abertura. Grátis, com um upgrade de pagamento único.
+
+Lumos: an ad-free home screen for Android TV and Google TV
+Lumos: una pantalla de inicio sin anuncios para Android TV y Google TV
+Lumos: uma tela inicial sem anúncios para Android TV e Google TV
+
+A home screen for Android TV and Google TV with no ads. Recommendations are worked out on the TV, and Stremio gets one-press play and skip intro.
+Una pantalla de inicio para Android TV y Google TV sin anuncios. Las recomendaciones se calculan en la TV, y Stremio gana reproducción con un solo botón y saltar intro.
+Uma tela inicial para Android TV e Google TV sem anúncios. As recomendações são calculadas na TV, e o Stremio ganha reprodução em um toque e pular abertura.
+
+The Lumos home screen on a TV: full-bleed artwork, title logo and a Picked for you row
+La pantalla de inicio de Lumos en una TV: imágenes a pantalla completa, el logo del título y una fila Elegidos para ti
+A tela inicial do Lumos em uma TV: arte em tela cheia, logo do título e uma fileira Escolhidos para você
+
+# ---- JSON-LD
+Home screen launcher
+Launcher de pantalla de inicio
+Launcher de tela inicial
+
+A home screen (launcher) for Android TV and Google TV with no ads or sponsored rows. Recommendations are computed on the TV. Adds one-press play, skip intro and next episode to Stremio, and merges Stremio, Trakt and Simkl history into one Continue watching row.
+Una pantalla de inicio (launcher) para Android TV y Google TV sin anuncios ni filas patrocinadas. Las recomendaciones se calculan en la TV. Le suma a Stremio reproducción con un solo botón, saltar intro y siguiente episodio, y combina el historial de Stremio, Trakt y Simkl en una sola fila Seguir viendo.
+Uma tela inicial (launcher) para Android TV e Google TV sem anúncios nem fileiras patrocinadas. As recomendações são calculadas na TV. Leva ao Stremio reprodução em um toque, pular abertura e próximo episódio, e reúne o histórico do Stremio, do Trakt e do Simkl em uma só fileira Continuar assistindo.
+
+The Lumos developer
+El desarrollador de Lumos
+O desenvolvedor do Lumos
+
+Lumos Basic
+Lumos Básico
+Lumos Básico
+
+Lumos Maxima (lifetime)
+Lumos Maxima (de por vida)
+Lumos Maxima (para sempre)
+
+No. Lumos is built for Stremio for the full experience, with Instant Play and skipping, but it works great with the streaming apps you already have. Trakt or Simkl can bring in your history from anywhere.
+No. Lumos está hecho para Stremio si quieres la experiencia completa, con Instant Play y los saltos, pero funciona muy bien con las apps de streaming que ya tienes. Trakt o Simkl pueden traer tu historial desde cualquier lugar.
+Não. O Lumos é feito para o Stremio na experiência completa, com Instant Play e pular trechos, mas funciona muito bem com os apps de streaming que você já tem. O Trakt ou o Simkl podem trazer seu histórico de qualquer lugar.
+
+Any Android TV or Google TV device on Android 9.0 or newer: TCL, Sony, Hisense, Philips and Xiaomi TVs, Nvidia Shield, Chromecast with Google TV and Onn 4K boxes. Lumos adapts to your hardware, so it stays smooth on modest TVs too.
+Cualquier dispositivo Android TV o Google TV con Android 9.0 o posterior: TV de TCL, Sony, Hisense, Philips y Xiaomi, Nvidia Shield, Chromecast con Google TV y los Onn 4K. Lumos se adapta a tu equipo, así que también va fluido en TV modestas.
+Qualquer aparelho Android TV ou Google TV com Android 9.0 ou mais novo: TVs TCL, Sony, Hisense, Philips e Xiaomi, Nvidia Shield, Chromecast com Google TV e os boxes Onn 4K. O Lumos se adapta ao seu aparelho, então também roda liso em TVs modestas.
+
+No. Lumos has no ads, no analytics and no Lumos server. Recommendations are computed on your TV, and your history and accounts stay on it.
+No. Lumos no tiene anuncios, ni analíticas, ni un servidor de Lumos. Las recomendaciones se calculan en tu TV, y tu historial y tus cuentas se quedan en ella.
+Não. O Lumos não tem anúncios, nem analytics, nem servidor do Lumos. As recomendações são calculadas na sua TV, e seu histórico e suas contas ficam nela.
+
+Lumos Basic is free forever: Home, Apps, Continue watching and Search. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial.
+Lumos Básico es gratis para siempre: Inicio, Apps, Seguir viendo y Buscar. Lumos Maxima desbloquea todo lo demás con un solo pago, de por vida, en hasta dos TV. Cada instalación empieza con una prueba de 7 días de Maxima.
+O Lumos Básico é grátis para sempre: Início, Apps, Continuar assistindo e Buscar. O Lumos Maxima desbloqueia todo o resto com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima.
+
+No. Lumos never removes or disables the stock launcher. You can switch back or uninstall Lumos like any other app.
+No. Lumos nunca quita ni desactiva el launcher original. Puedes volver a él o desinstalar Lumos como cualquier otra app.
+Não. O Lumos nunca remove nem desativa o launcher original. Você pode voltar para ele ou desinstalar o Lumos como qualquer outro app.
+
+On newer Android TVs, apps installed straight from a downloaded file can't turn on the Home button. Lumos Setup installs Lumos the way an app store does, so everything works.
+En las Android TV más nuevas, las apps instaladas directo desde un archivo descargado no pueden activar el botón de inicio. Lumos Setup instala Lumos como lo hace una tienda de apps, así que todo funciona.
+Nas Android TVs mais novas, apps instalados direto de um arquivo baixado não conseguem ativar o botão Início. O Lumos Setup instala o Lumos do jeito que uma loja de apps faz, então tudo funciona.
+
+How is Lumos different from Projectivy Launcher or Plume?
+¿En qué se diferencia Lumos de Projectivy Launcher o Plume?
+Qual é a diferença entre o Lumos e o Projectivy Launcher ou o Plume?
+
+Projectivy is the most customizable launcher and is on the Play Store. Plume is tiny, minimal and open source. Lumos is built around what you watch: recommendations computed on the TV, a page for every title, and extras for Stremio. Lumos is closed source and most of it sits behind a one-time upgrade.
+Projectivy es el launcher más personalizable y está en Play Store. Plume es diminuto, minimalista y de código abierto. Lumos gira en torno a lo que ves: recomendaciones calculadas en la TV, una página para cada título y extras para Stremio. Lumos es de código cerrado y la mayor parte requiere una mejora de pago único.
+O Projectivy é o launcher mais personalizável e está na Play Store. O Plume é minúsculo, minimalista e de código aberto. O Lumos gira em torno do que você assiste: recomendações calculadas na TV, uma página para cada título e extras para o Stremio. O Lumos tem código fechado e a maior parte dele exige um upgrade de pagamento único.
+
+One independent developer, with the help of AI coding tools. Every release is tested on a Google TV Streamer and a TCL TV before it ships.
+Un desarrollador independiente, con la ayuda de herramientas de programación con IA. Cada versión se prueba en un Google TV Streamer y en una TV TCL antes de publicarse.
+Um desenvolvedor independente, com a ajuda de ferramentas de programação com IA. Cada versão é testada em um Google TV Streamer e em uma TV TCL antes de sair.
+
+Open Settings, About, Check for updates. Lumos downloads the release from GitHub and installs it already optimized for your TV.
+Abre Ajustes, Acerca de, Buscar actualizaciones. Lumos descarga la versión desde GitHub y la instala ya optimizada para tu TV.
+Abra Configurações, Sobre, Buscar atualizações. O Lumos baixa a versão do GitHub e instala já otimizada para a sua TV.
+
+# ---- nav
+Main
+Principal
+Principal
+
+Lumos home
+Inicio de Lumos
+Página inicial do Lumos
+
+Features
+Funciones
+Recursos
+
+Compare
+Comparar
+Comparar
+
+Guides
+Guías
+Guias
+
+FAQ
+Preguntas
+Perguntas
+
+Download
+Descargar
+Baixar
+
+# ---- hero
+A launcher for Android TV &amp; Google TV
+Un launcher para Android TV y Google TV
+Um launcher para Android TV e Google TV
+
+Your TV, <em class="g">finally</em> about what you watch.
+Tu TV, <em class="g">por fin</em> dedicada a lo que ves.
+Sua TV, <em class="g">finalmente</em> focada no que você assiste.
+
+Lumos is a home screen for Android TV and Google TV. It shows what you're watching and what you'd probably like next, with no ads or sponsored rows. Your recommendations are worked out on the TV, so nothing about you is sent anywhere.
+Lumos es una pantalla de inicio para Android TV y Google TV. Muestra lo que estás viendo y lo que probablemente te guste después, sin anuncios ni filas patrocinadas. Tus recomendaciones se calculan en la TV, así que nada sobre ti se envía a ningún lado.
+O Lumos é uma tela inicial para Android TV e Google TV. Ele mostra o que você está assistindo e o que provavelmente vai gostar de ver depois, sem anúncios nem fileiras patrocinadas. Suas recomendações são calculadas na TV, então nada sobre você é enviado para lugar nenhum.
+
+Download for free
+Descargar gratis
+Baixar grátis
+
+See how it works
+Mira cómo funciona
+Veja como funciona
+
+On your TV: open <b>Downloader</b> and enter <b class="code">5170614</b>
+En tu TV: abre <b>Downloader</b> e ingresa <b class="code">5170614</b>
+Na sua TV: abra o <b>Downloader</b> e digite <b class="code">5170614</b>
+
+No ads
+Sin anuncios
+Sem anúncios
+
+Everything stays on your TV
+Todo se queda en tu TV
+Tudo fica na sua TV
+
+Built for Stremio
+Hecho para Stremio
+Feito para o Stremio
+
+The Lumos home screen on a TV, changing between titles
+La pantalla de inicio de Lumos en una TV, pasando de un título a otro
+A tela inicial do Lumos em uma TV, alternando entre títulos
+
+# ---- 1. cinematic home
+The title you're on gets the whole screen.
+El título que eliges se lleva toda la pantalla.
+O título em foco ganha a tela inteira.
+
+You see its artwork, its logo, the ratings and a line about the story. There are no banners for things you didn't ask about, and you decide which rows appear and in what order.
+Ves su imagen, su logo, las calificaciones y una línea sobre la historia. No hay banners de cosas que no pediste, y tú decides qué filas aparecen y en qué orden.
+Você vê a arte, o logo, as avaliações e uma linha sobre a história. Não há banners de coisas que você não pediu, e é você quem decide quais fileiras aparecem e em que ordem.
+
+Lumos Home with Hawkeye in full-bleed artwork
+Inicio de Lumos con Hawkeye a pantalla completa
+Início do Lumos com Hawkeye em tela cheia
+
+Lumos Home with Lanterns
+Inicio de Lumos con Lanterns
+Início do Lumos com Lanterns
+
+Lumos Home with your apps and Picked for you
+Inicio de Lumos con tus apps y Elegidos para ti
+Início do Lumos com seus apps e Escolhidos para você
+
+Lumos Home with Peacemaker and Continue watching
+Inicio de Lumos con Peacemaker y Seguir viendo
+Início do Lumos com Peacemaker e Continuar assistindo
+
+Artwork first
+Primero la imagen
+A arte em primeiro lugar
+
+Full-bleed backdrops and title logos that change as you move.
+Fondos a pantalla completa y logos de títulos que cambian mientras te mueves.
+Fundos em tela cheia e logos dos títulos que mudam conforme você navega.
+
+Rows you choose
+Filas que tú eliges
+Fileiras que você escolhe
+
+Turn rows on or off and put them in your order, on Home, Movies and Series.
+Activa o desactiva filas y ponlas en tu orden, en Inicio, Películas y Series.
+Ative ou desative fileiras e coloque na sua ordem, em Início, Filmes e Séries.
+
+Trailers behind Home
+Tráileres detrás de Inicio
+Trailers atrás do Início
+
+Let a preview play behind the title you're on.
+Deja que una vista previa se reproduzca detrás del título que eliges.
+Deixe uma prévia passar atrás do título em foco.
+
+# ---- 2. taste
+It learns what you like, on the TV.
+Aprende lo que te gusta, en la TV.
+Ele aprende o que você gosta, na TV.
+
+Lumos looks at what you finish, what you mark as loved and what you drop halfway. From that it builds rows such as Picked for you, Because you watched, Hidden gems and New on your services. All of this is computed on the TV. There is no Lumos account and no server, so your history is never uploaded.
+Lumos se fija en lo que terminas, en lo que marcas con Me encanta y en lo que dejas a medias. Con eso arma filas como Elegidos para ti, Porque viste, Joyas ocultas y Novedades en tus servicios. Todo esto se calcula en la TV. No hay cuenta de Lumos ni servidor, así que tu historial nunca se sube a ningún lado.
+O Lumos observa o que você termina, o que marca como Amei e o que larga pela metade. Com isso ele monta fileiras como Escolhidos para você, Porque você assistiu, Joias escondidas e Novidades nos seus serviços. Tudo isso é calculado na TV. Não existe conta do Lumos nem servidor, então seu histórico nunca é enviado.
+
+To tune it faster, swipe through your recent watches on your phone
+Para ajustarlo más rápido, desliza en tu teléfono por lo último que viste
+Para ajustar mais rápido, deslize no celular pelo que você assistiu por último
+
+You can import your Letterboxd ratings
+Puedes importar tus calificaciones de Letterboxd
+Você pode importar suas avaliações do Letterboxd
+
+Finished <b>Voicemails for Isabelle</b>
+Terminaste <b>Voicemails for Isabelle</b>
+Terminou <b>Voicemails for Isabelle</b>
+
+Loved <b>Chappie</b>
+Me encanta <b>Chappie</b>
+Amei <b>Chappie</b>
+
+Left halfway <b>Alive</b>
+A medias <b>Alive</b>
+Pela metade <b>Alive</b>
+
+Your taste
+Tus gustos
+Seu gosto
+
+computed on this TV
+calculados en esta TV
+calculado nesta TV
+
+Because you watched <b>Voicemails for Isabelle</b>
+Porque viste <b>Voicemails for Isabelle</b>
+Porque você assistiu a <b>Voicemails for Isabelle</b>
+
+# ---- 3. discover + pick together
+For the nights you can't decide.
+Para las noches en que no te decides.
+Para as noites em que você não se decide.
+
+Discover lets you browse by mood, from a cozy night in to a proper mind-bender. You can also filter by genre, decade, rating, runtime or cast.
+Descubrir te deja explorar por estado de ánimo, desde una noche acogedora en casa hasta un buen rompecabezas mental. También puedes filtrar por género, década, calificación, duración o elenco.
+O Descobrir deixa você explorar por clima, de uma noite aconchegante em casa a uma história de dar nó na cabeça. Também dá para filtrar por gênero, década, avaliação, duração ou elenco.
+
+Each title shows a match score based on your taste
+Cada título muestra un porcentaje de coincidencia según tus gustos
+Cada título mostra uma porcentagem de relevância com base no seu gosto
+
+Universes list a franchise or saga in watch order
+Universos muestra una franquicia o saga en el orden para verla
+Universos lista uma franquia ou saga na ordem de assistir
+
+Lumos Discover with moods, a match score and filters
+Descubrir de Lumos con estados de ánimo, un porcentaje de coincidencia y filtros
+O Descobrir do Lumos com climas, uma porcentagem de relevância e filtros
+
+Can't agree? Pick together.
+¿No hay acuerdo? Elegir juntos.
+Sem acordo? Escolher juntos.
+
+Everyone scans a code and picks a few titles on their phone. Lumos then shows the one you have in common on the TV.
+Cada quien escanea un código y elige algunos títulos en su teléfono. Después Lumos muestra en la TV el que tienen en común.
+Cada pessoa escaneia um código e escolhe alguns títulos no celular. Depois o Lumos mostra na TV o que vocês têm em comum.
+
+Y
+T
+V
+
+You
+Tú
+Você
+
+Partner
+Pareja
+Seu par
+
+Done
+Listo
+Concluir
+
+Waiting for everyone's picks…
+Esperando a los demás…
+Esperando os outros…
+
+YOU ALL PICKED IT
+TODOS LO ELIGIERON
+TODOS ESCOLHERAM
+
+2002 · picked by both of you
+2002 · lo eligieron los dos
+2002 · escolhido por vocês dois
+
+# ---- 4. details
+A proper page for every title.
+Una página completa para cada título.
+Uma página completa para cada título.
+
+It has ratings from IMDb, Rotten Tomatoes, Metacritic and Letterboxd, the trailer, every episode with what you've already seen, the cast and the rest of the saga.
+Tiene calificaciones de IMDb, Rotten Tomatoes, Metacritic y Letterboxd, el tráiler, todos los episodios con lo que ya viste, el elenco y el resto de la saga.
+Tem avaliações do IMDb, do Rotten Tomatoes, do Metacritic e do Letterboxd, o trailer, todos os episódios com o que você já assistiu, o elenco e o resto da saga.
+
+A recap of last season sits next to Play
+Un resumen de la temporada anterior aparece junto a Reproducir
+Um resumo da temporada anterior fica ao lado de Assistir
+
+You can resume, start over or play a random episode
+Puedes reanudar, empezar de nuevo o ver un episodio al azar
+Você pode continuar, recomeçar ou ver um episódio aleatório
+
+A Lumos title page with ratings, seasons and cast
+La página de un título en Lumos con calificaciones, temporadas y elenco
+A página de um título no Lumos com avaliações, temporadas e elenco
+
+# ---- 5. stremio
+Made for people who watch with Stremio.
+Hecho para quienes ven con Stremio.
+Feito para quem assiste pelo Stremio.
+
+Lumos adds a few things the Stremio TV app doesn't do. Play picks a stream that fits your quality and language. Skip intro and Skip recap appear over Stremio's player, and the next episode is lined up at the credits. It also works with Stremio Origin and Nuvio.
+Lumos suma algunas cosas que la app de Stremio para TV no hace. Reproducir elige un stream que se ajusta a tu calidad e idioma. Saltar intro y Saltar resumen aparecen sobre el reproductor de Stremio, y el siguiente episodio queda listo en los créditos. También funciona con Stremio Origin y Nuvio.
+O Lumos acrescenta algumas coisas que o app do Stremio para TV não faz. Assistir escolhe um stream que combina com sua qualidade e seu idioma. Pular abertura e Pular resumo aparecem sobre o player do Stremio, e o próximo episódio fica pronto nos créditos. Também funciona com o Stremio Origin e o Nuvio.
+
+Playback features
+Funciones de reproducción
+Recursos de reprodução
+
+The best stream, picked for you in one press.
+El mejor stream, elegido por ti con un solo botón.
+O melhor stream, escolhido para você em um toque.
+
+Skip recap
+Saltar resumen
+Pular resumo
+
+"Previously on" gone in one press, or automatically.
+El "en episodios anteriores" se va con un botón, o solo.
+O "nos episódios anteriores" some em um toque, ou sozinho.
+
+Skip intro
+Saltar intro
+Pular abertura
+
+Straight back to the story.
+Directo de vuelta a la historia.
+Direto de volta para a história.
+
+Next episode
+Siguiente episodio
+Próximo episódio
+
+Rolls on at the credits. Up next for movies too.
+Sigue solo en los créditos. A continuación también para películas.
+Segue sozinho nos créditos. A seguir também para filmes.
+
+Season 4 · Episode 3
+Temporada 4 · Episodio 3
+Temporada 4 · Episódio 3
+
+Season 4 · Episode 4
+Temporada 4 · Episodio 4
+Temporada 4 · Episódio 4
+
+Finding the best stream…
+Buscando el mejor stream…
+Procurando o melhor stream…
+
+Playing in 4K HDR
+Reproduciendo en 4K HDR
+Reproduzindo em 4K HDR
+
+✓ Best match
+✓ Mejor opción
+✓ Melhor opção
+
+English
+Español
+Português
+
+Don't use Stremio? Lumos still works.
+¿No usas Stremio? Lumos funciona igual.
+Não usa o Stremio? O Lumos funciona do mesmo jeito.
+
+Titles open in the streaming apps you already have, a row shows what's new on your services, and your apps sit on Home.
+Los títulos se abren en las apps de streaming que ya tienes, una fila muestra las novedades en tus servicios y tus apps están en Inicio.
+Os títulos abrem nos apps de streaming que você já tem, uma fileira mostra as novidades nos seus serviços e seus apps ficam no Início.
+
+and more
+y más
+e mais
+
+# ---- 6. history
+One Continue watching for everything.
+Un solo Seguir viendo para todo.
+Um só Continuar assistindo para tudo.
+
+Connect Stremio, Trakt or Simkl with a code from your phone. Lumos merges them into a single Continue watching row, without duplicates, and keeps what you've watched in sync. New seasons of the shows you follow show up there too.
+Conecta Stremio, Trakt o Simkl con un código desde tu teléfono. Lumos los combina en una sola fila Seguir viendo, sin duplicados, y mantiene sincronizado lo que ya viste. Las nuevas temporadas de las series que sigues también aparecen ahí.
+Conecte o Stremio, o Trakt ou o Simkl com um código pelo celular. O Lumos reúne tudo em uma só fileira Continuar assistindo, sem duplicatas, e mantém sincronizado o que você já assistiu. As novas temporadas das séries que você acompanha também aparecem ali.
+
+Connected
+Conectado
+Conectado
+
+Continue watching
+Seguir viendo
+Continuar assistindo
+
+# ---- 7. fast and local
+Fast and light
+Rápido y liviano
+Rápido e leve
+
+Rows load before you reach them and artwork is sized for your screen. I test every release on a Google TV Streamer and on a TCL TV with 2.4 GB of memory.
+Las filas cargan antes de que llegues a ellas y las imágenes se ajustan al tamaño de tu pantalla. Pruebo cada versión en un Google TV Streamer y en una TV TCL con 2.4 GB de memoria.
+As fileiras carregam antes de você chegar nelas e as imagens vêm no tamanho da sua tela. Testo cada versão em um Google TV Streamer e em uma TV TCL com 2,4 GB de memória.
+
+No Lumos account, no backend, no analytics. Your history, your taste and your keys live on your TV, and it talks only to the services you connect.
+Sin cuenta de Lumos, sin servidores, sin analíticas. Tu historial, tus gustos y tus claves viven en tu TV, y esta solo se comunica con los servicios que conectas.
+Sem conta do Lumos, sem servidores, sem analytics. Seu histórico, seu gosto e suas chaves ficam na sua TV, e ela só fala com os serviços que você conecta.
+
+0 ads
+0 anuncios
+0 anúncios
+
+0 trackers
+0 rastreadores
+0 rastreadores
+
+No Lumos server
+Sin servidor de Lumos
+Sem servidor do Lumos
+
+Picks made on your TV
+Recomendaciones hechas en tu TV
+Recomendações feitas na sua TV
+
+# ---- pricing
+Free, with a one-time upgrade.
+Gratis, con una mejora de pago único.
+Grátis, com um upgrade de pagamento único.
+
+There is no subscription. Every install starts with seven days of everything.
+No hay suscripción. Cada instalación empieza con siete días de todo incluido.
+Não há assinatura. Toda instalação começa com sete dias de tudo liberado.
+
+A clean, fast, ad-free home screen.
+Una pantalla de inicio limpia, rápida y sin anuncios.
+Uma tela inicial limpa, rápida e sem anúncios.
+
+$0
+US$0
+US$0
+
+Free forever
+Gratis para siempre
+Grátis para sempre
+
+<b>Home</b> with full-bleed artwork
+<b>Inicio</b> con imágenes a pantalla completa
+<b>Início</b> com arte em tela cheia
+
+<b>Your apps</b> and the remote's Home button
+<b>Tus apps</b> y el botón de inicio del control remoto
+<b>Seus apps</b> e o botão Início do controle remoto
+
+Search
+Buscar
+Buscar
+
+Everything Lumos can do, unlocked once.
+Todo lo que Lumos puede hacer, con un solo pago.
+Tudo o que o Lumos faz, com um único pagamento.
+
+$9.99
+US$9.99
+US$9,99
+
+$17.99
+US$17.99
+US$17,99
+
+Launch price
+Precio de lanzamiento
+Preço de lançamento
+
+One payment, for life, on up to two TVs. Unlock it from Settings on your TV.
+Un solo pago, de por vida, en hasta dos TV. Desbloquéalo desde Ajustes en tu TV.
+Um único pagamento, para sempre, em até duas TVs. Desbloqueie em Configurações na sua TV.
+
+<b>Personal picks</b> and every row, your way
+<b>Recomendaciones personales</b> y todas las filas, a tu manera
+<b>Recomendações pessoais</b> e todas as fileiras, do seu jeito
+
+<b>Discover</b>, Universes and Pick together
+<b>Descubrir</b>, Universos y Elegir juntos
+<b>Descobrir</b>, Universos e Escolher juntos
+
+<b>Stremio, Trakt and Simkl</b> in one row
+<b>Stremio, Trakt y Simkl</b> en una sola fila
+<b>Stremio, Trakt e Simkl</b> em uma só fileira
+
+<b>Instant Play</b> with the best stream
+<b>Instant Play</b> con el mejor stream
+<b>Instant Play</b> com o melhor stream
+
+<b>Skip intros and recaps</b>, Next episode
+<b>Saltar intros y resúmenes</b>, Siguiente episodio
+<b>Pular aberturas e resumos</b>, Próximo episódio
+
+<b>Trailers</b> playing behind Home
+<b>Tráileres</b> detrás de Inicio
+<b>Trailers</b> passando atrás do Início
+
+Start the free trial
+Empezar la prueba gratis
+Começar o teste grátis
+
+# ---- install
+Two minutes, no computer.
+Dos minutos, sin computadora.
+Dois minutos, sem computador.
+
+Get Lumos Setup
+Consigue Lumos Setup
+Baixe o Lumos Setup
+
+On your TV, open the <b>Downloader</b> app and enter the code <b>5170614</b>. Or enter <b>lumos-tv.github.io/lumos/LumosSetup.apk</b> in any downloader, or send the file from your phone.
+En tu TV, abre la app <b>Downloader</b> e ingresa el código <b>5170614</b>. O ingresa <b>lumos-tv.github.io/lumos/LumosSetup.apk</b> en cualquier app de descargas, o envía el archivo desde tu teléfono.
+Na sua TV, abra o app <b>Downloader</b> e digite o código <b>5170614</b>. Ou digite <b>lumos-tv.github.io/lumos/LumosSetup.apk</b> em qualquer app de downloads, ou envie o arquivo pelo celular.
+
+Install Lumos
+Instala Lumos
+Instale o Lumos
+
+Open Lumos Setup and press Install Lumos. It installs the latest version the way an app store does, so the Home button works on every TV.
+Abre Lumos Setup y presiona Install Lumos. Instala la última versión como lo hace una tienda de apps, así que el botón de inicio funciona en cualquier TV.
+Abra o Lumos Setup e aperte Install Lumos. Ele instala a versão mais recente do jeito que uma loja de apps faz, então o botão Início funciona em qualquer TV.
+
+Set it up
+Configúralo
+Configure
+
+Open Lumos and scan the welcome QR code to set it up from your phone. Connect Stremio, Trakt or Simkl if you use them.
+Abre Lumos y escanea el código QR de bienvenida para configurarlo desde tu teléfono. Conecta Stremio, Trakt o Simkl si los usas.
+Abra o Lumos e escaneie o QR code de boas-vindas para configurar pelo celular. Conecte o Stremio, o Trakt ou o Simkl se você usa.
+
+Make it Home
+Hazlo tu inicio
+Use como tela inicial
+
+Settings › Home › Lumos as Home. Your stock launcher stays installed, untouched.
+Ajustes › Inicio › Lumos como inicio. Tu launcher original sigue instalado, intacto.
+Configurações › Início › Lumos como tela inicial. Seu launcher original continua instalado, intacto.
+
+# ---- faq
+Questions
+Preguntas
+Perguntas
+
+Do I need Stremio?
+¿Necesito Stremio?
+Preciso do Stremio?
+
+Which TVs and streaming boxes work with Lumos?
+¿Qué TV y dispositivos de streaming funcionan con Lumos?
+Quais TVs e aparelhos de streaming funcionam com o Lumos?
+
+Does Lumos track what I watch or show ads?
+¿Lumos rastrea lo que veo o muestra anuncios?
+O Lumos rastreia o que eu assisto ou mostra anúncios?
+
+No. Lumos has no ads, no analytics and no Lumos server. Recommendations are computed on your TV, and your history and accounts stay on it. Read the <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">privacy policy</a>.
+No. Lumos no tiene anuncios, ni analíticas, ni un servidor de Lumos. Las recomendaciones se calculan en tu TV, y tu historial y tus cuentas se quedan en ella. Lee la <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">política de privacidad</a>.
+Não. O Lumos não tem anúncios, nem analytics, nem servidor do Lumos. As recomendações são calculadas na sua TV, e seu histórico e suas contas ficam nela. Leia a <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">política de privacidade</a>.
+
+Is Lumos free?
+¿Lumos es gratis?
+O Lumos é grátis?
+
+Lumos Basic is free forever: Home, Apps, Continue watching and Search. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial. The license is checked with Polar.sh, the payment provider.
+Lumos Básico es gratis para siempre: Inicio, Apps, Seguir viendo y Buscar. Lumos Maxima desbloquea todo lo demás con un solo pago, de por vida, en hasta dos TV. Cada instalación empieza con una prueba de 7 días de Maxima. La licencia se verifica con Polar.sh, el proveedor de pagos.
+O Lumos Básico é grátis para sempre: Início, Apps, Continuar assistindo e Buscar. O Lumos Maxima desbloqueia todo o resto com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima. A licença é verificada com a Polar.sh, o provedor de pagamentos.
+
+Does Lumos replace or delete my TV's launcher?
+¿Lumos reemplaza o borra el launcher de mi TV?
+O Lumos substitui ou apaga o launcher da minha TV?
+
+Why install with Lumos Setup?
+¿Por qué instalar con Lumos Setup?
+Por que instalar com o Lumos Setup?
+
+On newer Android TVs, apps installed straight from a downloaded file can't turn on the Home button. Lumos Setup installs Lumos the way an app store does, so everything works. It's tiny, does nothing in the background, and you can uninstall it afterwards. Installed Lumos from the file already? Open Settings › Home › Lumos as Home: Lumos walks you through a one-minute reinstall that keeps your settings.
+En las Android TV más nuevas, las apps instaladas directo desde un archivo descargado no pueden activar el botón de inicio. Lumos Setup instala Lumos como lo hace una tienda de apps, así que todo funciona. Es diminuto, no hace nada en segundo plano y puedes desinstalarlo después. ¿Ya instalaste Lumos desde el archivo? Abre Ajustes › Inicio › Lumos como inicio: Lumos te guía en una reinstalación de un minuto que conserva tus ajustes.
+Nas Android TVs mais novas, apps instalados direto de um arquivo baixado não conseguem ativar o botão Início. O Lumos Setup instala o Lumos do jeito que uma loja de apps faz, então tudo funciona. Ele é minúsculo, não faz nada em segundo plano e você pode desinstalar depois. Já instalou o Lumos pelo arquivo? Abra Configurações › Início › Lumos como tela inicial: o Lumos guia você em uma reinstalação de um minuto que mantém suas configurações.
+
+How is Lumos different from Projectivy or Plume?
+¿En qué se diferencia Lumos de Projectivy o Plume?
+Qual é a diferença entre o Lumos e o Projectivy ou o Plume?
+
+Projectivy is the most customizable launcher and it's on the Play Store. Plume is tiny, minimal and open source. Lumos is built around what you watch: recommendations computed on the TV, a page for every title, and extras for Stremio. Lumos is closed source and most of it sits behind a one-time upgrade. The <a href="compare/">comparison page</a> has the details, including where the others are better.
+Projectivy es el launcher más personalizable y está en Play Store. Plume es diminuto, minimalista y de código abierto. Lumos gira en torno a lo que ves: recomendaciones calculadas en la TV, una página para cada título y extras para Stremio. Lumos es de código cerrado y la mayor parte requiere una mejora de pago único. La <a href="compare/">página de comparación</a> tiene los detalles, incluso en qué son mejores los otros.
+O Projectivy é o launcher mais personalizável e está na Play Store. O Plume é minúsculo, minimalista e de código aberto. O Lumos gira em torno do que você assiste: recomendações calculadas na TV, uma página para cada título e extras para o Stremio. O Lumos tem código fechado e a maior parte dele exige um upgrade de pagamento único. A <a href="compare/">página de comparação</a> tem os detalhes, inclusive onde os outros são melhores.
+
+Who makes Lumos?
+¿Quién hace Lumos?
+Quem faz o Lumos?
+
+One independent developer, with the help of AI coding tools. I test every release on real TVs before it ships. If something is broken on yours, <a href="https://github.com/lumos-tv/lumos/issues/new/choose">tell me</a>.
+Un desarrollador independiente, con la ayuda de herramientas de programación con IA. Pruebo cada versión en TV reales antes de publicarla. Si algo falla en la tuya, <a href="https://github.com/lumos-tv/lumos/issues/new/choose">avísame</a>.
+Um desenvolvedor independente, com a ajuda de ferramentas de programação com IA. Testo cada versão em TVs de verdade antes de publicar. Se algo não funcionar na sua, <a href="https://github.com/lumos-tv/lumos/issues/new/choose">me avise</a>.
+
+How do updates work?
+¿Cómo funcionan las actualizaciones?
+Como funcionam as atualizações?
+
+Open Settings › About › Check for updates. Lumos downloads the release from GitHub and installs it already optimized for your TV.
+Abre Ajustes › Acerca de › Buscar actualizaciones. Lumos descarga la versión desde GitHub y la instala ya optimizada para tu TV.
+Abra Configurações › Sobre › Buscar atualizações. O Lumos baixa a versão do GitHub e instala já otimizada para a sua TV.
+
+Found a bug or have an idea?
+¿Encontraste un error o tienes una idea?
+Achou um bug ou tem uma ideia?
+
+Open an issue on <a href="https://github.com/lumos-tv/lumos/issues/new/choose">GitHub</a>: pick <b>Bug report</b> or <b>Feature request</b> and the form asks for what I need. Include your TV model and the Lumos version from Settings › About. You can also <a href="https://github.com/lumos-tv/lumos/issues">browse what others reported</a> and add a 👍 to the ones you want fixed first.
+Abre un issue en <a href="https://github.com/lumos-tv/lumos/issues/new/choose">GitHub</a>: elige <b>Bug report</b> o <b>Feature request</b> y el formulario (en inglés) pide lo que necesito. Incluye el modelo de tu TV y la versión de Lumos que aparece en Ajustes › Acerca de. También puedes <a href="https://github.com/lumos-tv/lumos/issues">ver lo que otros reportaron</a> y sumar un 👍 a lo que quieras que se arregle primero.
+Abra uma issue no <a href="https://github.com/lumos-tv/lumos/issues/new/choose">GitHub</a>: escolha <b>Bug report</b> ou <b>Feature request</b> e o formulário (em inglês) pede o que eu preciso. Inclua o modelo da sua TV e a versão do Lumos que aparece em Configurações › Sobre. Você também pode <a href="https://github.com/lumos-tv/lumos/issues">ver o que outras pessoas relataram</a> e deixar um 👍 no que quiser ver corrigido primeiro.
+
+# ---- more
+Guides and comparisons
+Guías y comparaciones
+Guias e comparações
+
+Written by the developer. They cover other launchers too, and say where those are the better choice.
+Escritas por el desarrollador. También hablan de otros launchers, y dicen cuándo esos son la mejor opción.
+Escritos pelo desenvolvedor. Também falam de outros launchers, e dizem quando eles são a melhor escolha.
+
+Lumos vs Projectivy Launcher
+Lumos vs. Projectivy Launcher
+Lumos vs. Projectivy Launcher
+
+Customization against recommendations
+Personalización frente a recomendaciones
+Personalização contra recomendações
+
+Lumos vs Plume Launcher
+Lumos vs. Plume Launcher
+Lumos vs. Plume Launcher
+
+A 0.5 MB launcher against a full one
+Un launcher de 0.5 MB frente a uno completo
+Um launcher de 0,5 MB contra um completo
+
+Lumos vs the Google TV home screen
+Lumos vs. la pantalla de inicio de Google TV
+Lumos vs. a tela inicial do Google TV
+
+What you gain and what you give up
+Qué ganas y a qué renuncias
+O que você ganha e do que abre mão
+
+How to remove ads from the Google TV home screen
+Cómo quitar los anuncios de la pantalla de inicio de Google TV
+Como remover os anúncios da tela inicial do Google TV
+
+Apps-only mode, or a different launcher
+El modo Solo apps, o un launcher distinto
+O modo Somente apps, ou um launcher diferente
+
+Why the Home button ignores your new launcher
+Por qué el botón de inicio ignora tu nuevo launcher
+Por que o botão Início ignora seu novo launcher
+
+Restricted settings on Android 13 and newer
+La configuración restringida en Android 13 y posteriores
+As configurações restritas no Android 13 e nos mais novos
+
+Stremio on your TV's home screen
+Stremio en la pantalla de inicio de tu TV
+Stremio na tela inicial da sua TV
+
+Continue watching, one-press play and skip intro
+Seguir viendo, reproducción con un solo botón y saltar intro
+Continuar assistindo, reprodução em um toque e pular abertura
+
+# ---- final + footer
+Give your TV a better first screen.
+Dale a tu TV una mejor primera pantalla.
+Dê à sua TV uma primeira tela melhor.
+
+Free to download. Seven days of everything, then decide.
+Descarga gratis. Siete días de todo incluido, y después decides.
+Baixe grátis. Sete dias de tudo liberado, e depois você decide.
+
+Download Lumos
+Descargar Lumos
+Baixar o Lumos
+
+Release notes
+Notas de versión
+Notas de versão
+
+Footer
+Pie de página
+Rodapé
+
+Releases
+Versiones
+Versões
+
+Feedback
+Comentarios
+Feedback
+
+Privacy
+Privacidad
+Privacidade
+
+Lumos uses Trakt but is not endorsed or certified by Trakt. This product uses the TMDB API but is not endorsed or certified by TMDB. Lumos uses the Simkl API but is not endorsed or certified by Simkl. Stremio is a trademark of its owners; Lumos is an independent project. Movie and series artwork in the screenshots comes from TMDB and belongs to its owners. Android TV and Google TV are trademarks of Google LLC.
+Lumos usa Trakt, pero no está avalado ni certificado por Trakt. Este producto usa la API de TMDB, pero no está avalado ni certificado por TMDB. Lumos usa la API de Simkl, pero no está avalado ni certificado por Simkl. Stremio es una marca comercial de sus dueños; Lumos es un proyecto independiente. Las imágenes de películas y series de las capturas vienen de TMDB y pertenecen a sus dueños. Android TV y Google TV son marcas comerciales de Google LLC.
+O Lumos usa o Trakt, mas não é endossado nem certificado pelo Trakt. Este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB. O Lumos usa a API do Simkl, mas não é endossado nem certificado pelo Simkl. Stremio é uma marca registrada dos seus donos; o Lumos é um projeto independente. As imagens de filmes e séries nas capturas de tela vêm do TMDB e pertencem aos seus donos. Android TV e Google TV são marcas registradas da Google LLC.
