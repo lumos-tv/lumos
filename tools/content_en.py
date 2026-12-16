@@ -72,7 +72,7 @@ page(
 <tr><th>Open source</th><td>No.</td><td>No.</td><td>Yes (GPL).</td><td>No.</td></tr>
 <tr><th>Main idea</th><td>Films and series first, apps second.</td><td>Apps first, with deep customization.</td><td>Apps and your next episode, as light as possible.</td><td>Google's recommendations across your services.</td></tr>
 <tr><th>Recommendations</th><td>Computed on the TV from what you watch.</td><td>Shows the rows that your apps publish.</td><td>None.</td><td>From your Google account.</td></tr>
-<tr><th>Continue watching</th><td>From Stremio, Trakt and Simkl, merged into one row.</td><td>From apps that publish it to Android TV.</td><td>From apps that publish it to Android TV.</td><td>From apps that publish it to Android TV.</td></tr>
+<tr><th>Continue watching</th><td>From Stremio, Trakt and Simkl, plus apps that share it such as Netflix and Disney+, merged into one row.</td><td>From apps that publish it to Android TV.</td><td>From apps that publish it to Android TV.</td><td>From apps that publish it to Android TV.</td></tr>
 <tr><th>Stremio</th><td>One-press play, skip intro and recap, next episode.</td><td>Opens it as an app.</td><td>Opens it as an app, and shows its Continue watching.</td><td>Opens it as an app.</td></tr>
 <tr><th>Customization</th><td>Rows and their order, pinned apps.</td><td>The most of any launcher.</td><td>Very little, on purpose.</td><td>Very little.</td></tr>
 <tr><th>Languages</th><td>English, Spanish and Brazilian Portuguese.</td><td>Many.</td><td>Several.</td><td>Many.</td></tr>
@@ -126,7 +126,7 @@ page(
 <tr><th>Recommendations</th><td>Its own, computed on the TV.</td><td>Whatever your apps publish to Android TV.</td></tr>
 <tr><th>Customization</th><td>Which rows, their order, pinned apps.</td><td>Almost everything.</td></tr>
 <tr><th>HDMI inputs</th><td>No.</td><td>Yes.</td></tr>
-<tr><th>Languages</th><td>English.</td><td>Many.</td></tr>
+<tr><th>Languages</th><td>English, Spanish and Brazilian Portuguese.</td><td>Many.</td></tr>
 <tr><th>Track record</th><td>New. Still at version 0.9.</td><td>Several years old, with a large user base.</td></tr>
 </tbody></table></div>
 
@@ -180,11 +180,11 @@ page(
 <tr><th>Source code</th><td>Closed.</td><td>Open (GPL).</td></tr>
 <tr><th>Size</th><td>About 7 MB.</td><td>About 0.5 MB.</td></tr>
 <tr><th>Home screen</th><td>Artwork of the title in focus, rows of films and series, apps.</td><td>Your favorite apps and your next episode.</td></tr>
-<tr><th>Continue watching</th><td>Read from your Stremio, Trakt and Simkl accounts.</td><td>Read from Android TV's own Watch Next list, which includes Stremio and Nuvio.</td></tr>
+<tr><th>Continue watching</th><td>Read from your Stremio, Trakt and Simkl accounts, and from apps that share it with the TV, such as Netflix and Disney+.</td><td>Read from Android TV's own Watch Next list, which includes Stremio and Nuvio.</td></tr>
 <tr><th>Recommendations and search</th><td>Yes, both its own.</td><td>No.</td></tr>
 <tr><th>Network use</th><td>Fetches artwork and ratings, and talks to the services you connect.</td><td>Very little.</td></tr>
 <tr><th>Home button on Android 13+</th><td>Lumos Setup handles it. No computer needed.</td><td>Needs a permission granted by adb, or the allow option in Settings where the TV has one.</td></tr>
-<tr><th>Languages</th><td>English.</td><td>Several, including Spanish.</td></tr>
+<tr><th>Languages</th><td>English, Spanish and Brazilian Portuguese.</td><td>Several, including Spanish.</td></tr>
 </tbody></table></div>
 
 <h2>About memory and speed</h2>

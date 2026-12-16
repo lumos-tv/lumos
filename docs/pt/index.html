@@ -45,7 +45,7 @@
     "applicationCategory": "EntertainmentApplication",
     "applicationSubCategory": "Launcher de tela inicial",
     "operatingSystem": "Android TV 9.0+, Google TV",
-    "description": "Uma tela inicial (launcher) para Android TV e Google TV sem anúncios nem fileiras patrocinadas. As recomendações são calculadas na TV. Leva ao Stremio reprodução em um toque, pular abertura e próximo episódio, e reúne o histórico do Stremio, do Trakt e do Simkl em uma só fileira Continuar assistindo.",
+    "description": "Uma tela inicial (launcher) para Android TV e Google TV sem anúncios nem fileiras patrocinadas. As recomendações são calculadas na TV. Leva ao Stremio reprodução em um toque, pular abertura e próximo episódio, e reúne o histórico do Stremio, do Trakt e do Simkl em uma só fileira Continuar assistindo. Abre o episódio exato na Netflix, no Disney+, no Prime Video, na Apple TV e no Hulu. Em português do Brasil, inglês e espanhol.",
     "softwareVersion": "0.9.7",
     "author": {
       "@type": "Person",
@@ -88,7 +88,15 @@
         "name": "Preciso do Stremio?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Não. O Lumos é feito para o Stremio na experiência completa, com Instant Play e pular trechos, mas funciona muito bem com os apps de streaming que você já tem. O Trakt ou o Simkl podem trazer seu histórico de qualquer lugar."
+          "text": "Não. O Lumos é feito para o Stremio na experiência completa, com Instant Play e pular trechos, mas funciona muito bem com os apps de streaming que você já tem. Ele abre o episódio exato na Netflix, no Disney+, no Prime Video, na Apple TV e no Hulu, e mostra o que você parou no meio na Netflix e no Disney+. O Trakt ou o Simkl podem trazer seu histórico de qualquer lugar."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O Lumos está em português e espanhol?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. O Lumos está em português do Brasil, inglês e espanhol. Ele segue o idioma da sua TV, ou você pode escolher um em Configurações, Aparência, Idioma. Os títulos, as sinopses e os logos dos títulos vêm do TMDB nesse idioma, e em inglês quando o TMDB não tem a tradução."
         }
       },
       {
@@ -391,11 +399,14 @@
     .nextep b { display: block; font-size: 14.5px; }
     .nextep span { font-size: 12.5px; color: var(--muted); }
     .nextep .ring .bg { stroke: rgba(255,255,255,.15); } .nextep .ring .fg { stroke: #fff; }
-    .apps-line { margin-top: 72px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 40px; align-items: center; padding: 34px 38px; border-radius: 26px; border: 1px solid var(--line); background: var(--glass); }
-    .apps-line h3 { font-size: 24px; letter-spacing: -.02em; margin-bottom: 6px; }
-    .apps-line p { color: var(--muted); }
     .svcs { display: flex; flex-wrap: wrap; gap: 8px; max-width: 420px; justify-content: flex-end; }
     .svcs span { padding: 8px 14px; border-radius: 12px; background: rgba(255,255,255,.06); border: 1px solid var(--line); font-weight: 700; font-size: 14px; }
+    .openin { border-radius: 26px; padding: 30px; background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); border: 1px solid var(--line); }
+    .openin .lbl { font-size: 13px; font-weight: 700; color: var(--faint); letter-spacing: .04em; text-transform: uppercase; margin-bottom: 14px; }
+    .openin .menu { display: grid; gap: 8px; max-width: 340px; }
+    .openin .menu span { padding: 12px 18px; border-radius: 14px; background: rgba(20,22,32,.9); border: 1px solid var(--line); font-weight: 700; font-size: 15px; color: var(--muted); }
+    .openin .menu span.on { background: #fff; color: #111; border-color: #fff; }
+    .openin .svcs { margin-top: 26px; max-width: none; justify-content: flex-start; }
 
     /* Sync */
     .sync { border-radius: 26px; padding: 30px; background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); border: 1px solid var(--line); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0; align-items: center; }
@@ -490,7 +501,7 @@
       .together { gap: 40px; }
       .steps-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
       .st { padding: 12px 14px; } .st small { display: none; }
-      .apps-line { grid-template-columns: 1fr; } .svcs { justify-content: flex-start; max-width: none; }
+      .svcs { justify-content: flex-start; max-width: none; }
       .plans, .duo-tiles { grid-template-columns: 1fr; }
       .steps { grid-template-columns: 1fr 1fr; }
     }
@@ -511,7 +522,7 @@
       .sync { grid-template-columns: 1fr; }
       .flow { display: none; }
       .steps, .perks { grid-template-columns: 1fr; }
-      .tile, .engine, .sync { padding: 24px; }
+      .tile, .engine, .sync, .openin { padding: 24px; }
       .recrow { margin: 0 -24px; } .recrow .why { left: 24px; } .track { left: 30px; }
       .seek .box { min-width: 0; }
       .skipbtn, .nextep { bottom: 24%; transform-origin: right bottom; scale: .8; }
@@ -535,14 +546,13 @@
     body { font-weight: 400; letter-spacing: -0.005em; }
     ::selection { background: rgba(205, 182, 138, .3); }
 
-    h1, h2, .tile h3, .apps-line h3, .plan h3, .final h2 {
+    h1, h2, .tile h3, .plan h3, .final h2 {
       font-family: var(--serif); font-weight: 400; letter-spacing: -0.015em;
     }
     .hero h1 { font-size: clamp(52px, 6.4vw, 92px); line-height: 1; margin: 26px 0 26px; }
     h2 { font-size: clamp(38px, 4.8vw, 62px); line-height: 1.04; margin-bottom: 20px; }
     .copy h2 { font-size: clamp(36px, 4vw, 54px); }
     .tile h3 { font-size: 32px; }
-    .apps-line h3 { font-size: 30px; }
     .plan h3 { font-size: 30px; }
     em.g { background: none; -webkit-background-clip: initial; background-clip: initial; color: inherit; font-style: italic; }
     .hero p.lead, .head p, .copy > p { font-weight: 400; color: var(--muted); }
@@ -582,9 +592,9 @@
     .final h2 { font-size: clamp(40px, 5vw, 64px); }
 
     /* Cards and panels: flat, hairline, smaller radii */
-    .mini, .engine, .sync, .tile, .plan, .step, details, .apps-line { border-radius: 16px; background: var(--glass); }
+    .mini, .engine, .sync, .openin, .tile, .plan, .step, details { border-radius: 16px; background: var(--glass); }
     .mini b, .step h3 { font-weight: 600; }
-    .engine, .sync, .tile { background: rgba(239,237,232,.02); }
+    .engine, .sync, .openin, .tile { background: rgba(239,237,232,.02); }
 
     /* Lists: a quiet rule instead of gold check bubbles */
     .ticks li { padding-left: 26px; }
@@ -671,7 +681,7 @@
           <a class="btn btn-glass" href="#why">Veja como funciona</a>
         </div>
         <p class="dl-code">Na sua TV: abra o <b>Downloader</b> e digite <b class="code">5170614</b></p>
-        <div class="chips"><span>Sem anúncios</span><span>Tudo fica na sua TV</span><span>Feito para o Stremio</span></div>
+        <div class="chips"><span>Sem anúncios</span><span>Tudo fica na sua TV</span><span>Feito para o Stremio</span><span>Em português, inglês e espanhol</span></div>
       </div>
       <div class="stage" id="stage" role="img" aria-label="A tela inicial do Lumos em uma TV, alternando entre títulos">
         <div class="rig" id="rig">
@@ -750,6 +760,7 @@
             <ul class="ticks">
               <li>Cada título mostra uma porcentagem de relevância com base no seu gosto</li>
               <li>Universos lista uma franquia ou saga na ordem de assistir</li>
+              <li>A aba Minha lista organiza o que você salvou em fileiras, com as melhores escolhas para hoje à noite primeiro</li>
             </ul>
           </div>
           <div class="tv rv">
@@ -807,6 +818,7 @@
           <ul class="ticks">
             <li>Um resumo da temporada anterior fica ao lado de Assistir</li>
             <li>Você pode continuar, recomeçar ou ver um episódio aleatório</li>
+            <li>Títulos e sinopses no seu idioma: português, inglês ou espanhol</li>
           </ul>
         </div>
         <div class="tv rv">
@@ -841,12 +853,25 @@
             <div class="bottom"><div class="prog"><i id="prog"></i></div><div class="times"><span id="tnow">0:00</span><span>1:01:12</span></div></div>
           </div>
         </div>
-        <div class="apps-line rv">
-          <div>
-            <h3>Não usa o Stremio? O Lumos funciona do mesmo jeito.</h3>
-            <p>Os títulos abrem nos apps de streaming que você já tem, uma fileira mostra as novidades nos seus serviços e seus apps ficam no Início.</p>
-          </div>
-          <div class="svcs"><span>Netflix</span><span>Prime Video</span><span>Disney+</span><span>Apple TV+</span><span>YouTube</span><span>e mais</span></div>
+      </div>
+    </section>
+
+    <!-- 5b. Streaming apps -->
+    <section id="apps" style="padding-top:40px">
+      <div class="wrap split">
+        <div class="copy rv">
+          <h2>Netflix, Disney+ e seus outros apps também.</h2>
+          <p>Você não precisa do Stremio. Um título abre no app de streaming que o tem, e um episódio abre nesse mesmo episódio na Netflix, no Disney+, no Prime Video, na Apple TV e no Hulu, não no primeiro. O que você parou no meio no Disney+ ou na Netflix aparece em Continuar assistindo, com as imagens do Lumos, e continua nesse app.</p>
+          <ul class="ticks">
+            <li>Segure OK em um card para escolher qual app abre</li>
+            <li>Terminou algo que começou pelo Lumos? Conta como assistido</li>
+            <li>Uma fileira mostra as novidades nos seus serviços</li>
+          </ul>
+        </div>
+        <div class="openin rv" aria-hidden="true">
+          <div class="lbl">Segure OK em um card</div>
+          <div class="menu"><span class="on">Assistir na Netflix</span><span>Assistir no Disney+</span><span>Assistir no Prime Video</span></div>
+          <div class="svcs"><span>Netflix</span><span>Disney+</span><span>Prime Video</span><span>Apple TV</span><span>Hulu</span><span>YouTube</span><span>e mais</span></div>
         </div>
       </div>
     </section>
@@ -856,7 +881,7 @@
       <div class="wrap split">
         <div class="copy rv">
           <h2>Um só Continuar assistindo para tudo.</h2>
-          <p>Conecte o Stremio, o Trakt ou o Simkl com um código pelo celular. O Lumos reúne tudo em uma só fileira Continuar assistindo, sem duplicatas, e mantém sincronizado o que você já assistiu. As novas temporadas das séries que você acompanha também aparecem ali.</p>
+          <p>Conecte o Stremio, o Trakt ou o Simkl com um código pelo celular. O Lumos reúne tudo em uma só fileira Continuar assistindo, sem duplicatas, e mantém sincronizado o que você já assistiu. As novas temporadas das séries que você acompanha também aparecem ali, assim como o que você parou no meio na Netflix ou no Disney+.</p>
         </div>
         <div class="sync rv" aria-hidden="true">
           <div class="srcs">
@@ -923,7 +948,7 @@
             <p class="note">Um único pagamento, para sempre, em até duas TVs. Desbloqueie em Configurações na sua TV.</p>
             <ul class="ticks perks">
               <li><b>Recomendações pessoais</b> e todas as fileiras, do seu jeito</li>
-              <li><b>Descobrir</b>, Universos e Escolher juntos</li>
+              <li><b>Descobrir</b>, Universos, Minha lista e Escolher juntos</li>
               <li><b>Stremio, Trakt e Simkl</b> em uma só fileira</li>
               <li><b>Instant Play</b> com o melhor stream</li>
               <li><b>Pular aberturas e resumos</b>, Próximo episódio</li>
@@ -955,7 +980,8 @@
           <h2>Perguntas</h2>
         </div>
         <div class="faq rv">
-          <details open><summary>Preciso do Stremio?</summary><p>Não. O Lumos é feito para o Stremio na experiência completa, com Instant Play e pular trechos, mas funciona muito bem com os apps de streaming que você já tem. O Trakt ou o Simkl podem trazer seu histórico de qualquer lugar.</p></details>
+          <details open><summary>Preciso do Stremio?</summary><p>Não. O Lumos é feito para o Stremio na experiência completa, com Instant Play e pular trechos, mas funciona muito bem com os apps de streaming que você já tem. Ele abre o episódio exato na Netflix, no Disney+, no Prime Video, na Apple TV e no Hulu, e mostra o que você parou no meio na Netflix e no Disney+. O Trakt ou o Simkl podem trazer seu histórico de qualquer lugar.</p></details>
+          <details><summary>O Lumos está em português e espanhol?</summary><p>Sim. O Lumos está em português do Brasil, inglês e espanhol, assim como o Lumos Setup e as páginas que você abre no celular. Ele segue o idioma da sua TV, ou você pode escolher um em Configurações › Aparência › Idioma. Os títulos, as sinopses e os logos dos títulos vêm do TMDB nesse idioma, e em inglês quando o TMDB não tem a tradução.</p></details>
           <details><summary>Quais TVs e aparelhos de streaming funcionam com o Lumos?</summary><p>Qualquer aparelho Android TV ou Google TV com Android 9.0 ou mais novo: TVs TCL, Sony, Hisense, Philips e Xiaomi, Nvidia Shield, Chromecast com Google TV e os boxes Onn 4K. O Lumos se adapta ao seu aparelho, então também roda liso em TVs modestas.</p></details>
           <details><summary>O Lumos rastreia o que eu assisto ou mostra anúncios?</summary><p>Não. O Lumos não tem anúncios, nem analytics, nem servidor do Lumos. As recomendações são calculadas na sua TV, e seu histórico e suas contas ficam nela. Leia a <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">política de privacidade</a>.</p></details>
           <details><summary>O Lumos é grátis?</summary><p>O Lumos Básico é grátis para sempre: Início, Apps, Continuar assistindo e Buscar. O Lumos Maxima desbloqueia todo o resto com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima. A licença é verificada com a Polar.sh, o provedor de pagamentos.</p></details>
@@ -1022,7 +1048,7 @@
         <a href="../es/" lang="es" hreflang="es">Español</a>
         <span aria-current="true">Português</span>
       </nav>
-      <p class="notices">O Lumos usa o Trakt, mas não é endossado nem certificado pelo Trakt. Este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB. O Lumos usa a API do Simkl, mas não é endossado nem certificado pelo Simkl. Stremio é uma marca registrada dos seus donos; o Lumos é um projeto independente. As imagens de filmes e séries nas capturas de tela vêm do TMDB e pertencem aos seus donos. Android TV e Google TV são marcas registradas da Google LLC.</p>
+      <p class="notices">O Lumos usa o Trakt, mas não é endossado nem certificado pelo Trakt. Este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB. O Lumos usa a API do Simkl, mas não é endossado nem certificado pelo Simkl. Stremio é uma marca registrada dos seus donos; o Lumos é um projeto independente. As imagens de filmes e séries nas capturas de tela vêm do TMDB e pertencem aos seus donos. Android TV e Google TV são marcas registradas da Google LLC. Netflix, Disney+, Prime Video, Apple TV, Hulu e YouTube são marcas registradas dos seus donos e aparecem aqui só para dizer quais apps o Lumos consegue abrir. O Lumos não é afiliado a nenhuma delas nem endossado por elas.</p>
     </div>
   </footer>
 
