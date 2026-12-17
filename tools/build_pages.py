@@ -22,7 +22,7 @@ import content_en
 import content_es
 import content_pt
 import home_i18n
-from site_common import SITE, UPDATED
+from site_common import SETUP_DL, SITE, UPDATED
 
 DOCS = pathlib.Path(__file__).resolve().parent.parent / "docs"
 LANGS = [content_en, content_es, content_pt]   # the first one is the default (x-default) and lives at docs/
@@ -163,7 +163,7 @@ def render(lang, p):
 """
     out = DOCS / prefix(lang) / p["path"] / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(localize_assets(html, lang))
+    out.write_text(counted_downloads(localize_assets(html, lang)))
     return p["path"]
 
 
@@ -171,6 +171,15 @@ def render(lang, p):
 # A language can have its own screenshots (the TV in that language) in docs/assets/v3/<lang>/, under the
 # same names; its pages use those, and the English ones for anything it doesn't have.
 ASSET_RE = re.compile(r'assets/v3/([A-Za-z0-9_-]+\.(?:webp|jpg|png))')
+
+
+SETUP_HREF_RE = re.compile(r'href="(?:[./]*|https://lumos-tv\.github\.io/lumos/)LumosSetup\.apk"')
+
+
+def counted_downloads(html):
+    """Download buttons and the JSON-LD downloadUrl go through the counted GitHub release (see SETUP_DL)."""
+    html = SETUP_HREF_RE.sub('href="%s"' % SETUP_DL, html)
+    return html.replace('"downloadUrl": "%sLumosSetup.apk"' % SITE, '"downloadUrl": "%s"' % SETUP_DL)
 
 
 def localize_assets(html, lang):
@@ -253,7 +262,7 @@ def build_home(lang):
         problems.append("docs/index.html is missing the hreflang links; they should be:\n" + hreflang_links("", "  "))
     target = DOCS / prefix(lang) / "index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(localize_assets(out, lang))
+    target.write_text(counted_downloads(localize_assets(out, lang)))
     return problems
 
 

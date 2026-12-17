@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="../../../assets/pages.css" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Por que o botão Início ignora seu novo launcher", "description": "Nas TVs com Android 13 e mais novos, a chave de acessibilidade de que um launcher precisa fica bloqueada para apps instalados por um arquivo (configurações restritas). Três soluções: permitir configurações restritas, um comando adb ou um instalador no estilo de loja.", "url": "https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/", "mainEntityOfPage": "https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/", "dateModified": "2026-12-16", "datePublished": "2026-12-16", "inLanguage": "pt-BR", "image": "https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg", "author": {"@type": "Person", "name": "O desenvolvedor do Lumos", "url": "https://github.com/lumos-tv"}, "publisher": {"@type": "Organization", "name": "Lumos", "url": "https://lumos-tv.github.io/lumos/pt/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Por que o botão Início ignora seu novo launcher", "description": "Nas TVs com Android 13 e mais novos, a chave de acessibilidade de que um launcher precisa fica bloqueada para apps instalados por um arquivo (configurações restritas). Três soluções: permitir configurações restritas, um comando adb ou um instalador no estilo de loja.", "url": "https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/", "mainEntityOfPage": "https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/", "dateModified": "2026-12-17", "datePublished": "2026-12-17", "inLanguage": "pt-BR", "image": "https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg", "author": {"@type": "Person", "name": "O desenvolvedor do Lumos", "url": "https://github.com/lumos-tv"}, "publisher": {"@type": "Organization", "name": "Lumos", "url": "https://lumos-tv.github.io/lumos/pt/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumos", "item": "https://lumos-tv.github.io/lumos/pt/"}, {"@type": "ListItem", "position": 2, "name": "Guias", "item": "https://lumos-tv.github.io/lumos/pt/guides/"}, {"@type": "ListItem", "position": 3, "name": "O botão Início e os launchers", "item": "https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Por que o botão Início continua abrindo o Google TV depois que instalo um launcher?", "acceptedAnswer": {"@type": "Answer", "text": "O Google TV não tem uma configuração de app de início padrão. Os launchers usam um serviço de acessibilidade para capturar a tecla Início, e no Android 13 e nos mais novos essa chave fica bloqueada para apps instalados por um arquivo até você permitir configurações restritas."}}, {"@type": "Question", "name": "Como permito configurações restritas no Android TV?", "acceptedAnswer": {"@type": "Answer", "text": "Tente ativar uma vez o serviço de acessibilidade, depois abra Configurações, Apps, o launcher, e escolha Permitir configurações restritas. Se a sua TV não mostrar a opção, execute: adb shell appops set PACKAGE_NAME ACCESS_RESTRICTED_SETTINGS allow."}}, {"@type": "Question", "name": "Por que um launcher da Play Store funciona e um instalado por arquivo não?", "acceptedAnswer": {"@type": "Answer", "text": "A regra das configurações restritas só vale para apps instalados por um arquivo baixado. Apps instalados por uma loja, ou por um instalador que usa o mesmo método, como o Lumos Setup, não ficam restritos."}}]}</script>
 </head>
@@ -36,7 +36,7 @@
     <a href="../../#why">Recursos</a>
     <a href="../../compare/">Comparar</a>
     <a href="../../guides/">Guias</a>
-    <a class="btn" href="../../../LumosSetup.apk">Baixar</a>
+    <a class="btn" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Baixar</a>
   </nav>
 </header>
 <main>
@@ -87,7 +87,7 @@
 <section class="get">
   <h2>Se quiser experimentar o Lumos</h2>
   <p>Na sua TV, abra o app <b>Downloader</b> e digite <b class="code">5170614</b>. Isso baixa o Lumos Setup, que instala o Lumos. A tela inicial básica é grátis e toda instalação começa com sete dias de tudo liberado. Os <a href="../../#install">passos de instalação</a> estão na página inicial.</p>
-  <p><a class="btn" href="../../../LumosSetup.apk">Baixar o Lumos Setup</a></p>
+  <p><a class="btn" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Baixar o Lumos Setup</a></p>
 </section>
 
 </main>

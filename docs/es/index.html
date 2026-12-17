@@ -46,14 +46,14 @@
     "applicationSubCategory": "Launcher de pantalla de inicio",
     "operatingSystem": "Android TV 9.0+, Google TV",
     "description": "Una pantalla de inicio (launcher) para Android TV y Google TV sin anuncios ni filas patrocinadas. Las recomendaciones se calculan en la TV. Le suma a Stremio reproducción con un solo botón, saltar intro y siguiente episodio, y combina el historial de Stremio, Trakt y Simkl en una sola fila Seguir viendo. Abre el episodio exacto en Netflix, Disney+, Prime Video, Apple TV y Hulu. En español, inglés y portugués de Brasil.",
-    "softwareVersion": "0.9.7",
+    "softwareVersion": "0.9.8",
     "author": {
       "@type": "Person",
       "name": "El desarrollador de Lumos",
       "url": "https://github.com/lumos-tv"
     },
     "url": "https://lumos-tv.github.io/lumos/es/",
-    "downloadUrl": "https://lumos-tv.github.io/lumos/LumosSetup.apk",
+    "downloadUrl": "https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk",
     "image": "https://lumos-tv.github.io/lumos/assets/v3/og-image.jpg",
     "screenshot": [
       "https://lumos-tv.github.io/lumos/assets/v3/es/home-picked.webp",
@@ -273,8 +273,6 @@
     .eyebrow { font-size: 12.5px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
     h2 { font-size: clamp(32px, 4.4vw, 54px); line-height: 1.04; letter-spacing: -.04em; font-weight: 800; margin-bottom: 18px; }
     .head p, .copy > p { font-size: 18px; color: var(--muted); }
-    .rv { opacity: 0; transform: translateY(28px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
-    .rv.in { opacity: 1; transform: none; }
     .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 72px; align-items: center; }
     .split.rev .copy { order: 2; }
     .copy h2 { font-size: clamp(30px, 3.6vw, 46px); }
@@ -529,14 +527,13 @@
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation: none !important; transition: none !important; }
-      .rv { opacity: 1; transform: none; }
     }
     /* ---------- Quiet, editorial layer: one warm accent used sparingly, serif display type, no glows ---------- */
     :root {
       --bg: #0b0b0d;
       --text: #efede8;
       --muted: rgba(239, 237, 232, 0.66);
-      --faint: rgba(239, 237, 232, 0.42);
+      --faint: rgba(239, 237, 232, 0.58);
       --line: rgba(239, 237, 232, 0.09);
       --glass: rgba(239, 237, 232, 0.025);
       --gold: #cdb68a;
@@ -569,10 +566,11 @@
     nav.top.solid { background: rgba(11, 11, 13, .82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
 
     /* Labels instead of glowing pills */
-    .pill { background: none; border: 0; padding: 0; color: var(--faint); font-weight: 500; letter-spacing: .16em; font-size: 12px; }
-    .pill i { width: 18px; height: 1px; border-radius: 0; background: var(--gold); box-shadow: none; }
-    .eyebrow { font-weight: 500; letter-spacing: .18em; font-size: 11.5px; color: var(--faint); }
-    .new { background: none; color: var(--gold); border: 1px solid rgba(205,182,138,.45); font-weight: 600; letter-spacing: .14em; font-size: 10px; }
+    /* Labels in sentence case, as Lumos writes them on the TV */
+    .pill { background: none; border: 0; padding: 0; color: var(--muted); font-weight: 500; letter-spacing: 0; text-transform: none; font-size: 15px; }
+    .pill i { display: none; }
+    .eyebrow { font-weight: 500; letter-spacing: 0; text-transform: none; font-size: 14px; color: var(--muted); }
+    .openin .lbl { letter-spacing: 0; text-transform: none; }
     .chips { gap: 0; color: var(--faint); font-size: 13.5px; }
     .chips span { background: none; border: 0; padding: 0; }
     .chips span + span::before { content: "·"; margin: 0 12px; color: var(--faint); }
@@ -613,7 +611,7 @@
     .flow path { stroke: rgba(239,237,232,.3); }
     .grid4 .p.pick { box-shadow: 0 0 0 2px #efede8; }
     .grid4 .p.pick::after { background: #efede8; color: #111; }
-    .result small, .seek small { color: var(--faint); font-weight: 600; }
+    .result small, .seek small { color: var(--faint); font-weight: 600; letter-spacing: 0; font-size: 12px; }
     .seek .found span:first-child { background: #efede8; color: #111; }
     .seek.done .line::before { color: var(--text); }
     .st .bar, .player .prog i, .cw .card .pg i { background: #efede8; }
@@ -625,7 +623,7 @@
     .plan.max { background: rgba(239,237,232,.04); border-color: rgba(205,182,138,.3); }
     .plan.max::after { display: none; }
     .plan .price b { font-family: var(--serif); font-weight: 400; font-size: 60px; letter-spacing: -.02em; }
-    .plan .price em { background: none; color: var(--gold); border: 1px solid rgba(205,182,138,.45); font-weight: 600; }
+    .plan .price em { background: none; color: var(--gold); border: 1px solid rgba(205,182,138,.45); font-weight: 600; letter-spacing: 0; text-transform: none; font-size: 12px; }
 
     /* Install steps: serif numerals */
     .step::before { width: auto; height: auto; display: block; background: none; border: 0; color: var(--gold); font-family: var(--serif); font-weight: 400; font-size: 34px; line-height: 1; margin-bottom: 16px; }
@@ -662,7 +660,7 @@
         <a href="compare/">Comparar</a>
         <a href="guides/">Guías</a>
         <a href="#faq">Preguntas</a>
-        <a class="btn btn-gold" href="../LumosSetup.apk">Descargar</a>
+        <a class="btn btn-gold" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Descargar</a>
       </div>
     </div>
   </nav>
@@ -674,7 +672,7 @@
         <h1>Tu TV, <em class="g">por fin</em> dedicada a lo que ves.</h1>
         <p class="lead">Lumos es una pantalla de inicio para Android TV y Google TV. Muestra lo que estás viendo y lo que probablemente te guste después, sin anuncios ni filas patrocinadas. Tus recomendaciones se calculan en la TV, así que nada sobre ti se envía a ningún lado.</p>
         <div class="cta">
-          <a class="btn btn-gold" href="../LumosSetup.apk">
+          <a class="btn btn-gold" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></svg>
             Descargar gratis
           </a>
@@ -701,11 +699,11 @@
     <!-- 1. Cinematic home -->
     <section id="why">
       <div class="wrap">
-        <div class="head rv">
+        <div class="head">
           <h2>El título que eliges se lleva toda la pantalla.</h2>
           <p>Ves su imagen, su logo, las calificaciones y una línea sobre la historia. No hay banners de cosas que no pediste, y tú decides qué filas aparecen y en qué orden.</p>
         </div>
-        <div class="cinema rv">
+        <div class="cinema">
           <div class="tv">
             <div class="tv-glow"></div>
             <div class="tv-frame"><div class="tv-screen" id="cinema">
@@ -718,9 +716,9 @@
           </div>
         </div>
         <div class="three">
-          <div class="mini rv"><b>Primero la imagen</b><span>Fondos a pantalla completa y logos de títulos que cambian mientras te mueves.</span></div>
-          <div class="mini rv"><b>Filas que tú eliges</b><span>Activa o desactiva filas y ponlas en tu orden, en Inicio, Películas y Series.</span></div>
-          <div class="mini rv"><b>Tráileres detrás de Inicio</b><span>Deja que una vista previa se reproduzca detrás del título que eliges.</span></div>
+          <div class="mini"><b>Primero la imagen</b><span>Fondos a pantalla completa y logos de títulos que cambian mientras te mueves.</span></div>
+          <div class="mini"><b>Filas que tú eliges</b><span>Activa o desactiva filas y ponlas en tu orden, en Inicio, Películas y Series.</span></div>
+          <div class="mini"><b>Tráileres detrás de Inicio</b><span>Deja que una vista previa se reproduzca detrás del título que eliges.</span></div>
         </div>
       </div>
     </section>
@@ -728,7 +726,7 @@
     <!-- 2. Gets to know you -->
     <section style="padding-top:20px">
       <div class="wrap split">
-        <div class="copy rv">
+        <div class="copy">
           <h2>Aprende lo que te gusta, en la TV.</h2>
           <p>Lumos se fija en lo que terminas, en lo que marcas con Me encanta y en lo que dejas a medias. Con eso arma filas como Elegidos para ti, Porque viste, Joyas ocultas y Novedades en tus servicios. Todo esto se calcula en la TV. No hay cuenta de Lumos ni servidor, así que tu historial nunca se sube a ningún lado.</p>
           <ul class="ticks">
@@ -736,7 +734,7 @@
             <li>Puedes importar tus calificaciones de Letterboxd</li>
           </ul>
         </div>
-        <div class="engine rv" aria-hidden="true">
+        <div class="engine" aria-hidden="true">
           <div class="signals" id="signals">
             <span class="sig"><i>✓</i>Terminaste <b>Voicemails for Isabelle</b></span>
             <span class="sig"><i>♥</i>Me encanta <b>Chappie</b></span>
@@ -754,7 +752,7 @@
     <section style="padding-top:40px">
       <div class="wrap">
         <div class="split rev">
-          <div class="copy rv">
+          <div class="copy">
             <h2>Para las noches en que no te decides.</h2>
             <p>Descubrir te deja explorar por estado de ánimo, desde una noche acogedora en casa hasta un buen rompecabezas mental. También puedes filtrar por género, década, calificación, duración o elenco.</p>
             <ul class="ticks">
@@ -763,7 +761,7 @@
               <li>La pestaña Mi lista ordena lo que guardaste en filas, con lo mejor para esta noche primero</li>
             </ul>
           </div>
-          <div class="tv rv">
+          <div class="tv">
             <div class="tv-glow" style="background:radial-gradient(closest-side, rgba(70,170,120,.28), transparent)"></div>
             <div class="tv-frame"><div class="tv-screen"><img src="../assets/v3/es/discover.webp" srcset="../assets/v3/es/discover-960.webp 960w, ../assets/v3/es/discover.webp 1600w" sizes="(max-width: 1080px) 100vw, 620px" alt="Descubrir de Lumos con estados de ánimo, un porcentaje de coincidencia y filtros" width="1600" height="900" loading="lazy" /></div></div>
             <div class="tv-stand"></div>
@@ -771,11 +769,11 @@
         </div>
 
         <div class="together">
-          <div class="copy rv">
+          <div class="copy">
             <h2>¿No hay acuerdo? Elegir juntos.</h2>
             <p>Cada quien escanea un código y elige algunos títulos en su teléfono. Después Lumos muestra en la TV el que tienen en común.</p>
           </div>
-          <div class="duo rv" id="duo" aria-hidden="true">
+          <div class="duo" id="duo" aria-hidden="true">
             <div class="phone" data-p="a">
               <div class="who"><i style="background:var(--gold)">T</i>Tú</div>
               <div class="grid4">
@@ -801,7 +799,7 @@
               <div class="scr">
                 <div class="wait">Esperando a los demás…</div>
                 <div class="poster"></div>
-                <div class="txt"><small>TODOS LO ELIGIERON</small><h4>Minority Report</h4><span>2002 · lo eligieron los dos</span></div>
+                <div class="txt"><small>Todos lo eligieron</small><h4>Minority Report</h4><span>2002 · lo eligieron los dos</span></div>
               </div>
             </div>
           </div>
@@ -812,7 +810,7 @@
     <!-- 4. Rich details -->
     <section style="padding-top:40px">
       <div class="wrap split">
-        <div class="copy rv">
+        <div class="copy">
           <h2>Una página completa para cada título.</h2>
           <p>Tiene calificaciones de IMDb, Rotten Tomatoes, Metacritic y Letterboxd, el tráiler, todos los episodios con lo que ya viste, el elenco y el resto de la saga.</p>
           <ul class="ticks">
@@ -821,7 +819,7 @@
             <li>Títulos y sinopsis en tu idioma: español, inglés o portugués</li>
           </ul>
         </div>
-        <div class="tv rv">
+        <div class="tv">
           <div class="tv-glow" style="background:radial-gradient(closest-side, rgba(245,207,118,.22), transparent)"></div>
           <div class="tv-frame"><div class="tv-screen"><img src="../assets/v3/es/details.webp" srcset="../assets/v3/es/details-960.webp 960w, ../assets/v3/es/details.webp 1600w" sizes="(max-width: 1080px) 100vw, 620px" alt="La página de un título en Lumos con calificaciones, temporadas y elenco" width="1600" height="900" loading="lazy" /></div></div>
           <div class="tv-stand"></div>
@@ -832,11 +830,11 @@
     <!-- 5. Built for Stremio -->
     <section class="stremio" id="stremio">
       <div class="wrap">
-        <div class="head rv">
+        <div class="head">
           <h2>Hecho para quienes ven con Stremio.</h2>
           <p>Lumos suma algunas cosas que la app de Stremio para TV no hace. Reproducir elige un stream que se ajusta a tu calidad e idioma. Saltar intro y Saltar resumen aparecen sobre el reproductor de Stremio, y el siguiente episodio queda listo en los créditos. También funciona con Stremio Origin y Nuvio.</p>
         </div>
-        <div class="player-wrap rv" id="playerBox">
+        <div class="player-wrap" id="playerBox">
           <div class="steps-list" role="tablist" aria-label="Funciones de reproducción">
             <button class="st on" role="tab" aria-selected="true"><strong>Instant Play</strong><small>El mejor stream, elegido por ti con un solo botón.</small><span class="bar"></span></button>
             <button class="st" role="tab" aria-selected="false"><strong>Saltar resumen</strong><small>El "en episodios anteriores" se va con un botón, o solo.</small><span class="bar"></span></button>
@@ -846,7 +844,7 @@
           <div class="player" id="player" aria-hidden="true">
             <div class="bd"></div><div class="shade"></div>
             <div class="ttl"><b>The Boys</b><span>Temporada 4 · Episodio 3</span></div>
-            <div class="ov seek on"><div class="box"><small>INSTANT PLAY</small><div class="line"><span class="spin"></span><span class="l1">Buscando el mejor stream…</span><span class="l2">Reproduciendo en 4K HDR</span></div><div class="found"><span>✓ Mejor opción</span><span>4K</span><span>HDR</span><span>Español</span><span>5.1</span></div></div></div>
+            <div class="ov seek on"><div class="box"><small>Instant Play</small><div class="line"><span class="spin"></span><span class="l1">Buscando el mejor stream…</span><span class="l2">Reproduciendo en 4K HDR</span></div><div class="found"><span>✓ Mejor opción</span><span>4K</span><span>HDR</span><span>Español</span><span>5.1</span></div></div></div>
             <div class="ov skipbtn" data-o="1"><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg>Saltar resumen</div>
             <div class="ov skipbtn" data-o="2"><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg>Saltar intro</div>
             <div class="ov nextep" data-o="3"><div class="thumb"></div><div><b>Siguiente episodio</b><span>Temporada 4 · Episodio 4</span></div><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg></div>
@@ -859,7 +857,7 @@
     <!-- 5b. Streaming apps -->
     <section id="apps" style="padding-top:40px">
       <div class="wrap split">
-        <div class="copy rv">
+        <div class="copy">
           <h2>Netflix, Disney+ y tus otras apps también.</h2>
           <p>No necesitas Stremio. Un título se abre en la app de streaming que lo tiene, y un episodio se abre en ese mismo episodio en Netflix, Disney+, Prime Video, Apple TV y Hulu, no en el primero. Lo que dejaste a la mitad en Disney+ o Netflix aparece en Seguir viendo, con las imágenes de Lumos, y sigue en esa app.</p>
           <ul class="ticks">
@@ -868,7 +866,7 @@
             <li>Una fila muestra las novedades en tus servicios</li>
           </ul>
         </div>
-        <div class="openin rv" aria-hidden="true">
+        <div class="openin" aria-hidden="true">
           <div class="lbl">Mantén OK sobre una tarjeta</div>
           <div class="menu"><span class="on">Ver en Netflix</span><span>Ver en Disney+</span><span>Ver en Prime Video</span></div>
           <div class="svcs"><span>Netflix</span><span>Disney+</span><span>Prime Video</span><span>Apple TV</span><span>Hulu</span><span>YouTube</span><span>y más</span></div>
@@ -879,11 +877,11 @@
     <!-- 6. History connected -->
     <section>
       <div class="wrap split">
-        <div class="copy rv">
+        <div class="copy">
           <h2>Un solo Seguir viendo para todo.</h2>
           <p>Conecta Stremio, Trakt o Simkl con un código desde tu teléfono. Lumos los combina en una sola fila Seguir viendo, sin duplicados, y mantiene sincronizado lo que ya viste. Las nuevas temporadas de las series que sigues también aparecen ahí, igual que lo que dejaste a la mitad en Netflix o Disney+.</p>
         </div>
-        <div class="sync rv" aria-hidden="true">
+        <div class="sync" aria-hidden="true">
           <div class="srcs">
             <div class="src"><img src="../assets/v3/logo-stremio.png" alt="" width="34" height="34" /><div>Stremio<small>Conectado</small></div></div>
             <div class="src"><img src="../assets/v3/logo-trakt.png" alt="" width="34" height="34" /><div>Trakt<small>Conectado</small></div></div>
@@ -906,12 +904,12 @@
     <section style="padding-top:20px">
       <div class="wrap">
         <div class="duo-tiles">
-          <article class="tile rv">
+          <article class="tile">
             <h3>Rápido y liviano</h3>
             <p>Las filas cargan antes de que llegues a ellas y las imágenes se ajustan al tamaño de tu pantalla. Pruebo cada versión en un Google TV Streamer y en una TV TCL con 2.4 GB de memoria.</p>
             <div class="viz glide" aria-hidden="true"><div class="strip" id="glide"></div></div>
           </article>
-          <article class="tile rv">
+          <article class="tile">
             <h3>Todo se queda en tu TV</h3>
             <p>Sin cuenta de Lumos, sin servidores, sin analíticas. Tu historial, tus gustos y tus claves viven en tu TV, y esta solo se comunica con los servicios que conectas.</p>
             <div class="viz lock"><span>0 anuncios</span><span>0 rastreadores</span><span>Sin servidor de Lumos</span><span>Recomendaciones hechas en tu TV</span></div>
@@ -923,12 +921,12 @@
     <!-- Pricing -->
     <section id="pricing">
       <div class="wrap">
-        <div class="head rv">
+        <div class="head">
           <h2>Gratis, con una mejora de pago único.</h2>
           <p>No hay suscripción. Cada instalación empieza con siete días de todo incluido.</p>
         </div>
         <div class="plans">
-          <div class="plan rv">
+          <div class="plan">
             <h3>Lumos Básico</h3>
             <p class="sub">Una pantalla de inicio limpia, rápida y sin anuncios.</p>
             <div class="price"><b>US$0</b></div>
@@ -939,9 +937,9 @@
               <li><b>Seguir viendo</b></li>
               <li><b>Buscar</b></li>
             </ul>
-            <a class="btn btn-glass" href="../LumosSetup.apk">Descargar</a>
+            <a class="btn btn-glass" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Descargar</a>
           </div>
-          <div class="plan max rv">
+          <div class="plan max">
             <h3>Lumos Maxima</h3>
             <p class="sub">Todo lo que Lumos puede hacer, con un solo pago.</p>
             <div class="price"><b>US$9.99</b><s>US$17.99</s><em>Precio de lanzamiento</em></div>
@@ -954,7 +952,7 @@
               <li><b>Saltar intros y resúmenes</b>, Siguiente episodio</li>
               <li><b>Tráileres</b> detrás de Inicio</li>
             </ul>
-            <a class="btn btn-gold" href="../LumosSetup.apk">Empezar la prueba gratis</a>
+            <a class="btn btn-gold" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Empezar la prueba gratis</a>
           </div>
         </div>
       </div>
@@ -962,24 +960,24 @@
 
     <section id="install" style="padding-top:40px">
       <div class="wrap">
-        <div class="head rv">
+        <div class="head">
           <h2>Dos minutos, sin computadora.</h2>
         </div>
         <div class="steps">
-          <div class="step rv"><h3>Consigue Lumos Setup</h3><p>En tu TV, abre la app <b>Downloader</b> e ingresa el código <b>5170614</b>. O ingresa <b>lumos-tv.github.io/lumos/LumosSetup.apk</b> en cualquier app de descargas, o envía el archivo desde tu teléfono.</p></div>
-          <div class="step rv"><h3>Instala Lumos</h3><p>Abre Lumos Setup y presiona Install Lumos. Instala la última versión como lo hace una tienda de apps, así que el botón de inicio funciona en cualquier TV.</p></div>
-          <div class="step rv"><h3>Configúralo</h3><p>Abre Lumos y escanea el código QR de bienvenida para configurarlo desde tu teléfono. Conecta Stremio, Trakt o Simkl si los usas.</p></div>
-          <div class="step rv"><h3>Hazlo tu inicio</h3><p>Ajustes › Inicio › Lumos como inicio. Tu launcher original sigue instalado, intacto.</p></div>
+          <div class="step"><h3>Consigue Lumos Setup</h3><p>En tu TV, abre la app <b>Downloader</b> e ingresa el código <b>5170614</b>. O ingresa <b>lumos-tv.github.io/lumos/LumosSetup.apk</b> en cualquier app de descargas, o envía el archivo desde tu teléfono.</p></div>
+          <div class="step"><h3>Instala Lumos</h3><p>Abre Lumos Setup y presiona Install Lumos. Instala la última versión como lo hace una tienda de apps, así que el botón de inicio funciona en cualquier TV.</p></div>
+          <div class="step"><h3>Configúralo</h3><p>Abre Lumos y escanea el código QR de bienvenida para configurarlo desde tu teléfono. Conecta Stremio, Trakt o Simkl si los usas.</p></div>
+          <div class="step"><h3>Hazlo tu inicio</h3><p>Ajustes › Inicio › Lumos como inicio. Tu launcher original sigue instalado, intacto.</p></div>
         </div>
       </div>
     </section>
 
     <section id="faq" style="padding-top:40px">
       <div class="wrap">
-        <div class="head rv">
+        <div class="head">
           <h2>Preguntas</h2>
         </div>
-        <div class="faq rv">
+        <div class="faq">
           <details open><summary>¿Necesito Stremio?</summary><p>No. Lumos está hecho para Stremio si quieres la experiencia completa, con Instant Play y los saltos, pero funciona muy bien con las apps de streaming que ya tienes. Abre el episodio exacto en Netflix, Disney+, Prime Video, Apple TV y Hulu, y muestra lo que dejaste a la mitad en Netflix y Disney+. Trakt o Simkl pueden traer tu historial desde cualquier lugar.</p></details>
           <details><summary>¿Lumos está en español y portugués?</summary><p>Sí. Lumos está en español, inglés y portugués de Brasil, igual que Lumos Setup y las páginas que abres en tu teléfono. Sigue el idioma de tu TV, o puedes elegir uno en Ajustes › Apariencia › Idioma. Los títulos, las sinopsis y los logos de los títulos vienen de TMDB en ese idioma, y en inglés cuando TMDB no tiene la traducción.</p></details>
           <details><summary>¿Qué TV y dispositivos de streaming funcionan con Lumos?</summary><p>Cualquier dispositivo Android TV o Google TV con Android 9.0 o posterior: TV de TCL, Sony, Hisense, Philips y Xiaomi, Nvidia Shield, Chromecast con Google TV y los Onn 4K. Lumos se adapta a tu equipo, así que también va fluido en TV modestas.</p></details>
@@ -997,11 +995,11 @@
 
     <section id="more" style="padding-top:40px">
       <div class="wrap">
-        <div class="head rv">
+        <div class="head">
           <h2>Guías y comparaciones</h2>
           <p>Escritas por el desarrollador. También hablan de otros launchers, y dicen cuándo esos son la mejor opción.</p>
         </div>
-        <div class="reads rv">
+        <div class="reads">
           <a href="compare/projectivy-launcher/"><b>Lumos vs. Projectivy Launcher</b><span>Personalización frente a recomendaciones</span></a>
           <a href="compare/plume-launcher/"><b>Lumos vs. Plume Launcher</b><span>Un launcher de 0.5 MB frente a uno completo</span></a>
           <a href="compare/google-tv-home/"><b>Lumos vs. la pantalla de inicio de Google TV</b><span>Qué ganas y a qué renuncias</span></a>
@@ -1014,12 +1012,12 @@
 
     <section style="padding-top:20px">
       <div class="wrap">
-        <div class="final rv">
+        <div class="final">
           <h2>Dale a tu TV una mejor primera pantalla.</h2>
           <p>Descarga gratis. Siete días de todo incluido, y después decides.</p>
           <p class="dl-code">En tu TV: abre <b>Downloader</b> e ingresa <b class="code">5170614</b></p>
           <div class="cta">
-            <a class="btn btn-gold" href="../LumosSetup.apk">Descargar Lumos</a>
+            <a class="btn btn-gold" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Descargar Lumos</a>
             <a class="btn btn-glass" href="https://github.com/lumos-tv/lumos/releases">Notas de versión</a>
           </div>
         </div>
@@ -1034,7 +1032,7 @@
           <svg width="11" height="30" viewBox="0 0 44 118" fill="none" aria-hidden="true"><path d="M23.5 24 L30.5 24 L32.2 102 L21.8 102 Z" fill="#fff"/><circle cx="27" cy="102" r="5.2" fill="#fff"/><circle cx="27" cy="20" r="5.6" fill="#F5CF76"/></svg><span style="font-size:22px;margin-left:-1px;color:#fff">umos</span>
         </span>
         <nav aria-label="Pie de página">
-          <a href="../LumosSetup.apk">Descargar</a>
+          <a href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Descargar</a>
           <a href="compare/">Comparar</a>
           <a href="guides/">Guías</a>
           <a href="https://github.com/lumos-tv/lumos/releases">Versiones</a>
@@ -1061,8 +1059,6 @@
     const onScroll = () => nav.classList.toggle('solid', scrollY > 20);
     addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
-    document.querySelectorAll('.rv').forEach(el => io.observe(el));
 
     // Crossfading screens
     const cycle = (imgs, ms) => { let i = 0; every(ms, () => { imgs[i].classList.remove('on'); i = (i + 1) % imgs.length; imgs[i].classList.add('on'); }); };
