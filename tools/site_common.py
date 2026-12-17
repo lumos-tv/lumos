@@ -1,6 +1,10 @@
 """Things every language shares."""
 SITE = "https://lumos-tv.github.io/lumos/"
-UPDATED = "2026-12-16"
+# Download buttons point at Lumos Setup in its own GitHub release (tag "setup", a prerelease, so updates that
+# read /releases/latest never see it): GitHub counts those downloads. The copy at SITE + "LumosSetup.apk" stays
+# for the Downloader code, typed addresses and older Lumos versions.
+SETUP_DL = "https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk"
+UPDATED = "2026-12-17"
 ISSUES = "https://github.com/lumos-tv/lumos/issues/new/choose"
 
 
