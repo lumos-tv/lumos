@@ -12,7 +12,7 @@
 [![Android TV 9+](https://img.shields.io/badge/Android%20TV-9.0%2B-14161d?style=for-the-badge&logo=android&logoColor=f5cf76)](https://github.com/lumos-tv/lumos/releases/latest)
 [![Zero telemetry](https://img.shields.io/badge/Telemetry-Zero-14161d?style=for-the-badge&labelColor=14161d&color=81c995)](PRIVACY.md)
 
-**[Website](https://lumos-tv.github.io/lumos/)** · **[Download Lumos Setup](https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk)** · [Privacy](PRIVACY.md) · [FAQ](#faq)
+**[Website](https://lumos-tv.github.io/lumos/)** · **[Download Lumos Setup](https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk)** · **[Report a problem](https://github.com/lumos-tv/lumos/issues/new/choose)** · [Privacy](PRIVACY.md) · [FAQ](#faq)
 
 <br />
 
@@ -65,10 +65,11 @@ Stock TV launchers bury what you watch under ads and sponsored rows. **Lumos** g
 |---|---|---|
 | Price | Free forever | **$9.99 once** at launch (normally $17.99) |
 | Home, Apps, Continue watching, Search | ✓ | ✓ |
+| Skip intro and recap, Next episode at the credits | ✓ | ✓ |
 | Personal picks and every row your way | | ✓ |
 | Discover, Universes and Pick together | | ✓ |
 | Stremio, Trakt and Simkl in one row | | ✓ |
-| Instant Play, skip intro and recap, Next episode | | ✓ |
+| Instant Play and Up next | | ✓ |
 | Trailers behind Home | | ✓ |
 
 No subscriptions. Every install starts with a 7-day Maxima trial, and a Maxima license covers up to two TVs. You unlock it from **Settings › Lumos Maxima** on the TV.
@@ -100,12 +101,12 @@ No. No ads, no analytics, no Lumos server. Your picks are computed on the TV, an
 **How do updates work?**
 **Settings › About › Check for updates** downloads the newest release from GitHub and installs it.
 
-## Feedback & bugs
+## Report a problem
 
-Something not working, or an idea that would make Lumos better? [Open an issue](https://github.com/lumos-tv/lumos/issues/new/choose) and pick **Bug report** or **Feature request**. Include your TV model and the Lumos version from **Settings › About**. Already reported? Add a 👍 to it so we know what to fix first.
+**GitHub is the place to report bugs and send ideas.** On your TV, open **Settings › About › Report a problem** and scan the QR: it opens the bug form on your phone with your TV and Lumos version already filled in. Or [open an issue here](https://github.com/lumos-tv/lumos/issues/new/choose) and pick **Bug report** or **Feature request**. Already reported? Add a 👍 to it so we know what to fix first.
 
 ## Third-party notices
 
-- *Lumos uses Trakt but is not endorsed or certified by Trakt.*
-- *This product uses the TMDB API but is not endorsed or certified by TMDB.*
-- *Lumos uses the Simkl API but is not endorsed or certified by Simkl.*
+- *Lumos uses the Trakt and Simkl APIs but is not endorsed or certified by Trakt or Simkl.*
+- *Lumos uses the TMDB API but is not endorsed or certified by TMDB.*
+- *Lumos uses the TheIntroDB, skipdb.tv and introdb.app APIs for intro, recap and credits times but is not endorsed or certified by TheIntroDB, skipdb.tv or introdb.app.*

@@ -120,7 +120,7 @@
         "name": "¿Lumos es gratis?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Lumos Básico es gratis para siempre: Inicio, Apps, Seguir viendo y Buscar. Lumos Maxima desbloquea todo lo demás con un solo pago, de por vida, en hasta dos TV. Cada instalación empieza con una prueba de 7 días de Maxima."
+          "text": "Lumos Básico es gratis para siempre: Inicio, Apps, Seguir viendo, Buscar y saltar intros y resúmenes. Lumos Maxima desbloquea todo lo demás con un solo pago, de por vida, en hasta dos TV. Cada instalación empieza con una prueba de 7 días de Maxima."
         }
       },
       {
@@ -217,6 +217,8 @@
     .nav-links { display: flex; align-items: center; gap: 28px; font-size: 14.5px; font-weight: 600; color: var(--muted); }
     .nav-links a:not(.btn):hover { color: #fff; }
     .nav-links .btn { padding: 10px 20px; font-size: 14px; }
+    /* Report a problem leaves the top bar before it crowds the logo; the FAQ and the footer still have it. */
+    @media (max-width: 1000px) { .nav-links a.nav-report { display: none; } }
 
     /* ---------- HERO ---------- */
     .hero {
@@ -660,6 +662,7 @@
         <a href="compare/">Comparar</a>
         <a href="guides/">Guías</a>
         <a href="#faq">Preguntas</a>
+        <a class="nav-report" href="https://github.com/lumos-tv/lumos/issues/new/choose">Reportar un problema</a>
         <a class="btn btn-gold" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Descargar</a>
       </div>
     </div>
@@ -936,6 +939,7 @@
               <li><b>Tus apps</b> y el botón de inicio del control remoto</li>
               <li><b>Seguir viendo</b></li>
               <li><b>Buscar</b></li>
+              <li><b>Saltar intros y resúmenes</b>, Siguiente episodio</li>
             </ul>
             <a class="btn btn-glass" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Descargar</a>
           </div>
@@ -949,7 +953,7 @@
               <li><b>Descubrir</b>, Universos, Mi lista y Elegir juntos</li>
               <li><b>Stremio, Trakt y Simkl</b> en una sola fila</li>
               <li><b>Instant Play</b> con el mejor stream</li>
-              <li><b>Saltar intros y resúmenes</b>, Siguiente episodio</li>
+              <li><b>A continuación</b> al terminar una película o serie</li>
               <li><b>Tráileres</b> detrás de Inicio</li>
             </ul>
             <a class="btn btn-gold" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Empezar la prueba gratis</a>
@@ -982,13 +986,13 @@
           <details><summary>¿Lumos está en español y portugués?</summary><p>Sí. Lumos está en español, inglés y portugués de Brasil, igual que Lumos Setup y las páginas que abres en tu teléfono. Sigue el idioma de tu TV, o puedes elegir uno en Ajustes › Apariencia › Idioma. Los títulos, las sinopsis y los logos de los títulos vienen de TMDB en ese idioma, y en inglés cuando TMDB no tiene la traducción.</p></details>
           <details><summary>¿Qué TV y dispositivos de streaming funcionan con Lumos?</summary><p>Cualquier dispositivo Android TV o Google TV con Android 9.0 o posterior: TV de TCL, Sony, Hisense, Philips y Xiaomi, Nvidia Shield, Chromecast con Google TV y los Onn 4K. Lumos se adapta a tu equipo, así que también va fluido en TV modestas.</p></details>
           <details><summary>¿Lumos rastrea lo que veo o muestra anuncios?</summary><p>No. Lumos no tiene anuncios, ni analíticas, ni un servidor de Lumos. Las recomendaciones se calculan en tu TV, y tu historial y tus cuentas se quedan en ella. Lee la <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">política de privacidad</a>.</p></details>
-          <details><summary>¿Lumos es gratis?</summary><p>Lumos Básico es gratis para siempre: Inicio, Apps, Seguir viendo y Buscar. Lumos Maxima desbloquea todo lo demás con un solo pago, de por vida, en hasta dos TV. Cada instalación empieza con una prueba de 7 días de Maxima. La licencia se verifica con Polar.sh, el proveedor de pagos.</p></details>
+          <details><summary>¿Lumos es gratis?</summary><p>Lumos Básico es gratis para siempre: Inicio, Apps, Seguir viendo, Buscar y saltar intros y resúmenes. Lumos Maxima desbloquea todo lo demás con un solo pago, de por vida, en hasta dos TV. Cada instalación empieza con una prueba de 7 días de Maxima. La licencia se verifica con Polar.sh, el proveedor de pagos.</p></details>
           <details><summary>¿Lumos reemplaza o borra el launcher de mi TV?</summary><p>No. Lumos nunca quita ni desactiva el launcher original. Puedes volver a él o desinstalar Lumos como cualquier otra app.</p></details>
           <details><summary>¿Por qué instalar con Lumos Setup?</summary><p>En las Android TV más nuevas, las apps instaladas directo desde un archivo descargado no pueden activar el botón de inicio. Lumos Setup instala Lumos como lo hace una tienda de apps, así que todo funciona. Es diminuto, no hace nada en segundo plano y puedes desinstalarlo después. ¿Ya instalaste Lumos desde el archivo? Abre Ajustes › Inicio › Lumos como inicio: Lumos te guía en una reinstalación de un minuto que conserva tus ajustes.</p></details>
           <details><summary>¿En qué se diferencia Lumos de Projectivy o Plume?</summary><p>Projectivy es el launcher más personalizable y está en Play Store. Plume es diminuto, minimalista y de código abierto. Lumos gira en torno a lo que ves: recomendaciones calculadas en la TV, una página para cada título y extras para Stremio. Lumos es de código cerrado y la mayor parte requiere una mejora de pago único. La <a href="compare/">página de comparación</a> tiene los detalles, incluso en qué son mejores los otros.</p></details>
           <details><summary>¿Quién hace Lumos?</summary><p>Un desarrollador independiente, con la ayuda de herramientas de programación con IA. Pruebo cada versión en TV reales antes de publicarla. Si algo falla en la tuya, <a href="https://github.com/lumos-tv/lumos/issues/new/choose">avísame</a>.</p></details>
           <details><summary>¿Cómo funcionan las actualizaciones?</summary><p>Abre Ajustes › Acerca de › Buscar actualizaciones. Lumos descarga la versión desde GitHub y la instala ya optimizada para tu TV.</p></details>
-          <details><summary>¿Encontraste un error o tienes una idea?</summary><p>Abre un issue en <a href="https://github.com/lumos-tv/lumos/issues/new/choose">GitHub</a>: elige <b>Bug report</b> o <b>Feature request</b> y el formulario (en inglés) pide lo que necesito. Incluye el modelo de tu TV y la versión de Lumos que aparece en Ajustes › Acerca de. También puedes <a href="https://github.com/lumos-tv/lumos/issues">ver lo que otros reportaron</a> y sumar un 👍 a lo que quieras que se arregle primero.</p></details>
+          <details><summary>¿Encontraste un error o tienes una idea?</summary><p>Abre <b>Ajustes › Acerca de › Reportar un problema</b> en tu TV y escanea el QR: abre el formulario en tu teléfono con tu TV y tu versión de Lumos ya completadas. O abre un issue en <a href="https://github.com/lumos-tv/lumos/issues/new/choose">GitHub</a>: elige <b>Bug report</b> o <b>Feature request</b> y el formulario (en inglés) pide lo que necesito. Incluye el modelo de tu TV y la versión de Lumos que aparece en Ajustes › Acerca de. También puedes <a href="https://github.com/lumos-tv/lumos/issues">ver lo que otros reportaron</a> y sumar un 👍 a lo que quieras que se arregle primero.</p></details>
         </div>
       </div>
     </section>
@@ -1036,7 +1040,7 @@
           <a href="compare/">Comparar</a>
           <a href="guides/">Guías</a>
           <a href="https://github.com/lumos-tv/lumos/releases">Versiones</a>
-          <a href="https://github.com/lumos-tv/lumos/issues/new/choose">Comentarios</a>
+          <a href="https://github.com/lumos-tv/lumos/issues/new/choose">Reportar un problema</a>
           <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">Privacidad</a>
           <a href="https://github.com/lumos-tv/lumos">GitHub</a>
         </nav>
