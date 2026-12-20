@@ -1,8 +1,8 @@
 # Privacy Policy — Lumos for Android TV
 
-**Last updated:** December 15, 2026
+**Last updated:** December 20, 2026
 
-Lumos is built from the ground up with privacy as a core principle. **Lumos does not collect, store, sell, or transmit your personal data to any Lumos server.** There is no Lumos backend, no analytics SDK, no advertising SDK, and no automatic crash or usage telemetry.
+Lumos is built from the ground up with privacy as a core principle. **Lumos does not collect, store, sell, or transmit your personal data to any Lumos server.** There is no Lumos backend, no analytics SDK, no advertising SDK, and no automatic crash or usage telemetry. The one count Lumos takes is an anonymous download, described in section 2, that tells how many TVs use Lumos and carries nothing about your TV.
 
 ## 1. Information Stored Locally on Your TV
 
@@ -32,6 +32,7 @@ When you enable a feature or sign in to a connected service, your TV communicate
 - **Open-Meteo**: Used to show the weather in Ambient mode. If you don't set a city, an approximate location is looked up from your IP address (ipwho.is or GeoJS) and kept only on your TV.
 - **Polar.sh**: Our payment provider for Lumos Maxima. When you activate a license key, your TV sends the key and your TV's brand and model name to Polar to check it, then re-checks it about once a week. Purchases happen on Polar's checkout page, under Polar's own privacy policy; Lumos never sees your payment details.
 - **GitHub Releases**: Used when checking for or downloading app updates.
+- **Usage count (GitHub)**: Now and then Lumos downloads an empty file from GitHub, whose download count tells us roughly how many TVs use Lumos and on which plan (Basic, the Maxima trial or Maxima). No identifier and nothing about your TV or what you watch is sent; GitHub sees your IP address, as it does when Lumos checks for updates.
 
 ## 3. Local Wi-Fi Companion Features
 

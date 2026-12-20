@@ -72,7 +72,7 @@
       { "@type": "Question", "name": "Is Lumos available in Spanish and Portuguese?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Lumos is in English, Spanish and Brazilian Portuguese. It follows your TV's language, or you can pick one in Settings, Appearance, Language. Titles, story lines and title logos come from TMDB in that language, and in English when TMDB has no translation." } },
       { "@type": "Question", "name": "Which TVs and streaming boxes work with Lumos?", "acceptedAnswer": { "@type": "Answer", "text": "Any Android TV or Google TV device on Android 9.0 or newer: TCL, Sony, Hisense, Philips and Xiaomi TVs, Nvidia Shield, Chromecast with Google TV and Onn 4K boxes. Lumos adapts to your hardware, so it stays smooth on modest TVs too." } },
       { "@type": "Question", "name": "Does Lumos track what I watch or show ads?", "acceptedAnswer": { "@type": "Answer", "text": "No. Lumos has no ads, no analytics and no Lumos server. Recommendations are computed on your TV, and your history and accounts stay on it." } },
-      { "@type": "Question", "name": "Is Lumos free?", "acceptedAnswer": { "@type": "Answer", "text": "Lumos Basic is free forever: Home, Apps, Continue watching and Search. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial." } },
+      { "@type": "Question", "name": "Is Lumos free?", "acceptedAnswer": { "@type": "Answer", "text": "Lumos Basic is free forever: Home, Apps, Continue watching, Search and skipping intros and recaps. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial." } },
       { "@type": "Question", "name": "Does Lumos replace or delete my TV's launcher?", "acceptedAnswer": { "@type": "Answer", "text": "No. Lumos never removes or disables the stock launcher. You can switch back or uninstall Lumos like any other app." } },
       { "@type": "Question", "name": "Why install with Lumos Setup?", "acceptedAnswer": { "@type": "Answer", "text": "On newer Android TVs, apps installed straight from a downloaded file can't turn on the Home button. Lumos Setup installs Lumos the way an app store does, so everything works." } },
       { "@type": "Question", "name": "How is Lumos different from Projectivy Launcher or Plume?", "acceptedAnswer": { "@type": "Answer", "text": "Projectivy is the most customizable launcher and is on the Play Store. Plume is tiny, minimal and open source. Lumos is built around what you watch: recommendations computed on the TV, a page for every title, and extras for Stremio. Lumos is closed source and most of it sits behind a one-time upgrade." } },
@@ -132,6 +132,8 @@
     .nav-links { display: flex; align-items: center; gap: 28px; font-size: 14.5px; font-weight: 600; color: var(--muted); }
     .nav-links a:not(.btn):hover { color: #fff; }
     .nav-links .btn { padding: 10px 20px; font-size: 14px; }
+    /* Report a problem leaves the top bar before it crowds the logo; the FAQ and the footer still have it. */
+    @media (max-width: 1000px) { .nav-links a.nav-report { display: none; } }
 
     /* ---------- HERO ---------- */
     .hero {
@@ -575,6 +577,7 @@
         <a href="compare/">Compare</a>
         <a href="guides/">Guides</a>
         <a href="#faq">FAQ</a>
+        <a class="nav-report" href="https://github.com/lumos-tv/lumos/issues/new/choose">Report a problem</a>
         <a class="btn btn-gold" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Download</a>
       </div>
     </div>
@@ -851,6 +854,7 @@
               <li><b>Your apps</b> and the remote's Home button</li>
               <li><b>Continue watching</b></li>
               <li><b>Search</b></li>
+              <li><b>Skip intros and recaps</b>, Next episode</li>
             </ul>
             <a class="btn btn-glass" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Download</a>
           </div>
@@ -864,7 +868,7 @@
               <li><b>Discover</b>, Universes, Watchlist and Pick together</li>
               <li><b>Stremio, Trakt and Simkl</b> in one row</li>
               <li><b>Instant Play</b> with the best stream</li>
-              <li><b>Skip intros and recaps</b>, Next episode</li>
+              <li><b>Up next</b> when a movie or series ends</li>
               <li><b>Trailers</b> playing behind Home</li>
             </ul>
             <a class="btn btn-gold" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Start the free trial</a>
@@ -897,13 +901,13 @@
           <details><summary>Is Lumos available in Spanish and Portuguese?</summary><p>Yes. Lumos is in English, Spanish and Brazilian Portuguese, and so are Lumos Setup and the pages you open on your phone. It follows your TV's language, or you can pick one in Settings › Appearance › Language. Titles, story lines and title logos come from TMDB in that language, and in English when TMDB has no translation.</p></details>
           <details><summary>Which TVs and streaming boxes work with Lumos?</summary><p>Any Android TV or Google TV device on Android 9.0 or newer: TCL, Sony, Hisense, Philips and Xiaomi TVs, Nvidia Shield, Chromecast with Google TV and Onn 4K boxes. Lumos adapts to your hardware, so it stays smooth on modest TVs too.</p></details>
           <details><summary>Does Lumos track what I watch or show ads?</summary><p>No. Lumos has no ads, no analytics and no Lumos server. Recommendations are computed on your TV, and your history and accounts stay on it. Read the <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">privacy policy</a>.</p></details>
-          <details><summary>Is Lumos free?</summary><p>Lumos Basic is free forever: Home, Apps, Continue watching and Search. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial. The license is checked with Polar.sh, the payment provider.</p></details>
+          <details><summary>Is Lumos free?</summary><p>Lumos Basic is free forever: Home, Apps, Continue watching, Search and skipping intros and recaps. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial. The license is checked with Polar.sh, the payment provider.</p></details>
           <details><summary>Does Lumos replace or delete my TV's launcher?</summary><p>No. Lumos never removes or disables the stock launcher. You can switch back or uninstall Lumos like any other app.</p></details>
           <details><summary>Why install with Lumos Setup?</summary><p>On newer Android TVs, apps installed straight from a downloaded file can't turn on the Home button. Lumos Setup installs Lumos the way an app store does, so everything works. It's tiny, does nothing in the background, and you can uninstall it afterwards. Installed Lumos from the file already? Open Settings › Home › Lumos as Home: Lumos walks you through a one-minute reinstall that keeps your settings.</p></details>
           <details><summary>How is Lumos different from Projectivy or Plume?</summary><p>Projectivy is the most customizable launcher and it's on the Play Store. Plume is tiny, minimal and open source. Lumos is built around what you watch: recommendations computed on the TV, a page for every title, and extras for Stremio. Lumos is closed source and most of it sits behind a one-time upgrade. The <a href="compare/">comparison page</a> has the details, including where the others are better.</p></details>
           <details><summary>Who makes Lumos?</summary><p>One independent developer, with the help of AI coding tools. I test every release on real TVs before it ships. If something is broken on yours, <a href="https://github.com/lumos-tv/lumos/issues/new/choose">tell me</a>.</p></details>
           <details><summary>How do updates work?</summary><p>Open Settings › About › Check for updates. Lumos downloads the release from GitHub and installs it already optimized for your TV.</p></details>
-          <details><summary>Found a bug or have an idea?</summary><p>Open an issue on <a href="https://github.com/lumos-tv/lumos/issues/new/choose">GitHub</a>: pick <b>Bug report</b> or <b>Feature request</b> and the form asks for what I need. Include your TV model and the Lumos version from Settings › About. You can also <a href="https://github.com/lumos-tv/lumos/issues">browse what others reported</a> and add a 👍 to the ones you want fixed first.</p></details>
+          <details><summary>Found a bug or have an idea?</summary><p>Open <b>Settings › About › Report a problem</b> on your TV and scan the QR: it opens the bug form on your phone with your TV and Lumos version already filled in. Or open an issue on <a href="https://github.com/lumos-tv/lumos/issues/new/choose">GitHub</a>: pick <b>Bug report</b> or <b>Feature request</b> and the form asks for what I need. Include your TV model and the Lumos version from Settings › About. You can also <a href="https://github.com/lumos-tv/lumos/issues">browse what others reported</a> and add a 👍 to the ones you want fixed first.</p></details>
         </div>
       </div>
     </section>
@@ -951,7 +955,7 @@
           <a href="compare/">Compare</a>
           <a href="guides/">Guides</a>
           <a href="https://github.com/lumos-tv/lumos/releases">Releases</a>
-          <a href="https://github.com/lumos-tv/lumos/issues/new/choose">Feedback</a>
+          <a href="https://github.com/lumos-tv/lumos/issues/new/choose">Report a problem</a>
           <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">Privacy</a>
           <a href="https://github.com/lumos-tv/lumos">GitHub</a>
         </nav>
