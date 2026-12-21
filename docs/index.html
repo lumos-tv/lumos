@@ -1051,5 +1051,23 @@
     ['rec-1', 'rec-2', 'rec-3', 'rec-4', 'rec-1', 'rec-2', 'rec-3', 'rec-4'].forEach(n => { const d = document.createElement('div'); d.style.backgroundImage = `url(assets/v3/${n}.webp)`; glide.appendChild(d); });
   })();
   </script>
+  <script>
+  // Visitors from the Lumos ads (?from=ads) get their own copy of Lumos Setup and their own Downloader code.
+  // GitHub counts each file's downloads, so that copy's count is how many downloads the ads brought.
+  // No cookies and nothing sent anywhere: the mark lives in this tab's sessionStorage only.
+  (() => {
+    const ADS_APK = 'https://github.com/lumos-tv/lumos/releases/download/setup-ads/LumosSetup.apk';
+    const ADS_CODE = ''; // Downloader code pointing at ADS_APK (from aftvnews.com); empty keeps the usual one
+    try {
+      if (new URLSearchParams(location.search).get('from') === 'ads') sessionStorage.setItem('lumos_from', 'ads');
+      if (sessionStorage.getItem('lumos_from') !== 'ads') return;
+    } catch (e) { return; }
+    document.querySelectorAll('a[href$="/releases/download/setup/LumosSetup.apk"]').forEach(a => { a.href = ADS_APK; });
+    document.querySelectorAll('b').forEach(b => {
+      const t = b.textContent.trim();
+      if (t === '5170614' && ADS_CODE) b.textContent = ADS_CODE;
+    });
+  })();
+  </script>
 </body>
 </html>
