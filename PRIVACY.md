@@ -33,7 +33,7 @@ When you enable a feature or sign in to a connected service, your TV communicate
 - **Polar.sh**: Our payment provider for Lumos Maxima. When you activate a license key, your TV sends the key and your TV's brand and model name to Polar to check it, then re-checks it about once a week. Purchases happen on Polar's checkout page, under Polar's own privacy policy; Lumos never sees your payment details.
 - **GitHub Releases**: Used when checking for or downloading app updates.
 - **Usage count (GitHub)**: Now and then Lumos downloads an empty file from GitHub, whose download count tells us roughly how many TVs use Lumos and on which plan (Basic, the Maxima trial or Maxima). No identifier and nothing about your TV or what you watch is sent; GitHub sees your IP address, as it does when Lumos checks for updates.
-- **Website ad downloads (GitHub)**: The Lumos website has no cookies or analytics. If you arrive from a Lumos ad, its download buttons fetch the same Lumos Setup file from a separate GitHub link, whose download count tells us how many downloads the ads brought. Nothing about you is recorded.
+- **Website ad downloads (GitHub)**: The Lumos website has no cookies or analytics. If you arrive from a Lumos ad, pressing a download button also downloads an empty file from GitHub, whose download count tells us how many downloads the ads brought. Nothing about you is recorded.
 
 ## 3. Local Wi-Fi Companion Features
 
