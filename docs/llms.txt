@@ -4,7 +4,7 @@
 
 Key facts:
 - Works on Android TV and Google TV devices with Android 9.0 or newer.
-- Lumos Basic is free. Lumos Maxima is a one-time $9.99 upgrade (no subscription), with a 7-day trial on every install.
+- Lumos Basic is free, and includes skipping intros, recaps and credits in Stremio, Stremio Origin and Nuvio. Lumos Maxima is a one-time $9.99 upgrade (no subscription), with a 7-day trial on every install.
 - Not on the Play Store. Install with Lumos Setup: in the Downloader app on the TV, enter code 5170614.
 - Lumos Setup makes the Home button work on Android 13+ without adb.
 - No Lumos account, no server, no analytics. Closed source. In English, Spanish and Brazilian Portuguese.
@@ -22,6 +22,8 @@ Key facts:
 - [How to remove ads from the Google TV home screen](https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/)
 - [Why the Home button ignores your new launcher](https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/): restricted settings on Android 13+
 - [Stremio on your TV's home screen](https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/)
+- [How to skip intros in Stremio on your TV](https://lumos-tv.github.io/lumos/guides/skip-intro-stremio-android-tv/): free in Lumos
+- [Android TV launchers in 2026](https://lumos-tv.github.io/lumos/guides/best-android-tv-launchers/): seven launchers and who each one is for
 
 ## Other languages
 - [Español](https://lumos-tv.github.io/lumos/es/): the same pages in Latin American Spanish, under /es/

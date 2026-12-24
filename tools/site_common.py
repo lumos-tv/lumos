@@ -4,7 +4,7 @@ SITE = "https://lumos-tv.github.io/lumos/"
 # read /releases/latest never see it): GitHub counts those downloads. The copy at SITE + "LumosSetup.apk" stays
 # for the Downloader code, typed addresses and older Lumos versions.
 SETUP_DL = "https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk"
-UPDATED = "2026-12-17"
+UPDATED = "2026-12-24"
 ISSUES = "https://github.com/lumos-tv/lumos/issues/new/choose"
 
 

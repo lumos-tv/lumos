@@ -26,7 +26,7 @@ When you enable a feature or sign in to a connected service, your TV communicate
 - **MDBList**: Used only if you add your own MDBList key, to show IMDb, Rotten Tomatoes, Metacritic and Letterboxd ratings.
 - **JustWatch**: Used to show which of your streaming services carry a title.
 - **Wikidata**: Used to group titles into franchises and universes.
-- **Intro and recap databases (TheIntroDB, IntroDB, SkipDB)**: Used during playback to look up skip timestamps for the episode being played. Only the title and episode identifiers are sent.
+- **Intro and recap databases (TheIntroDB, IntroDB, SkipDB)**: Used during playback to look up skip timestamps for the episode being played. Only the title and episode identifiers and the length of the video are sent.
 - **YouTube**: Used to play trailers and previews, using the privacy-enhanced `youtube-nocookie.com` player where possible.
 - **LRCLIB**: Used to fetch synced lyrics for the song currently playing, if you enable lyrics.
 - **Open-Meteo**: Used to show the weather in Ambient mode. If you don't set a city, an approximate location is looked up from your IP address (ipwho.is or GeoJS) and kept only on your TV.
