@@ -785,3 +785,8 @@ Relatar um problema
 <b>Up next</b> when a movie or series ends
 <b>A continuación</b> al terminar una película o serie
 <b>A seguir</b> quando um filme ou série termina
+
+# ---- who makes it (footer)
+Lumos is made and owned by Exequiel Ramos Mejía.
+Lumos es una creación y propiedad de Exequiel Ramos Mejía.
+O Lumos foi criado por Exequiel Ramos Mejía e é de sua propriedade.

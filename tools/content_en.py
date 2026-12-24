@@ -25,6 +25,7 @@ UI = {
     "privacy": "Privacy",
     "lang_aria": "Language",
     "author": "The Lumos developer",
+    "owner": "Lumos is made and owned by Exequiel Ramos Mejía.",
     "legal": "Lumos is an independent project. Projectivy Launcher, Plume Launcher, Stremio, Nuvio, Trakt and Simkl belong to their owners and are not affiliated with Lumos. Android TV and Google TV are trademarks of Google LLC.",
 }
 

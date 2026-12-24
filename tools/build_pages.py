@@ -156,6 +156,7 @@ def render(lang, p):
     <a href="https://github.com/lumos-tv/lumos">GitHub</a>
   </nav>
 {switcher(lang, p['path'], site)}
+  <p class="owner">{ui['owner']}</p>
   <p>{ui['legal']}</p>
 </footer>
 </body>

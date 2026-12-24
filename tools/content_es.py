@@ -26,6 +26,7 @@ UI = {
     "privacy": "Privacidad",
     "lang_aria": "Idioma",
     "author": "El desarrollador de Lumos",
+    "owner": "Lumos es una creación y propiedad de Exequiel Ramos Mejía.",
     "legal": "Lumos es un proyecto independiente. Projectivy Launcher, Plume Launcher, Stremio, Nuvio, Trakt y Simkl pertenecen a sus dueños y no están afiliados a Lumos. Android TV y Google TV son marcas comerciales de Google LLC.",
 }
 
