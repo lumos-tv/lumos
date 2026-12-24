@@ -1,165 +1,201 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://lumos-tv.github.io/lumos/</loc><lastmod>2026-12-17</lastmod><priority>1.0</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/</loc><lastmod>2026-12-24</lastmod><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/compare/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/compare/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/compare/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/compare/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/compare/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/compare/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/compare/projectivy-launcher/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/compare/projectivy-launcher/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/compare/projectivy-launcher/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/compare/projectivy-launcher/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/compare/projectivy-launcher/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/compare/projectivy-launcher/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/compare/plume-launcher/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/compare/plume-launcher/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/compare/plume-launcher/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/compare/plume-launcher/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/compare/plume-launcher/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/compare/plume-launcher/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/compare/google-tv-home/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/compare/google-tv-home/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/compare/google-tv-home/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/compare/google-tv-home/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/compare/google-tv-home/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/compare/google-tv-home/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/guides/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/guides/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/remove-google-tv-ads/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/remove-google-tv-ads/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/android-tv-home-button-launcher/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/stremio-android-tv-home-screen/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/stremio-android-tv-home-screen/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/es/</loc><lastmod>2026-12-17</lastmod><priority>1.0</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/guides/skip-intro-stremio-android-tv/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/skip-intro-stremio-android-tv/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/skip-intro-stremio-android-tv/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/skip-intro-stremio-android-tv/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/skip-intro-stremio-android-tv/" />
+  </url>
+  <url><loc>https://lumos-tv.github.io/lumos/guides/best-android-tv-launchers/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/best-android-tv-launchers/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/best-android-tv-launchers/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/best-android-tv-launchers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/best-android-tv-launchers/" />
+  </url>
+  <url><loc>https://lumos-tv.github.io/lumos/es/</loc><lastmod>2026-12-24</lastmod><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/es/compare/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/es/compare/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/compare/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/compare/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/compare/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/compare/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/es/compare/projectivy-launcher/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/es/compare/projectivy-launcher/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/compare/projectivy-launcher/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/compare/projectivy-launcher/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/compare/projectivy-launcher/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/compare/projectivy-launcher/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/es/compare/plume-launcher/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/es/compare/plume-launcher/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/compare/plume-launcher/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/compare/plume-launcher/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/compare/plume-launcher/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/compare/plume-launcher/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/es/compare/google-tv-home/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/es/compare/google-tv-home/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/compare/google-tv-home/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/compare/google-tv-home/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/compare/google-tv-home/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/compare/google-tv-home/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/es/guides/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/es/guides/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/es/guides/remove-google-tv-ads/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/es/guides/remove-google-tv-ads/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/remove-google-tv-ads/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/remove-google-tv-ads/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/es/guides/android-tv-home-button-launcher/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/es/guides/android-tv-home-button-launcher/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/android-tv-home-button-launcher/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/es/guides/stremio-android-tv-home-screen/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/es/guides/stremio-android-tv-home-screen/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/stremio-android-tv-home-screen/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/stremio-android-tv-home-screen/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/pt/</loc><lastmod>2026-12-17</lastmod><priority>1.0</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/es/guides/skip-intro-stremio-android-tv/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/skip-intro-stremio-android-tv/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/skip-intro-stremio-android-tv/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/skip-intro-stremio-android-tv/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/skip-intro-stremio-android-tv/" />
+  </url>
+  <url><loc>https://lumos-tv.github.io/lumos/es/guides/best-android-tv-launchers/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/best-android-tv-launchers/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/best-android-tv-launchers/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/best-android-tv-launchers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/best-android-tv-launchers/" />
+  </url>
+  <url><loc>https://lumos-tv.github.io/lumos/pt/</loc><lastmod>2026-12-24</lastmod><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/pt/compare/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/pt/compare/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/compare/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/compare/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/compare/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/compare/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/pt/compare/projectivy-launcher/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/pt/compare/projectivy-launcher/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/compare/projectivy-launcher/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/compare/projectivy-launcher/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/compare/projectivy-launcher/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/compare/projectivy-launcher/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/pt/compare/plume-launcher/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/pt/compare/plume-launcher/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/compare/plume-launcher/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/compare/plume-launcher/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/compare/plume-launcher/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/compare/plume-launcher/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/pt/compare/google-tv-home/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/pt/compare/google-tv-home/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/compare/google-tv-home/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/compare/google-tv-home/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/compare/google-tv-home/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/compare/google-tv-home/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/pt/guides/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/pt/guides/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/pt/guides/remove-google-tv-ads/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/pt/guides/remove-google-tv-ads/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/remove-google-tv-ads/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/remove-google-tv-ads/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/android-tv-home-button-launcher/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/android-tv-home-button-launcher/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/" />
   </url>
-  <url><loc>https://lumos-tv.github.io/lumos/pt/guides/stremio-android-tv-home-screen/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority>
+  <url><loc>https://lumos-tv.github.io/lumos/pt/guides/stremio-android-tv-home-screen/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/stremio-android-tv-home-screen/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/stremio-android-tv-home-screen/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/" />
+  </url>
+  <url><loc>https://lumos-tv.github.io/lumos/pt/guides/skip-intro-stremio-android-tv/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/skip-intro-stremio-android-tv/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/skip-intro-stremio-android-tv/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/skip-intro-stremio-android-tv/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/skip-intro-stremio-android-tv/" />
+  </url>
+  <url><loc>https://lumos-tv.github.io/lumos/pt/guides/best-android-tv-launchers/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumos-tv.github.io/lumos/guides/best-android-tv-launchers/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://lumos-tv.github.io/lumos/es/guides/best-android-tv-launchers/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumos-tv.github.io/lumos/pt/guides/best-android-tv-launchers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lumos-tv.github.io/lumos/guides/best-android-tv-launchers/" />
   </url>
 </urlset>

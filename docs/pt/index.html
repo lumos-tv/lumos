@@ -1136,5 +1136,25 @@
     ['rec-1', 'rec-2', 'rec-3', 'rec-4', 'rec-1', 'rec-2', 'rec-3', 'rec-4'].forEach(n => { const d = document.createElement('div'); d.style.backgroundImage = `url(../assets/v3/${n}.webp)`; glide.appendChild(d); });
   })();
   </script>
+  <script>
+  // Visitors from the Lumos ads (?from=ads): the first press on a download button also fetches an empty
+  // counter file from GitHub, whose download count is how many downloads the ads brought.
+  // No cookies and nothing about the visitor: the mark lives in this tab's sessionStorage only.
+  (() => {
+    const COUNTER = 'https://github.com/lumos-tv/usage/releases/download/counters/ads-download';
+    try {
+      if (new URLSearchParams(location.search).get('from') === 'ads') sessionStorage.setItem('lumos_from', 'ads');
+      if (sessionStorage.getItem('lumos_from') !== 'ads') return;
+    } catch (e) { return; }
+    document.addEventListener('click', e => {
+      if (!e.target.closest('a[href$="/LumosSetup.apk"]')) return;
+      try {
+        if (sessionStorage.getItem('lumos_ads_counted')) return;
+        sessionStorage.setItem('lumos_ads_counted', '1');
+      } catch (err) { return; }
+      fetch(COUNTER, { mode: 'no-cors', keepalive: true, cache: 'no-store' }).catch(() => {});
+    });
+  })();
+  </script>
 </body>
 </html>

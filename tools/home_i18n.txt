@@ -54,10 +54,6 @@ No. Lumos has no ads, no analytics and no Lumos server. Recommendations are comp
 No. Lumos no tiene anuncios, ni analíticas, ni un servidor de Lumos. Las recomendaciones se calculan en tu TV, y tu historial y tus cuentas se quedan en ella.
 Não. O Lumos não tem anúncios, nem analytics, nem servidor do Lumos. As recomendações são calculadas na sua TV, e seu histórico e suas contas ficam nela.
 
-Lumos Basic is free forever: Home, Apps, Continue watching and Search. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial.
-Lumos Básico es gratis para siempre: Inicio, Apps, Seguir viendo y Buscar. Lumos Maxima desbloquea todo lo demás con un solo pago, de por vida, en hasta dos TV. Cada instalación empieza con una prueba de 7 días de Maxima.
-O Lumos Básico é grátis para sempre: Início, Apps, Continuar assistindo e Buscar. O Lumos Maxima desbloqueia todo o resto com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima.
-
 No. Lumos never removes or disables the stock launcher. You can switch back or uninstall Lumos like any other app.
 No. Lumos nunca quita ni desactiva el launcher original. Puedes volver a él o desinstalar Lumos como cualquier otra app.
 Não. O Lumos nunca remove nem desativa o launcher original. Você pode voltar para ele ou desinstalar o Lumos como qualquer outro app.
@@ -578,10 +574,6 @@ Is Lumos free?
 ¿Lumos es gratis?
 O Lumos é grátis?
 
-Lumos Basic is free forever: Home, Apps, Continue watching and Search. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial. The license is checked with Polar.sh, the payment provider.
-Lumos Básico es gratis para siempre: Inicio, Apps, Seguir viendo y Buscar. Lumos Maxima desbloquea todo lo demás con un solo pago, de por vida, en hasta dos TV. Cada instalación empieza con una prueba de 7 días de Maxima. La licencia se verifica con Polar.sh, el proveedor de pagos.
-O Lumos Básico é grátis para sempre: Início, Apps, Continuar assistindo e Buscar. O Lumos Maxima desbloqueia todo o resto com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima. A licença é verificada com a Polar.sh, o provedor de pagamentos.
-
 Does Lumos replace or delete my TV's launcher?
 ¿Lumos reemplaza o borra el launcher de mi TV?
 O Lumos substitui ou apaga o launcher da minha TV?
@@ -621,10 +613,6 @@ Abra Configurações › Sobre › Buscar atualizações. O Lumos baixa a versã
 Found a bug or have an idea?
 ¿Encontraste un error o tienes una idea?
 Achou um bug ou tem uma ideia?
-
-Open an issue on <a href="https://github.com/lumos-tv/lumos/issues/new/choose">GitHub</a>: pick <b>Bug report</b> or <b>Feature request</b> and the form asks for what I need. Include your TV model and the Lumos version from Settings › About. You can also <a href="https://github.com/lumos-tv/lumos/issues">browse what others reported</a> and add a 👍 to the ones you want fixed first.
-Abre un issue en <a href="https://github.com/lumos-tv/lumos/issues/new/choose">GitHub</a>: elige <b>Bug report</b> o <b>Feature request</b> y el formulario (en inglés) pide lo que necesito. Incluye el modelo de tu TV y la versión de Lumos que aparece en Ajustes › Acerca de. También puedes <a href="https://github.com/lumos-tv/lumos/issues">ver lo que otros reportaron</a> y sumar un 👍 a lo que quieras que se arregle primero.
-Abra uma issue no <a href="https://github.com/lumos-tv/lumos/issues/new/choose">GitHub</a>: escolha <b>Bug report</b> ou <b>Feature request</b> e o formulário (em inglês) pede o que eu preciso. Inclua o modelo da sua TV e a versão do Lumos que aparece em Configurações › Sobre. Você também pode <a href="https://github.com/lumos-tv/lumos/issues">ver o que outras pessoas relataram</a> e deixar um 👍 no que quiser ver corrigido primeiro.
 
 # ---- more
 Guides and comparisons
@@ -708,10 +696,6 @@ Releases
 Versiones
 Versões
 
-Feedback
-Comentarios
-Feedback
-
 Privacy
 Privacidad
 Privacidade
@@ -780,3 +764,24 @@ Sim. O Lumos está em português do Brasil, inglês e espanhol. Ele segue o idio
 Yes. Lumos is in English, Spanish and Brazilian Portuguese, and so are Lumos Setup and the pages you open on your phone. It follows your TV's language, or you can pick one in Settings › Appearance › Language. Titles, story lines and title logos come from TMDB in that language, and in English when TMDB has no translation.
 Sí. Lumos está en español, inglés y portugués de Brasil, igual que Lumos Setup y las páginas que abres en tu teléfono. Sigue el idioma de tu TV, o puedes elegir uno en Ajustes › Apariencia › Idioma. Los títulos, las sinopsis y los logos de los títulos vienen de TMDB en ese idioma, y en inglés cuando TMDB no tiene la traducción.
 Sim. O Lumos está em português do Brasil, inglês e espanhol, assim como o Lumos Setup e as páginas que você abre no celular. Ele segue o idioma da sua TV, ou você pode escolher um em Configurações › Aparência › Idioma. Os títulos, as sinopses e os logos dos títulos vêm do TMDB nesse idioma, e em inglês quando o TMDB não tem a tradução.
+
+# ---- changed in 0.9.9
+Lumos Basic is free forever: Home, Apps, Continue watching, Search and skipping intros and recaps. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial.
+Lumos Básico es gratis para siempre: Inicio, Apps, Seguir viendo, Buscar y saltar intros y resúmenes. Lumos Maxima desbloquea todo lo demás con un solo pago, de por vida, en hasta dos TV. Cada instalación empieza con una prueba de 7 días de Maxima.
+O Lumos Básico é grátis para sempre: Início, Apps, Continuar assistindo, Buscar e pular aberturas e resumos. O Lumos Maxima desbloqueia todo o resto com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima.
+
+Lumos Basic is free forever: Home, Apps, Continue watching, Search and skipping intros and recaps. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial. The license is checked with Polar.sh, the payment provider.
+Lumos Básico es gratis para siempre: Inicio, Apps, Seguir viendo, Buscar y saltar intros y resúmenes. Lumos Maxima desbloquea todo lo demás con un solo pago, de por vida, en hasta dos TV. Cada instalación empieza con una prueba de 7 días de Maxima. La licencia se verifica con Polar.sh, el proveedor de pagos.
+O Lumos Básico é grátis para sempre: Início, Apps, Continuar assistindo, Buscar e pular aberturas e resumos. O Lumos Maxima desbloqueia todo o resto com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima. A licença é verificada com a Polar.sh, o provedor de pagamentos.
+
+Open <b>Settings › About › Report a problem</b> on your TV and scan the QR: it opens the bug form on your phone with your TV and Lumos version already filled in. Or open an issue on <a href="https://github.com/lumos-tv/lumos/issues/new/choose">GitHub</a>: pick <b>Bug report</b> or <b>Feature request</b> and the form asks for what I need. Include your TV model and the Lumos version from Settings › About. You can also <a href="https://github.com/lumos-tv/lumos/issues">browse what others reported</a> and add a 👍 to the ones you want fixed first.
+Abre <b>Ajustes › Acerca de › Reportar un problema</b> en tu TV y escanea el QR: abre el formulario en tu teléfono con tu TV y tu versión de Lumos ya completadas. O abre un issue en <a href="https://github.com/lumos-tv/lumos/issues/new/choose">GitHub</a>: elige <b>Bug report</b> o <b>Feature request</b> y el formulario (en inglés) pide lo que necesito. Incluye el modelo de tu TV y la versión de Lumos que aparece en Ajustes › Acerca de. También puedes <a href="https://github.com/lumos-tv/lumos/issues">ver lo que otros reportaron</a> y sumar un 👍 a lo que quieras que se arregle primero.
+Abra <b>Configurações › Sobre › Relatar um problema</b> na sua TV e escaneie o QR: ele abre o formulário no seu celular com sua TV e sua versão do Lumos já preenchidas. Ou abra uma issue no <a href="https://github.com/lumos-tv/lumos/issues/new/choose">GitHub</a>: escolha <b>Bug report</b> ou <b>Feature request</b> e o formulário (em inglês) pede o que eu preciso. Inclua o modelo da sua TV e a versão do Lumos que aparece em Configurações › Sobre. Você também pode <a href="https://github.com/lumos-tv/lumos/issues">ver o que outras pessoas relataram</a> e deixar um 👍 no que quiser ver corrigido primeiro.
+
+Report a problem
+Reportar un problema
+Relatar um problema
+
+<b>Up next</b> when a movie or series ends
+<b>A continuación</b> al terminar una película o serie
+<b>A seguir</b> quando um filme ou série termina

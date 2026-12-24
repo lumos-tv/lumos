@@ -120,7 +120,7 @@ page(
 <div class="tbl"><table>
 <thead><tr><th></th><th>Lumos</th><th>Projectivy Launcher</th></tr></thead>
 <tbody>
-<tr><th>Price</th><td>Free basic version. $9.99 once unlocks recommendations, Discover and the Stremio features.</td><td>Free. An optional one-time purchase unlocks extra options.</td></tr>
+<tr><th>Price</th><td>Free basic version. $9.99 once unlocks recommendations, Discover and Instant Play. Skipping intros is free.</td><td>Free. An optional one-time purchase unlocks extra options.</td></tr>
 <tr><th>Install</th><td>Download Lumos Setup to the TV. It installs Lumos.</td><td>Google Play Store.</td></tr>
 <tr><th>What the home screen shows</th><td>A large view of the title in focus, then rows of films and series, then apps.</td><td>Your apps in categories, plus the rows that apps publish.</td></tr>
 <tr><th>Recommendations</th><td>Its own, computed on the TV.</td><td>Whatever your apps publish to Android TV.</td></tr>
@@ -254,6 +254,8 @@ page(
   <a href="remove-google-tv-ads/"><b>How to remove ads from the Google TV home screen</b><span>Apps-only mode, or a different launcher</span></a>
   <a href="android-tv-home-button-launcher/"><b>Why the Home button ignores your new launcher</b><span>Restricted settings on Android 13 and newer, and three ways around them</span></a>
   <a href="stremio-android-tv-home-screen/"><b>Stremio on your TV's home screen</b><span>Continue watching, one-press play and skip intro</span></a>
+  <a href="skip-intro-stremio-android-tv/"><b>How to skip intros in Stremio on your TV</b><span>Free, in four steps, and why the button is sometimes missing</span></a>
+  <a href="best-android-tv-launchers/"><b>Android TV launchers in 2026</b><span>Seven of them, and who each one is for</span></a>
 </div>
 <h2>Comparisons</h2>
 <div class="list">
@@ -380,7 +382,7 @@ page(
   <li><b>Through Android TV.</b> Apps can publish what you were watching to a system list called Watch Next. A launcher that reads that list, such as Plume or the Google TV home screen, shows whatever the app published.</li>
   <li><b>Through your Stremio account.</b> Lumos signs in to Stremio with a code from your phone and reads your library directly. It then shows the same Continue watching you see inside Stremio, with progress, on any TV where you are signed in.</li>
 </ul>
-<p>If you also use Trakt or Simkl, Lumos merges the three into one row and removes the duplicates.</p>
+<p>If you also use Trakt or Simkl, Lumos merges the three into one row and removes the duplicates. Connecting more than one account is part of the paid upgrade.</p>
 
 <h2>One-press play</h2>
 <p>Stremio asks you to pick a stream each time. Lumos has a feature called Instant Play that does the picking. You set your preferred quality and language once. When you press Play, Lumos asks your Stremio addons for streams, chooses the best match and hands it to Stremio's player.</p>
@@ -391,30 +393,136 @@ page(
 <h2>Skip intro, skip recap and next episode</h2>
 <p>While Stremio is playing, Lumos shows a small Skip button over the player at the right moment. This is how it works:</p>
 <ul>
-  <li>The timestamps come from community databases of intro and recap times (TheIntroDB, IntroDB and SkipDB). Lumos sends them only the title and episode identifiers.</li>
+  <li>The timestamps come from community databases of intro and recap times (TheIntroDB, IntroDB and SkipDB). Lumos sends them only the title and episode identifiers and the length of the video.</li>
   <li>Lumos reads the playback position through Android's media controls. That is why it asks for notification access.</li>
   <li>When you press Skip, it seeks Stremio's player to the end of the intro.</li>
 </ul>
 <p>The limit is coverage. Popular series are well covered and obscure ones often are not. When no timestamp exists, no button appears.</p>
 
+<p>This part is free. The guide on <a href="{root}guides/skip-intro-stremio-android-tv/">skipping intros in Stremio</a> has the setup steps.</p>
+
 <h2>Stremio Origin and Nuvio</h2>
 <p>Lumos also works with the two alternative clients, with differences.</p>
 <ul>
-  <li><b>Stremio Origin.</b> Play opens the title straight in Origin. It resumes the stream you had, or starts the best one if you turned on "Play the best stream automatically" in Origin. Origin shows its own Skip intro and Next episode, so Lumos stays out of the way. Turn off Profiles › Ask at start in Origin, or every launch stops at the profile picker.</li>
-  <li><b>Nuvio.</b> Play opens the exact film or episode on Nuvio's stream list. Turn on stream auto-play in Nuvio for instant playback. Connect Trakt in both to keep your history in sync.</li>
+  <li><b>Stremio Origin.</b> Play opens the title straight in Origin. It resumes the stream you had, or starts the best one if you turned on "Play the best stream automatically" in Origin. Use <b>Connect Stremio Origin</b> in Lumos's Settings and the skip button also shows over what you start from Lumos. Turn off Profiles › Ask at start in Origin, or every launch stops at the profile picker.</li>
+  <li><b>Nuvio.</b> Play opens the exact film or episode. With stream auto-play on in Nuvio it goes straight to the video, and without it you see Nuvio's stream list. Connect Trakt in both to keep your history in sync.</li>
 </ul>
 
 <h2>What Lumos does not do</h2>
 <ul>
   <li>It is not a Stremio client. You still need Stremio, Origin or Nuvio installed to play anything.</li>
   <li>It does not come with addons or content.</li>
-  <li>Instant Play and skipping are part of the paid upgrade. They are included in the seven-day trial.</li>
+  <li>Instant Play is part of the paid upgrade, and is included in the seven-day trial. Skipping intros, recaps and credits is free.</li>
 </ul>
 """,
     [("Guides", "guides/"), ("Stremio on the home screen", None)],
     faq=[
         ("How do I get Stremio's Continue watching on the Google TV home screen?", "Use a launcher that shows it. Launchers such as Plume read Android TV's Watch Next list. Lumos signs in to your Stremio account and shows your library's Continue watching directly, merged with Trakt and Simkl if you use them."),
-        ("Can you skip intros in Stremio on Android TV?", "With Lumos, yes for episodes covered by community intro databases. Lumos shows a Skip button over Stremio's player and seeks past the intro. Stremio Origin has its own skip button."),
+        ("Can you skip intros in Stremio on Android TV?", "With Lumos, yes for episodes covered by community intro databases. Lumos shows a Skip button over Stremio's player and seeks past the intro. It is free, and it works over Stremio Origin and Nuvio too."),
         ("Does Lumos provide streams or addons?", "No. Lumos uses the addons already installed in your Stremio account and plays through Stremio, Stremio Origin or Nuvio."),
+    ],
+)
+
+# --------------------------------------------------------------------------- skip intro
+page(
+    "guides/skip-intro-stremio-android-tv/",
+    "How to skip intros in Stremio on Android TV and Google TV (free)",
+    "How to skip intros in Stremio on your TV",
+    "Add Skip intro, Skip recap and Next episode to Stremio on Android TV or Google TV for free. How to set it up, which players it works with, and why the button sometimes doesn't appear.",
+    """
+<p class="lede">Netflix has a Skip intro button. The Stremio app on a TV leaves you pressing Right until the song ends. Lumos, the home screen I make, adds the button over Stremio's player. This part of Lumos is free, with no trial that runs out.</p>
+
+<h2>Set it up</h2>
+<ol>
+  <li>Install Lumos on the TV: open the <b>Downloader</b> app, enter <b class="code">5170614</b>, then press <b>Install Lumos</b> in Lumos Setup.</li>
+  <li>Turn on the <b>Home button</b> when Lumos asks. The same Android permission lets it draw the skip button over the player.</li>
+  <li>Allow <b>Notification access</b>. Android puts the playback position behind that permission. Lumos uses it to know which second of the episode you are on, not to read your notifications.</li>
+  <li>Play an episode in Stremio. When the intro starts, a <b>Skip intro</b> button appears over the video. Press OK to skip right away, or wait five seconds and Lumos skips it for you. Press Back to watch the intro.</li>
+</ol>
+<p>Skipped by mistake? Undo stays on screen for a few seconds. If you only want to skip when you press OK, choose <b>Show a button</b> for the intro in Lumos's Settings.</p>
+
+<h2>Which players it works with</h2>
+<ul>
+  <li><b>Stremio</b>, with its own player.</li>
+  <li><b>Stremio Origin</b>, for what you start from Lumos, after you use <b>Connect Stremio Origin</b> in Lumos's Settings.</li>
+  <li><b>Nuvio</b>.</li>
+</ul>
+<p>Origin and Nuvio can show a skip button of their own. If you see two, turn one of them off.</p>
+
+<h2>Why the button doesn't appear</h2>
+<p>Lumos needs to know where the intro starts and ends. The times come from TheIntroDB, IntroDB and SkipDB, which people fill in by hand. If the button is missing, it is usually one of these:</p>
+<ul>
+  <li><b>Nobody has added that episode yet.</b> Popular series are well covered, and lesser-known ones often are not.</li>
+  <li><b>Stremio is playing in another app.</b> The button does not show over an external player such as VLC, MX Player or Just Player. Choose Stremio's own player in its settings.</li>
+  <li><b>A permission is off.</b> Some TVs turn them off after an update. Check that both the Home button and Notification access are on in Lumos.</li>
+</ul>
+
+<h2>What it costs</h2>
+<p>Skipping intros, recaps and credits is in the free version. So are Continue watching on the home screen and search.</p>
+<p>The paid part has the recommendations, Discover, Up next, more than one connected account, and Instant Play, which picks a stream for you. It is $9.99 once, and every install starts with seven days of it.</p>
+
+<h2>Do I have to change my home screen?</h2>
+<p>Yes, while you use it. The skip button and the Home button share one Android permission, so with it on, Home opens Lumos. Google's home screen stays installed, and turning the permission off brings it back. To see what Lumos puts there, read <a href="{root}guides/stremio-android-tv-home-screen/">Stremio on your TV's home screen</a>.</p>
+""",
+    [("Guides", "guides/"), ("Skip intro in Stremio", None)],
+    faq=[
+        ("Can you skip intros in Stremio on Android TV?", "Yes. Lumos, a free app for Android TV and Google TV, shows a Skip intro button over Stremio's player for episodes covered by community databases."),
+        ("Is Skip intro free in Lumos?", "Yes. Skipping intros, recaps and credits is part of the free version. The $9.99 one-time upgrade is for recommendations, Discover and Instant Play."),
+        ("Does it work with VLC or MX Player?", "No. The button shows over the built-in players of Stremio, Stremio Origin and Nuvio, not over an external player."),
+    ],
+)
+
+# --------------------------------------------------------------------------- best launchers
+page(
+    "guides/best-android-tv-launchers/",
+    "Best Android TV and Google TV launchers in 2026, and who each one is for",
+    "Android TV launchers in 2026, and who each one is for",
+    "Projectivy, Monet, AT4K, Arc, FLauncher, Plume and Lumos: what each Android TV and Google TV launcher is good at, what it costs, and what happens with the Home button.",
+    """
+<p class="lede">There is no best launcher, only one that fits how you use the TV. If you want a quick answer: get Projectivy if you like to customize, Plume if you want something tiny, and Lumos if you mostly watch through Stremio.</p>
+<div class="note"><p>I make Lumos, the last one on the list, so weigh what I say about it with that in mind. This is not a hands-on test of all seven. The facts come from the project pages and reviews linked at the end, checked in December 2026.</p></div>
+
+<h2>Side by side</h2>
+<div class="tbl"><table>
+<thead><tr><th></th><th>Good for</th><th>Price</th><th>Where to get it</th></tr></thead>
+<tbody>
+<tr><th>Projectivy</th><td>Customizing everything</td><td>Free, with an optional paid Premium</td><td>Play Store</td></tr>
+<tr><th>Monet</th><td>Widgets, profiles and moving backgrounds</td><td>Free, with an optional one-time Premium</td><td>Play Store</td></tr>
+<tr><th>AT4K</th><td>A clean grid of apps</td><td>Free, with paid extras</td><td>Play Store</td></tr>
+<tr><th>Arc</th><td>An Apple TV look</td><td>Free, open source</td><td>A file you download</td></tr>
+<tr><th>FLauncher</th><td>A simple, light grid</td><td>Free, open source</td><td>Play Store</td></tr>
+<tr><th>Plume</th><td>Your apps and your next episode, in half a megabyte</td><td>Free, open source</td><td>A file you download</td></tr>
+<tr><th>Lumos</th><td>Films, series and Stremio</td><td>Free, $9.99 once for everything</td><td>A file you download</td></tr>
+</tbody></table></div>
+
+<h2>How to choose</h2>
+<ul>
+  <li><b>You want control over every detail.</b> Projectivy. It takes some time to set up.</li>
+  <li><b>You want widgets or several profiles.</b> Monet.</li>
+  <li><b>You only want your apps, tidy.</b> AT4K, Arc or FLauncher. Before you choose FLauncher, check when it was last updated.</li>
+  <li><b>Your TV is slow or short of memory.</b> Plume. Lumos would be the wrong choice here, because it uses more memory than a simple grid.</li>
+  <li><b>You use Stremio almost every day.</b> Lumos. It puts Continue watching on the home screen and adds Skip intro to the player.</li>
+  <li><b>You have children who use Google TV profiles.</b> Keep Google's home screen. Most launchers don't replace kids profiles.</li>
+</ul>
+
+<h2>Check the Home button first</h2>
+<p>A launcher is only useful if the Home button opens it, and Google TV has no setting for that. Launchers need an accessibility service, or a separate app that remaps the button.</p>
+<p>With launchers from the Play Store you can turn the service on right away. With one from a downloaded file, Android 13 and newer may block it. The guide on <a href="{root}guides/android-tv-home-button-launcher/">why the Home button ignores your launcher</a> has three ways around it.</p>
+
+<h2>Before you install one</h2>
+<ul>
+  <li>Don't disable Google's home screen with adb. On some TVs, Settings or voice search stop working.</li>
+  <li>Install only one at a time, so you know which one is catching the Home button.</li>
+  <li>If all you want is fewer ads, try <a href="{root}guides/remove-google-tv-ads/">apps-only mode</a> first. It takes a minute.</li>
+</ul>
+
+<h2>Sources</h2>
+<p>Android Authority on <a href="https://www.androidauthority.com/projectivy-launcher-android-tv-3684205/">Projectivy</a>, AVPasión on <a href="https://www.avpasion.com/monet-launcher-google-tv-widgets-fondos-anuncio/">Monet</a>, <a href="https://www.avpasion.com/at4k-launcher-cambia-tu-google-tv-menos-anuncios/">AT4K</a> and <a href="https://www.avpasion.com/launcher-android-tv-mejor-google-tv-limpio-rapido/">Arc</a>, and the <a href="https://gitlab.com/flauncher/flauncher">FLauncher</a> project page. For Plume and Projectivy next to Lumos, see the <a href="{root}compare/">comparison</a>.</p>
+""",
+    [("Guides", "guides/"), ("Android TV launchers", None)],
+    faq=[
+        ("What is the best launcher for Android TV?", "It depends on what you want. Projectivy is the most customizable, Plume is the smallest, and Lumos is made for people who watch through Stremio."),
+        ("Is there a launcher for Google TV without ads?", "Yes. The ads belong to Google's home screen, so another launcher such as Projectivy, Plume or Lumos does not show them."),
+        ("Will a launcher slow down my TV?", "A simple one such as Plume or FLauncher uses very little. Launchers with large artwork, Lumos included, use more memory."),
     ],
 )
