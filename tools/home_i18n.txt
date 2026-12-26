@@ -140,10 +140,6 @@ Everything stays on your TV
 Todo se queda en tu TV
 Tudo fica na sua TV
 
-Built for Stremio
-Hecho para Stremio
-Feito para o Stremio
-
 The Lumos home screen on a TV, changing between titles
 La pantalla de inicio de Lumos en una TV, pasando de un título a otro
 A tela inicial do Lumos em uma TV, alternando entre títulos
@@ -251,10 +247,6 @@ Each title shows a match score based on your taste
 Cada título muestra un porcentaje de coincidencia según tus gustos
 Cada título mostra uma porcentagem de relevância com base no seu gosto
 
-Universes list a franchise or saga in watch order
-Universos muestra una franquicia o saga en el orden para verla
-Universos lista uma franquia ou saga na ordem de assistir
-
 Lumos Discover with moods, a match score and filters
 Descubrir de Lumos con estados de ánimo, un porcentaje de coincidencia y filtros
 O Descobrir do Lumos com climas, uma porcentagem de relevância e filtros
@@ -303,10 +295,6 @@ Uma página completa para cada título.
 It has ratings from IMDb, Rotten Tomatoes, Metacritic and Letterboxd, the trailer, every episode with what you've already seen, the cast and the rest of the saga.
 Tiene calificaciones de IMDb, Rotten Tomatoes, Metacritic y Letterboxd, el tráiler, todos los episodios con lo que ya viste, el elenco y el resto de la saga.
 Tem avaliações do IMDb, do Rotten Tomatoes, do Metacritic e do Letterboxd, o trailer, todos os episódios com o que você já assistiu, o elenco e o resto da saga.
-
-A recap of last season sits next to Play
-Un resumen de la temporada anterior aparece junto a Reproducir
-Um resumo da temporada anterior fica ao lado de Assistir
 
 You can resume, start over or play a random episode
 Puedes reanudar, empezar de nuevo o ver un episodio al azar
@@ -790,3 +778,36 @@ Relatar um problema
 Lumos is made and owned by Lumos.
 Lumos es una creación y propiedad de Lumos.
 O Lumos foi criado por Lumos e é de sua propriedade.
+
+# ---- story: recaps and universes
+Forgot what happened? Watch the recap first.
+¿No te acuerdas de qué pasó? Mira primero el resumen.
+Não lembra o que aconteceu? Veja o resumo antes.
+
+Press Play on a new season or a sequel and Lumos offers a short recap of the story so far. Don't want it? Do nothing and the movie or episode starts.
+Pulsa Reproducir en una temporada nueva o una secuela y Lumos te ofrece un resumen corto de la historia hasta ahí. ¿No lo quieres? No hagas nada y la película o el episodio empieza.
+Aperte Reproduzir em uma temporada nova ou uma sequência e o Lumos oferece um resumo curto da história até ali. Não quer? Não faça nada e o filme ou o episódio começa.
+
+Lumos offering a recap before Dune: Part Two starts
+Lumos ofrece un resumen antes de empezar Dune: Parte Dos
+O Lumos oferece um resumo antes de Duna: Parte Dois começar
+
+Every saga in order, with what you've seen.
+Cada saga en orden, con lo que ya viste.
+Cada saga em ordem, com o que você já viu.
+
+Open a universe and you get all its movies and series, in release or story order, with the ones you've watched marked and the next one ready. You can search for any franchise, too.
+Abre un universo y tienes todas sus películas y series, en orden de estreno o de la historia, con las que ya viste marcadas y la siguiente lista. También puedes buscar cualquier franquicia.
+Abra um universo e você tem todos os filmes e séries, em ordem de lançamento ou da história, com os que já viu marcados e o próximo pronto. Também dá para buscar qualquer franquia.
+
+Universes in Lumos: Dune, The Godfather, John Wick and more, with how many you've watched
+Universos en Lumos: Dune, El padrino, John Wick y más, con cuántas viste
+Universos no Lumos: Duna, O Poderoso Chefão, John Wick e mais, com quantos você já viu
+
+With Stremio, it says if it will play in 4K, HDR or Dolby Vision before you press Play
+Con Stremio, te dice si se va a ver en 4K, HDR o Dolby Vision antes de pulsar Reproducir
+Com o Stremio, diz se vai ser em 4K, HDR ou Dolby Vision antes de você apertar Reproduzir
+
+Plays in Stremio, Nuvio, Netflix and more
+Reproduce en Stremio, Nuvio, Netflix y más
+Reproduz no Stremio, Nuvio, Netflix e mais
