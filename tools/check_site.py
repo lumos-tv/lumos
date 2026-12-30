@@ -30,7 +30,7 @@ SAME = re.compile(
     r"Netflix|Prime Video|Disney\+|Apple TV|Hulu|YouTube|Downloader|Play Store|Monet\.?|AT4K|Arc|FLauncher|Instant Play|INSTANT PLAY|The Boys|Minority Report|"
     r"Voicemails for Isabelle|Chappie|Alive|Google Play Store\.?|Conectado|Comparar|Principal|No\.?|0 rastreadores|"
     r"Android TV 9\.0\+, Google TV|EntertainmentApplication|SoftwareApplication|4K|HDR|5\.1|P|dev\.lumos\.launcher|"
-    r"adb shell appops set PACKAGE_NAME ACCESS_RESTRICTED_SETTINGS allow|lumos-tv\.github\.io/lumos/LumosSetup\.apk|"
+    r"adb shell appops set PACKAGE_NAME ACCESS_RESTRICTED_SETTINGS allow|lumostv\.app/LumosSetup\.apk|"
     r"Bug report|Feature request|Trailers|Feedback|[\W\d_]*)$")   # the last four: GitHub's form names, and words Portuguese shares
 problems, same_as_english = [], []
 

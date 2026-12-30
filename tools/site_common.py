@@ -1,5 +1,5 @@
 """Things every language shares."""
-SITE = "https://lumos-tv.github.io/lumos/"
+SITE = "https://lumostv.app/"
 # Download buttons point at Lumos Setup in its own GitHub release (tag "setup", a prerelease, so updates that
 # read /releases/latest never see it): GitHub counts those downloads. The copy at SITE + "LumosSetup.apk" stays
 # for the Downloader code, typed addresses and older Lumos versions.

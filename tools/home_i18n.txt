@@ -521,9 +521,9 @@ Get Lumos Setup
 Consigue Lumos Setup
 Baixe o Lumos Setup
 
-On your TV, open the <b>Downloader</b> app and enter the code <b>5170614</b>. Or enter <b>lumos-tv.github.io/lumos/LumosSetup.apk</b> in any downloader, or send the file from your phone.
-En tu TV, abre la app <b>Downloader</b> e ingresa el código <b>5170614</b>. O ingresa <b>lumos-tv.github.io/lumos/LumosSetup.apk</b> en cualquier app de descargas, o envía el archivo desde tu teléfono.
-Na sua TV, abra o app <b>Downloader</b> e digite o código <b>5170614</b>. Ou digite <b>lumos-tv.github.io/lumos/LumosSetup.apk</b> em qualquer app de downloads, ou envie o arquivo pelo celular.
+On your TV, open the <b>Downloader</b> app and enter the code <b>5170614</b>. Or enter <b>lumostv.app/LumosSetup.apk</b> in any downloader, or send the file from your phone.
+En tu TV, abre la app <b>Downloader</b> e ingresa el código <b>5170614</b>. O ingresa <b>lumostv.app/LumosSetup.apk</b> en cualquier app de descargas, o envía el archivo desde tu teléfono.
+Na sua TV, abra o app <b>Downloader</b> e digite o código <b>5170614</b>. Ou digite <b>lumostv.app/LumosSetup.apk</b> em qualquer app de downloads, ou envie o arquivo pelo celular.
 
 Install Lumos
 Instala Lumos

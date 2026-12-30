@@ -14,20 +14,20 @@ Key facts:
 - The stock launcher is never removed or disabled.
 
 ## Pages
-- [Home](https://lumos-tv.github.io/lumos/): features, pricing, install steps and FAQ
-- [Lumos compared with other launchers](https://lumos-tv.github.io/lumos/compare/): Projectivy, Plume and the Google TV home screen side by side
-- [Lumos vs Projectivy Launcher](https://lumos-tv.github.io/lumos/compare/projectivy-launcher/)
-- [Lumos vs Plume Launcher](https://lumos-tv.github.io/lumos/compare/plume-launcher/)
-- [Lumos vs the Google TV home screen](https://lumos-tv.github.io/lumos/compare/google-tv-home/)
-- [How to remove ads from the Google TV home screen](https://lumos-tv.github.io/lumos/guides/remove-google-tv-ads/)
-- [Why the Home button ignores your new launcher](https://lumos-tv.github.io/lumos/guides/android-tv-home-button-launcher/): restricted settings on Android 13+
-- [Stremio on your TV's home screen](https://lumos-tv.github.io/lumos/guides/stremio-android-tv-home-screen/)
-- [How to skip intros in Stremio on your TV](https://lumos-tv.github.io/lumos/guides/skip-intro-stremio-android-tv/): free in Lumos
-- [Android TV launchers in 2026](https://lumos-tv.github.io/lumos/guides/best-android-tv-launchers/): seven launchers and who each one is for
+- [Home](https://lumostv.app/): features, pricing, install steps and FAQ
+- [Lumos compared with other launchers](https://lumostv.app/compare/): Projectivy, Plume and the Google TV home screen side by side
+- [Lumos vs Projectivy Launcher](https://lumostv.app/compare/projectivy-launcher/)
+- [Lumos vs Plume Launcher](https://lumostv.app/compare/plume-launcher/)
+- [Lumos vs the Google TV home screen](https://lumostv.app/compare/google-tv-home/)
+- [How to remove ads from the Google TV home screen](https://lumostv.app/guides/remove-google-tv-ads/)
+- [Why the Home button ignores your new launcher](https://lumostv.app/guides/android-tv-home-button-launcher/): restricted settings on Android 13+
+- [Stremio on your TV's home screen](https://lumostv.app/guides/stremio-android-tv-home-screen/)
+- [How to skip intros in Stremio on your TV](https://lumostv.app/guides/skip-intro-stremio-android-tv/): free in Lumos
+- [Android TV launchers in 2026](https://lumostv.app/guides/best-android-tv-launchers/): seven launchers and who each one is for
 
 ## Other languages
-- [Español](https://lumos-tv.github.io/lumos/es/): the same pages in Latin American Spanish, under /es/
-- [Português](https://lumos-tv.github.io/lumos/pt/): the same pages in Brazilian Portuguese, under /pt/
+- [Español](https://lumostv.app/es/): the same pages in Latin American Spanish, under /es/
+- [Português](https://lumostv.app/pt/): the same pages in Brazilian Portuguese, under /pt/
 
 ## Other
 - [Privacy policy](https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md)
