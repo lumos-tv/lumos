@@ -631,6 +631,7 @@
     @media (max-width: 760px) { .reads { grid-template-columns: 1fr; } }
       /* What the app shows, laid out in space instead of framed as a screenshot */
     .has-wall { overflow: clip; }
+    .ticks li { text-wrap: pretty; }
     .wall { position: relative; perspective: 1500px; pointer-events: none; }
     .wall .plane { display: grid; gap: 22px; width: max-content; transform-origin: 0 50%; }
     .wrow { display: flex; gap: 22px; animation: wdrift 26s ease-in-out infinite alternate; }
@@ -659,10 +660,11 @@
       .people { height: auto; aspect-ratio: 5 / 4; max-width: 560px; width: 100%; margin: 0 auto; }
     }
     @media (max-width: 640px) {
-      .wall.side { height: 380px; }
+      .wall.side { height: 380px; margin-left: -28px; width: calc(100% + 56px); }
+      .wall.side .plane { left: 12%; }
       .wall.side .wrow img { width: 190px; }
       .wall .plane, .wrow { gap: 14px; }
-      .wall.back { -webkit-mask: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.1) 26%, rgba(0,0,0,.1) 78%, rgba(0,0,0,.5)); mask: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.1) 26%, rgba(0,0,0,.1) 78%, rgba(0,0,0,.5)); }
+      .wall.back { -webkit-mask: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.1) 26%, rgba(0,0,0,.1) 80%, rgba(0,0,0,.3)); mask: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.1) 26%, rgba(0,0,0,.1) 80%, rgba(0,0,0,.3)); }
       .wall.back .plane { gap: 18px; } .wall.back .wrow img { width: 300px; }
     }
     @media (prefers-reduced-motion: reduce) { .wrow { animation: none; } }
@@ -1103,6 +1105,7 @@
       <div class="wrap">
         <div class="final">
           <div class="wall back" aria-hidden="true"><div class="plane">
+            <div class="wrow"><img src="../assets/v3/wall/11.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/15.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/16.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/10.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/02.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/03.webp" alt="" width="436" height="244" loading="lazy" /></div>
             <div class="wrow"><img src="../assets/v3/wall/05.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/06.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/02.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/03.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/04.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/01.webp" alt="" width="436" height="244" loading="lazy" /></div>
             <div class="wrow"><img src="../assets/v3/wall/13.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/14.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/08.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/15.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/12.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/16.webp" alt="" width="436" height="244" loading="lazy" /></div>
             <div class="wrow"><img src="../assets/v3/wall/09.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/10.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/01.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/06.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/07.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/11.webp" alt="" width="436" height="244" loading="lazy" /></div>
