@@ -256,7 +256,7 @@ page(
 <div class="list">
   <a href="remove-google-tv-ads/"><b>Cómo quitar los anuncios de la pantalla de inicio de Google TV</b><span>El modo Solo apps, o un launcher distinto</span></a>
   <a href="android-tv-home-button-launcher/"><b>Por qué el botón de inicio ignora tu nuevo launcher</b><span>La configuración restringida en Android 13 y posteriores, y tres formas de resolverla</span></a>
-  <a href="stremio-android-tv-home-screen/"><b>Stremio en la pantalla de inicio de tu TV</b><span>Seguir viendo, reproducción con un solo botón y saltar intro</span></a>
+  <a href="stremio-android-tv-home-screen/"><b>Stremio en la pantalla de inicio de tu TV</b><span>Seguir viendo, saltar intro y, con la versión de pago, reproducir con un solo botón</span></a>
   <a href="skip-intro-stremio-android-tv/"><b>Cómo saltar intros en Stremio en tu TV</b><span>Gratis, en cuatro pasos, y por qué a veces falta el botón</span></a>
   <a href="stremio-subtitles-out-of-sync/"><b>Subtítulos desincronizados en Stremio</b><span>Por qué pasa y cuatro formas de arreglarlo</span></a>
   <a href="android-tv-kids-profile/"><b>Un perfil de niños con límite de tiempo en Android TV</b><span>El que trae Google TV y el de Lumos</span></a>
@@ -522,6 +522,8 @@ page(
 <p>El límite por día va de 30 minutos a 3 horas. Cuenta mientras navegan o ven algo, en Lumos y en sus apps, y vuelve a empezar a las 6 de la mañana. La hora de dormir puede ser cualquier media hora entre las 18:00 y las 23:00, y dura hasta las 6 de la mañana. Lumos avisa 5 minutos y 1 minuto antes de que se acabe el límite, y puedes dar más tiempo con tu PIN.</p>
 
 <figure><img src="{site}assets/v3/kids-limit-960.webp" alt="El perfil de un niño en los Ajustes de Lumos, con un límite de 1 hora 30 minutos por día y hora de dormir a las 20:00" width="960" height="540" loading="lazy" /><figcaption>Ajustes › Perfiles, con el nombre del niño abierto.</figcaption></figure>
+
+<figure><img src="{site}assets/v3/kids-bedtime-960.webp" alt="La página que ve un niño a la hora de dormir en Lumos, con los botones para pedir más tiempo y cambiar de perfil" width="960" height="540" loading="lazy" /><figcaption>Lo que ven a la hora de dormir.</figcaption></figure>
 
 <h2>Qué no puede hacer</h2>
 <ul>

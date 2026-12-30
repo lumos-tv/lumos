@@ -19,8 +19,8 @@ body:
     id: version
     attributes:
       label: Lumos Version
-      description: Found in Settings › About
-      placeholder: "0.9.7"
+      description: Found in Settings › Help and backup
+      placeholder: "0.9.10"
     validations:
       required: true
   - type: textarea
@@ -43,8 +43,8 @@ body:
   - type: textarea
     id: diagnostics
     attributes:
-      label: Local Debug Report (optional, super helpful)
-      description: Go to Settings › About › Share debug report on your TV, scan the QR on your phone, and paste or attach the sanitized report here.
+      label: Technical log (optional, very helpful)
+      description: On your TV open Settings › Help and backup › Report a problem, scan the code with your phone, open The technical log and copy it here.
       render: text
     validations:
       required: false

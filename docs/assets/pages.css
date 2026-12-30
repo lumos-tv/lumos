@@ -1,5 +1,5 @@
 /* Article pages: comparisons and guides. Same palette and type as the home page. */
-:root { --bg:#0b0b0d; --text:#efede8; --muted:rgba(239,237,232,.7); --faint:rgba(239,237,232,.45); --line:rgba(239,237,232,.1); --gold:#cdb68a; --serif:'Instrument Serif','Iowan Old Style',Georgia,serif; }
+:root { --bg:#0b0b0d; --text:#efede8; --muted:rgba(239,237,232,.7); --faint:rgba(239,237,232,.58); --line:rgba(239,237,232,.1); --gold:#cdb68a; --serif:'Instrument Serif','Iowan Old Style',Georgia,serif; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin:0; background:var(--bg); color:var(--text); font-family:Manrope,system-ui,-apple-system,'Segoe UI',sans-serif; font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased; }
@@ -35,6 +35,7 @@ figure img { border-radius:10px; box-shadow:0 0 0 1px var(--line); }
 figcaption { font-size:13.5px; color:var(--faint); margin-top:10px; }
 .tbl { overflow-x:auto; margin:26px -4px 30px; }
 table { border-collapse:collapse; width:100%; font-size:15px; line-height:1.5; min-width:560px; }
+table:not(:has(tr > :nth-child(3))) { min-width:0; }  /* two columns fit a phone */
 th, td { text-align:left; vertical-align:top; padding:12px 14px 12px 4px; border-bottom:1px solid var(--line); color:var(--muted); }
 thead th { font-size:13px; letter-spacing:.04em; color:var(--text); font-weight:600; border-bottom-color:rgba(239,237,232,.25); }
 tbody th { font-weight:500; color:var(--faint); width:24%; }

@@ -36,7 +36,8 @@ When you enable a feature or sign in to a connected service, your TV communicate
 - **Intro and recap databases (TheIntroDB, IntroDB, SkipDB)**: Used during playback to look up skip timestamps for the episode being played. Only the title and episode identifiers and the length of the video are sent.
 - **YouTube**: Used to play trailers and previews, using the privacy-enhanced `youtube-nocookie.com` player where possible, and for the YouTube tab, which asks YouTube for the channels and interests you chose there.
 - **Spelling (Google and Wikipedia)**: When a search in Lumos finds nothing, what you typed is sent to Google's search suggestions, and to Wikipedia if those don't help, to correct the spelling.
-- **LRCLIB**: Used to fetch synced lyrics for the song currently playing, if you enable lyrics.
+- **Letterboxd**: Used only if you ask Lumos to bring your public ratings. Lumos reads the public feed of the username you type.
+- **LRCLIB**: Used to fetch synced lyrics for the song currently playing, if you enable lyrics. The song's title and artist are sent.
 - **Open-Meteo**: Used to show the weather in Ambient mode. If you don't set a city, an approximate location is looked up from your IP address (ipwho.is or GeoJS) and kept only on your TV.
 - **Polar.sh**: Our payment provider for Lumos Maxima. When you activate a license key, your TV sends the key and your TV's brand and model name to Polar to check it, then re-checks it about once a week. Purchases happen on Polar's checkout page, under Polar's own privacy policy; Lumos never sees your payment details.
 - **GitHub Releases**: Used when checking for or downloading app updates, and to download more profile pictures if you ask for them.
@@ -45,7 +46,7 @@ When you enable a feature or sign in to a connected service, your TV communicate
 
 ## 3. Local Wi-Fi Companion Features
 
-Features such as **Phone Setup**, **Maxima activation**, **Wrapped Poster Share**, and **Share Debug Report** start a temporary web page accessible solely on your home Wi-Fi network while the QR code dialog is open on your TV, and shut down immediately when you close the dialog. Nothing is uploaded to the internet. The page's address ends in a code that only the TV's screen shows, new each time.
+Features such as **Phone Setup**, **Maxima activation**, **Wrapped Poster Share**, and **Share Debug Report** start a temporary web page accessible solely on your home Wi-Fi network while the QR code dialog is open on your TV, and shut down immediately when you close the dialog. Nothing is uploaded to the internet. The page's address ends in a code that only the TV's screen shows, new each time. Your phone loads the page's typeface from Google Fonts.
 
 **Report a Problem** also opens on your phone. It prepares an email to lumosm.tv@gmail.com with your TV's model, its Lumos version and the last part of the diagnostic log already in it. Nothing is sent unless you send that email yourself, from your own address, and you can read and change it first.
 

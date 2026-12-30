@@ -116,9 +116,9 @@ Your TV, <em class="g">finally</em> about what you watch.
 Tu TV, <em class="g">por fin</em> dedicada a lo que ves.
 Sua TV, <em class="g">finalmente</em> focada no que você assiste.
 
-Lumos is a home screen for Android TV and Google TV. It shows what you're watching and what you'd probably like next, with no ads or sponsored rows. Your recommendations are worked out on the TV, so nothing about you is sent anywhere.
-Lumos es una pantalla de inicio para Android TV y Google TV. Muestra lo que estás viendo y lo que probablemente te guste después, sin anuncios ni filas patrocinadas. Tus recomendaciones se calculan en la TV, así que nada sobre ti se envía a ningún lado.
-O Lumos é uma tela inicial para Android TV e Google TV. Ele mostra o que você está assistindo e o que provavelmente vai gostar de ver depois, sem anúncios nem fileiras patrocinadas. Suas recomendações são calculadas na TV, então nada sobre você é enviado para lugar nenhum.
+Lumos is a home screen for Android TV and Google TV. It shows what you're watching and what you'd probably like next, with no ads or sponsored rows. Your recommendations are worked out on the TV itself, not on a server.
+Lumos es una pantalla de inicio para Android TV y Google TV. Muestra lo que estás viendo y lo que probablemente te guste después, sin anuncios ni filas patrocinadas. Tus recomendaciones se calculan en la propia TV, no en un servidor.
+O Lumos é uma tela inicial para Android TV e Google TV. Ele mostra o que você está assistindo e o que provavelmente vai gostar de ver depois, sem anúncios nem fileiras patrocinadas. Suas recomendações são calculadas na própria TV, não em um servidor.
 
 Download for free
 Descargar gratis
@@ -651,9 +651,9 @@ Stremio on your TV's home screen
 Stremio en la pantalla de inicio de tu TV
 Stremio na tela inicial da sua TV
 
-Continue watching, one-press play and skip intro
-Seguir viendo, reproducción con un solo botón y saltar intro
-Continuar assistindo, reprodução em um toque e pular abertura
+Continue watching, skip intro, and one-press play with the upgrade
+Seguir viendo, saltar intro y, con la versión de pago, reproducir con un solo botón
+Continuar assistindo, pular abertura e, com a versão paga, reprodução em um toque
 
 # ---- final + footer
 Give your TV a better first screen.

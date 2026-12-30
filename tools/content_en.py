@@ -255,7 +255,7 @@ page(
 <div class="list">
   <a href="remove-google-tv-ads/"><b>How to remove ads from the Google TV home screen</b><span>Apps-only mode, or a different launcher</span></a>
   <a href="android-tv-home-button-launcher/"><b>Why the Home button ignores your new launcher</b><span>Restricted settings on Android 13 and newer, and three ways around them</span></a>
-  <a href="stremio-android-tv-home-screen/"><b>Stremio on your TV's home screen</b><span>Continue watching, one-press play and skip intro</span></a>
+  <a href="stremio-android-tv-home-screen/"><b>Stremio on your TV's home screen</b><span>Continue watching, skip intro, and one-press play with the upgrade</span></a>
   <a href="skip-intro-stremio-android-tv/"><b>How to skip intros in Stremio on your TV</b><span>Free, in four steps, and why the button is sometimes missing</span></a>
   <a href="stremio-subtitles-out-of-sync/"><b>Subtitles out of sync in Stremio</b><span>Why it happens and four ways to fix it</span></a>
   <a href="android-tv-kids-profile/"><b>A kids' profile with a time limit on Android TV</b><span>Google TV's own one, and the one in Lumos</span></a>
@@ -521,6 +521,8 @@ page(
 <p>The daily limit goes from 30 minutes to 3 hours. It counts while they browse or watch, in Lumos and in their apps, and starts again at 6 in the morning. Bedtime can be any half hour from 6 to 11 in the evening, and lasts until 6 in the morning. Lumos warns 5 minutes and 1 minute before the limit runs out, and you can give more time with your PIN.</p>
 
 <figure><img src="{site}assets/v3/kids-limit-960.webp" alt="A child's profile in Lumos Settings, with a daily limit of 1 hour 30 minutes and bedtime at 8 pm" width="960" height="540" loading="lazy" /><figcaption>Settings › Profiles, with the child's name open.</figcaption></figure>
+
+<figure><img src="{site}assets/v3/kids-bedtime-960.webp" alt="The page a child sees at bedtime in Lumos, with the buttons Ask for more time and Change profile" width="960" height="540" loading="lazy" /><figcaption>What they see at bedtime.</figcaption></figure>
 
 <h2>What it can't do</h2>
 <ul>

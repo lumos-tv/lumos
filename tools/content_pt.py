@@ -256,7 +256,7 @@ page(
 <div class="list">
   <a href="remove-google-tv-ads/"><b>Como remover os anúncios da tela inicial do Google TV</b><span>O modo Somente apps, ou um launcher diferente</span></a>
   <a href="android-tv-home-button-launcher/"><b>Por que o botão Início ignora seu novo launcher</b><span>As configurações restritas no Android 13 e nos mais novos, e três jeitos de contornar</span></a>
-  <a href="stremio-android-tv-home-screen/"><b>Stremio na tela inicial da sua TV</b><span>Continuar assistindo, reprodução em um toque e pular abertura</span></a>
+  <a href="stremio-android-tv-home-screen/"><b>Stremio na tela inicial da sua TV</b><span>Continuar assistindo, pular abertura e, com a versão paga, reprodução em um toque</span></a>
   <a href="skip-intro-stremio-android-tv/"><b>Como pular aberturas no Stremio na sua TV</b><span>Grátis, em quatro passos, e por que o botão às vezes não aparece</span></a>
   <a href="stremio-subtitles-out-of-sync/"><b>Legendas fora de sincronia no Stremio</b><span>Por que acontece e quatro jeitos de resolver</span></a>
   <a href="android-tv-kids-profile/"><b>Um perfil infantil com limite de tempo no Android TV</b><span>O que vem no Google TV e o do Lumos</span></a>
@@ -522,6 +522,8 @@ page(
 <p>O limite por dia vai de 30 minutos a 3 horas. Ele conta enquanto a criança navega ou assiste, no Lumos e nos apps dela, e recomeça às 6 da manhã. A hora de dormir pode ser qualquer meia hora entre 18:00 e 23:00, e dura até as 6 da manhã. O Lumos avisa 5 minutos e 1 minuto antes de o limite acabar, e você pode dar mais tempo com o seu PIN.</p>
 
 <figure><img src="{site}assets/v3/kids-limit-960.webp" alt="O perfil de uma criança nas Configurações do Lumos, com limite de 1 hora e 30 minutos por dia e hora de dormir às 20:00" width="960" height="540" loading="lazy" /><figcaption>Configurações › Perfis, com o nome da criança aberto.</figcaption></figure>
+
+<figure><img src="{site}assets/v3/kids-bedtime-960.webp" alt="A página que uma criança vê na hora de dormir no Lumos, com os botões para pedir mais tempo e trocar de perfil" width="960" height="540" loading="lazy" /><figcaption>O que elas veem na hora de dormir.</figcaption></figure>
 
 <h2>O que ele não consegue fazer</h2>
 <ul>
