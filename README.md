@@ -76,7 +76,7 @@ Stock TV launchers bury what you watch under ads and sponsored rows. **Lumos** g
 | Price | Free forever | **$9.99 once** at launch (normally $17.99) |
 | Home, Apps, HDMI inputs, Continue watching, Search | ✓ | ✓ |
 | Profiles, kids' profiles, daily limit and bedtime | ✓ | ✓ |
-| YouTube channels and interests | ✓ | ✓ |
+| YouTube, with your account or the channels you choose | ✓ | ✓ |
 | Wide cards, posters or posters that open, row by row | ✓ | ✓ |
 | Skip intro and recap, Next episode at the credits | ✓ | ✓ |
 | Personal picks and every row your way | | ✓ |

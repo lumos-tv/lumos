@@ -1,6 +1,6 @@
 # Privacy Policy — Lumos for Android TV
 
-**Last updated:** December 30, 2026
+**Last updated:** December 31, 2026
 
 Lumos is built from the ground up with privacy as a core principle. **Lumos does not collect, store, sell, or transmit your personal data to any Lumos server.** There is no Lumos backend, no analytics SDK, no advertising SDK, and no automatic crash or usage telemetry. The one count Lumos takes is an anonymous download, described in section 2, that tells how many TVs use Lumos and carries nothing about your TV.
 
@@ -8,7 +8,7 @@ Lumos is built from the ground up with privacy as a core principle. **Lumos does
 
 Any settings, accounts, or preferences you configure remain strictly inside your television's local app storage:
 
-- Account sign-in tokens for watch-tracking services you explicitly choose to connect (such as **Stremio**, **Trakt**, or **Simkl**).
+- Account sign-in tokens for watch-tracking services you explicitly choose to connect (such as **Stremio**, **Trakt**, or **Simkl**), and for **YouTube** if you connect it.
 - Each profile's name, picture, settings, history and recommendations, and, for a child's profile, the age you chose, the apps and titles you allowed, and the time used that day. A profile's PIN is kept only on the TV.
 - Which Stremio profile each Lumos profile is linked to, if you link them, with its sign-in.
 - Subtitles that Lumos put in time with a video, for a while, so the player can read them.
@@ -35,6 +35,7 @@ When you enable a feature or sign in to a connected service, your TV communicate
 - **IMDb's Parents Guide (through tiffara.com)**: Used for the content notice at the start of a title and to help work out what's right for a child's age. Only the title's identifier is sent.
 - **Intro and recap databases (TheIntroDB, IntroDB, SkipDB)**: Used during playback to look up skip timestamps for the episode being played. Only the title and episode identifiers and the length of the video are sent.
 - **YouTube**: Used to play trailers and previews, using the privacy-enhanced `youtube-nocookie.com` player where possible, and for the YouTube tab, which asks YouTube for the channels and interests you chose there.
+- **Your YouTube account**: Used only if you connect it, separately for each profile. You approve it on your phone, on Google's own page; Lumos never sees your password. It isn't an official YouTube connection: Google shows it as "YouTube on TV" and the permission covers the whole account, because YouTube offers no narrower one for this. Lumos only reads: your recommendations, subscriptions, watch history, Watch later and liked videos. What it reads stays on your TV, where it fills the YouTube tab and shapes your YouTube rows, and is sent to nobody else. Signing out in Lumos deletes it from the TV and cancels the permission; you can also remove it from your Google Account.
 - **Spelling (Google and Wikipedia)**: When a search in Lumos finds nothing, what you typed is sent to Google's search suggestions, and to Wikipedia if those don't help, to correct the spelling.
 - **Letterboxd**: Used only if you ask Lumos to bring your public ratings. Lumos reads the public feed of the username you type.
 - **LRCLIB**: Used to fetch synced lyrics for the song currently playing, if you enable lyrics. The song's title and artist are sent.

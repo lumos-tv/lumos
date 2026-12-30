@@ -802,9 +802,9 @@ A tela inicial de uma criança no Lumos, com imagens grandes, fileiras para a id
 <b>Seguir viendo</b> y Buscar
 <b>Continuar assistindo</b> e Buscar
 
-<b>YouTube</b> channels and interests
-<b>YouTube</b>, con tus canales e intereses
-<b>YouTube</b>, com seus canais e interesses
+<b>YouTube</b>, with your account or the channels you choose
+<b>YouTube</b>, con tu cuenta o los canales que elijas
+<b>YouTube</b>, com a sua conta ou os canais que escolher
 
 Does Lumos have profiles and parental controls?
 ¿Lumos tiene perfiles y control parental?
