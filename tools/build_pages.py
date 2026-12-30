@@ -29,7 +29,7 @@ LANGS = [content_en, content_es, content_pt]   # the first one is the default (x
 DEFAULT = LANGS[0]
 
 WORDMARK = (
-    '<svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px">'
+    '<svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px;overflow:visible">'
     '<defs><radialGradient id="ng" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFDF5" stop-opacity=".95"/>'
     '<stop offset="30%" stop-color="#FFEAA6" stop-opacity=".55"/><stop offset="100%" stop-color="#F5CF76" stop-opacity="0"/></radialGradient></defs>'
     '<circle cx="27" cy="20" r="36" fill="url(#ng)"/><path d="M23.5 24 L30.5 24 L32.2 102 L21.8 102 Z" fill="#fff"/>'

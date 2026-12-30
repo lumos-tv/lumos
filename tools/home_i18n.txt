@@ -136,9 +136,9 @@ No ads
 Sin anuncios
 Sem anúncios
 
-Everything stays on your TV
-Todo se queda en tu TV
-Tudo fica na sua TV
+Your history stays on your TV
+Tu historial se queda en tu TV
+Seu histórico fica na sua TV
 
 The Lumos home screen on a TV, changing between titles
 La pantalla de inicio de Lumos en una TV, pasando de un título a otro
@@ -424,9 +424,9 @@ Free, with a one-time upgrade.
 Gratis, con una mejora de pago único.
 Grátis, com um upgrade de pagamento único.
 
-There is no subscription. Every install starts with seven days of everything.
-No hay suscripción. Cada instalación empieza con siete días de todo incluido.
-Não há assinatura. Toda instalação começa com sete dias de tudo liberado.
+There is no subscription. Every install starts with seven days of Lumos Maxima.
+No hay suscripción. Cada instalación empieza con siete días de Lumos Maxima.
+Não há assinatura. Toda instalação começa com sete dias de Lumos Maxima.
 
 A clean, fast, ad-free home screen.
 Una pantalla de inicio limpia, rápida y sin anuncios.
@@ -448,9 +448,9 @@ Grátis para sempre
 <b>Tus apps</b>, las entradas HDMI y el botón de inicio del control
 <b>Seus apps</b>, as entradas HDMI e o botão Início do controle
 
-Everything Lumos can do, unlocked once.
-Todo lo que Lumos puede hacer, con un solo pago.
-Tudo o que o Lumos faz, com um único pagamento.
+Everything in Lumos Basic, plus this, with one payment.
+Todo lo de Lumos Básico y además esto, con un solo pago.
+Tudo do Lumos Básico e mais isto, com um único pagamento.
 
 $9.99
 US$9.99
@@ -822,9 +822,9 @@ Everyone has their own Lumos.
 Cada persona tiene su propio Lumos.
 Cada pessoa tem o seu próprio Lumos.
 
-Up to eight people, each with their own Continue watching, recommendations, rows, settings and language. Several can share one Stremio account and Lumos still knows who watched what. Give a profile a PIN if you want it to be only yours.
-Hasta ocho personas, cada una con su Seguir viendo, sus recomendaciones, sus filas, sus ajustes y su idioma. Varias pueden compartir una cuenta de Stremio y Lumos igual sabe quién vio qué. Ponle un PIN a un perfil si quieres que sea solo tuyo.
-Até oito pessoas, cada uma com seu Continuar assistindo, suas recomendações, suas fileiras, suas configurações e seu idioma. Várias podem dividir uma conta do Stremio e o Lumos ainda sabe quem assistiu o quê. Coloque um PIN em um perfil se quiser que ele seja só seu.
+Up to eight people, each with their own Continue watching, rows, settings and language, and their own recommendations with Maxima. Several can share one Stremio account, and Lumos keeps apart what each one plays in it. Give a profile a PIN if you want it to be only yours.
+Hasta ocho personas, cada una con su Seguir viendo, sus filas, sus ajustes y su idioma, y con sus propias recomendaciones en Maxima. Varias pueden compartir una cuenta de Stremio, y Lumos separa lo que cada una reproduce en él. Ponle un PIN a un perfil si quieres que sea solo tuyo.
+Até oito pessoas, cada uma com seu Continuar assistindo, suas fileiras, suas configurações e seu idioma, e com as próprias recomendações no Maxima. Várias podem dividir uma conta do Stremio, e o Lumos separa o que cada uma assiste nele. Coloque um PIN em um perfil se quiser que ele seja só seu.
 
 Lumos asking who's watching, with three profiles and their pictures
 Lumos preguntando quién mira, con tres perfiles y sus imágenes
@@ -834,17 +834,17 @@ The kids get one made for their age.
 Los niños tienen uno hecho para su edad.
 As crianças têm um feito para a idade delas.
 
-Choose their age and they see only the movies and series that are right for it. Profiles and kids' profiles are in the free version.
-Elige su edad y solo ven las películas y series adecuadas para ella. Los perfiles y los perfiles de niños están en la versión gratis.
-Escolha a idade e elas só veem os filmes e séries adequados para ela. Os perfis e os perfis infantis estão na versão grátis.
+Choose their age and they see only the movies and series that suit it. Profiles and kids' profiles are in the free version. A kids' profile needs a free TMDB key, and the TV shows a code to add it from your phone.
+Elige su edad y solo ven películas y series adecuadas. Los perfiles y los perfiles de niños están en la versión gratis. El de un niño necesita una clave gratis de TMDB, y la TV muestra un código para agregarla desde tu teléfono.
+Escolha a idade e elas só veem filmes e séries adequados. Os perfis e os perfis infantis estão na versão grátis. O de uma criança precisa de uma chave grátis do TMDB, e a TV mostra um código para adicioná-la pelo celular.
 
 Only the apps you choose open, and new ones stay blocked
 Solo se abren las apps que eliges, y las nuevas quedan bloqueadas
 Só abrem os apps que você escolher, e os novos ficam bloqueados
 
-A limit for each day and a bedtime, with a warning before the end
-Un límite por día y una hora de dormir, con un aviso antes del final
-Um limite por dia e uma hora de dormir, com um aviso antes do fim
+A limit for each day and a bedtime, with a warning before time runs out
+Un límite por día y una hora de dormir, con un aviso antes de que se acabe el tiempo
+Um limite por dia e uma hora de dormir, com um aviso antes de o tempo acabar
 
 What they watch stays out of your recommendations
 Lo que ven no entra en tus recomendaciones
@@ -874,9 +874,9 @@ Does Lumos have profiles and parental controls?
 ¿Lumos tiene perfiles y control parental?
 O Lumos tem perfis e controle parental?
 
-Yes, both in the free version. Each person can have a profile with their own Continue watching, recommendations, settings and language, and a PIN. A child's profile shows only what's right for the age you choose, opens only the apps you allow, and can have a daily limit and a bedtime. Lumos can't choose what's inside another app, so leave a kids' profile open in Netflix or Disney+.
-Sí, las dos cosas en la versión gratis. Cada persona puede tener un perfil con su Seguir viendo, sus recomendaciones, sus ajustes y su idioma, y un PIN. El perfil de un niño muestra solo lo adecuado para la edad que elijas, abre solo las apps que permitas y puede tener un límite por día y una hora de dormir. Lumos no puede elegir lo que hay dentro de otra app, así que deja abierto un perfil de niños en Netflix o Disney+.
-Sim, os dois na versão grátis. Cada pessoa pode ter um perfil com seu Continuar assistindo, suas recomendações, suas configurações e seu idioma, e um PIN. O perfil de uma criança mostra só o que é adequado para a idade que você escolher, abre só os apps que você permitir e pode ter um limite por dia e uma hora de dormir. O Lumos não consegue escolher o que há dentro de outro app, então deixe aberto um perfil infantil na Netflix ou no Disney+.
+Yes, both in the free version. Each person can have a profile with their own Continue watching, settings, language and PIN. Personal recommendations are part of Maxima. A child's profile shows only what suits the age you choose, opens only the apps you allow, and can have a daily limit and a bedtime. It needs a free TMDB key. Lumos doesn't control what's inside other apps: in Netflix or Disney+, choose their kids' profile yourself.
+Sí, las dos cosas en la versión gratis. Cada persona puede tener un perfil con su Seguir viendo, sus ajustes, su idioma y su PIN. Las recomendaciones personales son parte de Maxima. El perfil de un niño muestra solo lo adecuado para la edad que elijas, abre solo las apps que permitas y puede tener un límite por día y una hora de dormir. Necesita una clave gratis de TMDB. Lumos no controla lo que hay dentro de otras apps: en Netflix o Disney+, elige tú su perfil de niños.
+Sim, os dois na versão grátis. Cada pessoa pode ter um perfil com seu Continuar assistindo, suas configurações, seu idioma e seu PIN. As recomendações pessoais fazem parte do Maxima. O perfil de uma criança mostra só o que é adequado para a idade que você escolher, abre só os apps que você permitir e pode ter um limite por dia e uma hora de dormir. Precisa de uma chave grátis do TMDB. O Lumos não controla o que há dentro de outros apps: na Netflix ou no Disney+, escolha você o perfil infantil deles.
 
 A kids' profile with a time limit on Android TV
 Un perfil de niños con límite de tiempo en Android TV

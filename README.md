@@ -56,7 +56,7 @@ Stock TV launchers bury what you watch under ads and sponsored rows. **Lumos** g
     <td><img src="docs/assets/v3/kids-960.webp" alt="A child's home screen with rows for their age and the time left today" /></td>
   </tr>
   <tr>
-    <td><b>A profile for each person.</b> Their own Continue watching, recommendations, settings and language, even when you share one Stremio account.</td>
+    <td><b>A profile for each person.</b> Their own Continue watching, settings and language, even when you share one Stremio account.</td>
     <td><b>One made for the kids.</b> Movies and series for their age, only the apps you choose, a limit for each day and a bedtime.</td>
   </tr>
 </table>

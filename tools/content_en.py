@@ -561,7 +561,7 @@ page(
 
 <p>Each profile has its own:</p>
 <ul>
-  <li>Continue watching, history and recommendations</li>
+  <li>Continue watching and history, and recommendations with Lumos Maxima</li>
   <li>rows, tabs and settings, which start as a copy of yours and then go their own way</li>
   <li>language, for the menus, the audio and the subtitles</li>
   <li>accounts, if that person has a Stremio, Trakt or Simkl account</li>

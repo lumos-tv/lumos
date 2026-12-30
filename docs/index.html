@@ -74,7 +74,7 @@
       { "@type": "Question", "name": "Which TVs and streaming boxes work with Lumos?", "acceptedAnswer": { "@type": "Answer", "text": "Any Android TV or Google TV device on Android 9.0 or newer: TCL, Sony, Hisense, Philips and Xiaomi TVs, Nvidia Shield, Chromecast with Google TV and Onn 4K boxes. Lumos adapts to your hardware, so it stays smooth on modest TVs too." } },
       { "@type": "Question", "name": "Does Lumos track what I watch or show ads?", "acceptedAnswer": { "@type": "Answer", "text": "No. Lumos has no ads, no tracking and no account of its own. Recommendations are computed on your TV, and your history and accounts stay on it. The only thing counted is how many TVs use Lumos and on which plan, anonymously." } },
       { "@type": "Question", "name": "Is Lumos free?", "acceptedAnswer": { "@type": "Answer", "text": "Lumos Basic is free forever: Home, Apps, Continue watching, Search, profiles and kids' profiles, YouTube, song lyrics, and skipping intros and recaps. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial." } },
-      { "@type": "Question", "name": "Does Lumos have profiles and parental controls?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, both in the free version. Each person can have a profile with their own Continue watching, recommendations, settings and language, and a PIN. A child's profile shows only what's right for the age you choose, opens only the apps you allow, and can have a daily limit and a bedtime. Lumos can't choose what's inside another app, so leave a kids' profile open in Netflix or Disney+." } },
+      { "@type": "Question", "name": "Does Lumos have profiles and parental controls?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, both in the free version. Each person can have a profile with their own Continue watching, settings, language and PIN. Personal recommendations are part of Maxima. A child's profile shows only what suits the age you choose, opens only the apps you allow, and can have a daily limit and a bedtime. It needs a free TMDB key. Lumos doesn't control what's inside other apps: in Netflix or Disney+, choose their kids' profile yourself." } },
       { "@type": "Question", "name": "Does Lumos replace or delete my TV's launcher?", "acceptedAnswer": { "@type": "Answer", "text": "No. Lumos never removes or disables the stock launcher. You can switch back or uninstall Lumos like any other app." } },
       { "@type": "Question", "name": "Why install with Lumos Setup?", "acceptedAnswer": { "@type": "Answer", "text": "On newer Android TVs, apps installed straight from a downloaded file can't turn on the Home button. Lumos Setup installs Lumos the way an app store does, so everything works." } },
       { "@type": "Question", "name": "How is Lumos different from Projectivy Launcher or Plume?", "acceptedAnswer": { "@type": "Answer", "text": "Projectivy is the most customizable launcher and is on the Play Store. Plume is tiny, minimal and open source. Lumos is built around what you watch: recommendations computed on the TV, a page for every title, and extras for Stremio. Lumos is closed source and most of it sits behind a one-time upgrade." } },
@@ -495,6 +495,7 @@
     .chips span { background: none; border: 0; padding: 0; }
     /* Every one has its dot before it; the one that starts a line is outside what's shown. */
     .chips { margin-left: -28px; clip-path: inset(0 0 0 28px); row-gap: 4px; }
+    @media (max-width: 640px) { .chips { flex-direction: column; margin-left: 0; clip-path: none; } .chips span::before { display: none !important; } }
     .chips span::before { content: "·"; display: inline-block; width: 28px; text-align: center; color: var(--faint); }
 
     /* Backgrounds: dark and still */
@@ -570,7 +571,7 @@
   <nav class="top" id="top" aria-label="Main">
     <div class="wrap nav-in">
       <a href="#" class="wm" aria-label="Lumos home">
-        <svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px">
+        <svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px;overflow:visible">
           <defs><radialGradient id="ng" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFDF5" stop-opacity=".95"/><stop offset="30%" stop-color="#FFEAA6" stop-opacity=".55"/><stop offset="100%" stop-color="#F5CF76" stop-opacity="0"/></radialGradient></defs>
           <circle cx="27" cy="20" r="36" fill="url(#ng)"/><path d="M23.5 24 L30.5 24 L32.2 102 L21.8 102 Z" fill="#fff"/><circle cx="27" cy="102" r="5.2" fill="#fff"/><circle cx="27" cy="20" r="5.6" fill="#FFFDF5"/>
         </svg><span style="font-size:26px;margin-left:-1px">umos</span>
@@ -601,7 +602,7 @@
           <a class="btn btn-glass" href="#why">See how it works</a>
         </div>
         <p class="dl-code">On your TV: open <b>Downloader</b> and enter <b class="code">5170614</b></p>
-        <div class="chips"><span>No ads</span><span>Profiles for everyone, kids too</span><span>Everything stays on your TV</span><span>Plays in Stremio, Nuvio, Netflix and more</span><span>In English, Spanish and Portuguese</span></div>
+        <div class="chips"><span>No ads</span><span>Profiles for everyone, kids too</span><span>Your history stays on your TV</span><span>Plays in Stremio, Nuvio, Netflix and more</span><span>In English, Spanish and Portuguese</span></div>
       </div>
       <div class="stage" id="stage" role="img" aria-label="The Lumos home screen on a TV, changing between titles">
         <div class="rig" id="rig">
@@ -856,7 +857,7 @@
         <div class="split">
           <div class="copy">
             <h2>Everyone has their own Lumos.</h2>
-            <p>Up to eight people, each with their own Continue watching, recommendations, rows, settings and language. Several can share one Stremio account and Lumos still knows who watched what. Give a profile a PIN if you want it to be only yours.</p>
+            <p>Up to eight people, each with their own Continue watching, rows, settings and language, and their own recommendations with Maxima. Several can share one Stremio account, and Lumos keeps apart what each one plays in it. Give a profile a PIN if you want it to be only yours.</p>
           </div>
           <div class="tv">
             <div class="tv-glow" style="background:radial-gradient(closest-side, rgba(90,120,220,.22), transparent)"></div>
@@ -867,10 +868,10 @@
         <div class="split rev" style="margin-top:88px">
           <div class="copy">
             <h2>The kids get one made for their age.</h2>
-            <p>Choose their age and they see only the movies and series that are right for it. Profiles and kids' profiles are in the free version.</p>
+            <p>Choose their age and they see only the movies and series that suit it. Profiles and kids' profiles are in the free version. A kids' profile needs a free TMDB key, and the TV shows a code to add it from your phone.</p>
             <ul class="ticks">
               <li>Only the apps you choose open, and new ones stay blocked</li>
-              <li>A limit for each day and a bedtime, with a warning before the end</li>
+              <li>A limit for each day and a bedtime, with a warning before time runs out</li>
               <li>What they watch stays out of your recommendations</li>
             </ul>
             <p style="margin-top:22px"><a class="btn btn-glass" href="guides/android-tv-kids-profile/">How kids' profiles work</a></p>
@@ -894,7 +895,7 @@
             <div class="viz glide" aria-hidden="true"><div class="strip" id="glide"></div></div>
           </article>
           <article class="tile">
-            <h3>Everything stays on your TV</h3>
+            <h3>Your history stays on your TV</h3>
             <p>No Lumos account and no tracking. Your history, your taste and your keys live on your TV. The only thing counted is how many TVs use Lumos and on which plan, anonymously.</p>
             <div class="viz lock"><span>0 ads</span><span>No account</span><span>No Lumos server</span><span>Picks made on your TV</span></div>
           </article>
@@ -907,7 +908,7 @@
       <div class="wrap">
         <div class="head">
           <h2>Free, with a one-time upgrade.</h2>
-          <p>There is no subscription. Every install starts with seven days of everything.</p>
+          <p>There is no subscription. Every install starts with seven days of Lumos Maxima.</p>
         </div>
         <div class="plans">
           <div class="plan">
@@ -927,7 +928,7 @@
           </div>
           <div class="plan max">
             <h3>Lumos Maxima</h3>
-            <p class="sub">Everything Lumos can do, unlocked once.</p>
+            <p class="sub">Everything in Lumos Basic, plus this, with one payment.</p>
             <div class="price"><b>$9.99</b><s>$17.99</s><em>Launch price</em></div>
             <p class="note">One payment, for life, on up to two TVs. Unlock it from Settings on your TV.</p>
             <ul class="ticks perks">
@@ -969,7 +970,7 @@
           <details><summary>Which TVs and streaming boxes work with Lumos?</summary><p>Any Android TV or Google TV device on Android 9.0 or newer: TCL, Sony, Hisense, Philips and Xiaomi TVs, Nvidia Shield, Chromecast with Google TV and Onn 4K boxes. Lumos adapts to your hardware, so it stays smooth on modest TVs too.</p></details>
           <details><summary>Does Lumos track what I watch or show ads?</summary><p>No. Lumos has no ads, no tracking and no account of its own. Recommendations are computed on your TV, and your history and accounts stay on it. The only thing counted is how many TVs use Lumos and on which plan, anonymously. Read the <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">privacy policy</a>.</p></details>
           <details><summary>Is Lumos free?</summary><p>Lumos Basic is free forever: Home, Apps, Continue watching, Search, profiles and kids' profiles, YouTube, song lyrics, and skipping intros and recaps. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial. The license is checked with Polar.sh, the payment provider.</p></details>
-          <details><summary>Does Lumos have profiles and parental controls?</summary><p>Yes, both in the free version. Each person can have a profile with their own Continue watching, recommendations, settings and language, and a PIN. A child's profile shows only what's right for the age you choose, opens only the apps you allow, and can have a daily limit and a bedtime. Lumos can't choose what's inside another app, so leave a kids' profile open in Netflix or Disney+.</p></details>
+          <details><summary>Does Lumos have profiles and parental controls?</summary><p>Yes, both in the free version. Each person can have a profile with their own Continue watching, settings, language and PIN. Personal recommendations are part of Maxima. A child's profile shows only what suits the age you choose, opens only the apps you allow, and can have a daily limit and a bedtime. It needs a free TMDB key. Lumos doesn't control what's inside other apps: in Netflix or Disney+, choose their kids' profile yourself.</p></details>
           <details><summary>Does Lumos replace or delete my TV's launcher?</summary><p>No. Lumos never removes or disables the stock launcher. You can switch back or uninstall Lumos like any other app.</p></details>
           <details><summary>Why install with Lumos Setup?</summary><p>On newer Android TVs, apps installed straight from a downloaded file can't turn on the Home button. Lumos Setup installs Lumos the way an app store does, so everything works. It's tiny, does nothing in the background, and you can uninstall it afterwards. Installed Lumos from the file already? Open Settings › Home screen › Home button opens Lumos, and it walks you through a one-minute reinstall that keeps your settings.</p></details>
           <details><summary>How is Lumos different from Projectivy or Plume?</summary><p>Projectivy is the most customizable launcher and it's on the Play Store. Plume is tiny, minimal and open source. Lumos is built around what you watch: recommendations computed on the TV, a page for every title, and extras for Stremio. Lumos is closed source and most of it sits behind a one-time upgrade. The <a href="compare/">comparison page</a> has the details, including where the others are better.</p></details>

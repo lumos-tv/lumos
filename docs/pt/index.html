@@ -129,7 +129,7 @@
         "name": "O Lumos tem perfis e controle parental?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sim, os dois na versão grátis. Cada pessoa pode ter um perfil com seu Continuar assistindo, suas recomendações, suas configurações e seu idioma, e um PIN. O perfil de uma criança mostra só o que é adequado para a idade que você escolher, abre só os apps que você permitir e pode ter um limite por dia e uma hora de dormir. O Lumos não consegue escolher o que há dentro de outro app, então deixe aberto um perfil infantil na Netflix ou no Disney+."
+          "text": "Sim, os dois na versão grátis. Cada pessoa pode ter um perfil com seu Continuar assistindo, suas configurações, seu idioma e seu PIN. As recomendações pessoais fazem parte do Maxima. O perfil de uma criança mostra só o que é adequado para a idade que você escolher, abre só os apps que você permitir e pode ter um limite por dia e uma hora de dormir. Precisa de uma chave grátis do TMDB. O Lumos não controla o que há dentro de outros apps: na Netflix ou no Disney+, escolha você o perfil infantil deles."
         }
       },
       {
@@ -587,6 +587,7 @@
     .chips span { background: none; border: 0; padding: 0; }
     /* Every one has its dot before it; the one that starts a line is outside what's shown. */
     .chips { margin-left: -28px; clip-path: inset(0 0 0 28px); row-gap: 4px; }
+    @media (max-width: 640px) { .chips { flex-direction: column; margin-left: 0; clip-path: none; } .chips span::before { display: none !important; } }
     .chips span::before { content: "·"; display: inline-block; width: 28px; text-align: center; color: var(--faint); }
 
     /* Backgrounds: dark and still */
@@ -662,7 +663,7 @@
   <nav class="top" id="top" aria-label="Principal">
     <div class="wrap nav-in">
       <a href="#" class="wm" aria-label="Página inicial do Lumos">
-        <svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px">
+        <svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px;overflow:visible">
           <defs><radialGradient id="ng" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFDF5" stop-opacity=".95"/><stop offset="30%" stop-color="#FFEAA6" stop-opacity=".55"/><stop offset="100%" stop-color="#F5CF76" stop-opacity="0"/></radialGradient></defs>
           <circle cx="27" cy="20" r="36" fill="url(#ng)"/><path d="M23.5 24 L30.5 24 L32.2 102 L21.8 102 Z" fill="#fff"/><circle cx="27" cy="102" r="5.2" fill="#fff"/><circle cx="27" cy="20" r="5.6" fill="#FFFDF5"/>
         </svg><span style="font-size:26px;margin-left:-1px">umos</span>
@@ -693,7 +694,7 @@
           <a class="btn btn-glass" href="#why">Veja como funciona</a>
         </div>
         <p class="dl-code">Na sua TV: abra o <b>Downloader</b> e digite <b class="code">5170614</b></p>
-        <div class="chips"><span>Sem anúncios</span><span>Perfis para todos, inclusive as crianças</span><span>Tudo fica na sua TV</span><span>Reproduz no Stremio, Nuvio, Netflix e mais</span><span>Em português, inglês e espanhol</span></div>
+        <div class="chips"><span>Sem anúncios</span><span>Perfis para todos, inclusive as crianças</span><span>Seu histórico fica na sua TV</span><span>Reproduz no Stremio, Nuvio, Netflix e mais</span><span>Em português, inglês e espanhol</span></div>
       </div>
       <div class="stage" id="stage" role="img" aria-label="A tela inicial do Lumos em uma TV, alternando entre títulos">
         <div class="rig" id="rig">
@@ -948,7 +949,7 @@
         <div class="split">
           <div class="copy">
             <h2>Cada pessoa tem o seu próprio Lumos.</h2>
-            <p>Até oito pessoas, cada uma com seu Continuar assistindo, suas recomendações, suas fileiras, suas configurações e seu idioma. Várias podem dividir uma conta do Stremio e o Lumos ainda sabe quem assistiu o quê. Coloque um PIN em um perfil se quiser que ele seja só seu.</p>
+            <p>Até oito pessoas, cada uma com seu Continuar assistindo, suas fileiras, suas configurações e seu idioma, e com as próprias recomendações no Maxima. Várias podem dividir uma conta do Stremio, e o Lumos separa o que cada uma assiste nele. Coloque um PIN em um perfil se quiser que ele seja só seu.</p>
           </div>
           <div class="tv">
             <div class="tv-glow" style="background:radial-gradient(closest-side, rgba(90,120,220,.22), transparent)"></div>
@@ -959,10 +960,10 @@
         <div class="split rev" style="margin-top:88px">
           <div class="copy">
             <h2>As crianças têm um feito para a idade delas.</h2>
-            <p>Escolha a idade e elas só veem os filmes e séries adequados para ela. Os perfis e os perfis infantis estão na versão grátis.</p>
+            <p>Escolha a idade e elas só veem filmes e séries adequados. Os perfis e os perfis infantis estão na versão grátis. O de uma criança precisa de uma chave grátis do TMDB, e a TV mostra um código para adicioná-la pelo celular.</p>
             <ul class="ticks">
               <li>Só abrem os apps que você escolher, e os novos ficam bloqueados</li>
-              <li>Um limite por dia e uma hora de dormir, com um aviso antes do fim</li>
+              <li>Um limite por dia e uma hora de dormir, com um aviso antes de o tempo acabar</li>
               <li>O que elas assistem não entra nas suas recomendações</li>
             </ul>
             <p style="margin-top:22px"><a class="btn btn-glass" href="guides/android-tv-kids-profile/">Como funcionam os perfis infantis</a></p>
@@ -986,7 +987,7 @@
             <div class="viz glide" aria-hidden="true"><div class="strip" id="glide"></div></div>
           </article>
           <article class="tile">
-            <h3>Tudo fica na sua TV</h3>
+            <h3>Seu histórico fica na sua TV</h3>
             <p>Sem conta do Lumos e sem rastreamento. Seu histórico, seu gosto e suas chaves ficam na sua TV. Só contamos quantas TVs usam o Lumos e em qual plano, de forma anônima.</p>
             <div class="viz lock"><span>0 anúncios</span><span>Sem conta</span><span>Sem servidor do Lumos</span><span>Recomendações feitas na sua TV</span></div>
           </article>
@@ -999,7 +1000,7 @@
       <div class="wrap">
         <div class="head">
           <h2>Grátis, com um upgrade de pagamento único.</h2>
-          <p>Não há assinatura. Toda instalação começa com sete dias de tudo liberado.</p>
+          <p>Não há assinatura. Toda instalação começa com sete dias de Lumos Maxima.</p>
         </div>
         <div class="plans">
           <div class="plan">
@@ -1019,7 +1020,7 @@
           </div>
           <div class="plan max">
             <h3>Lumos Maxima</h3>
-            <p class="sub">Tudo o que o Lumos faz, com um único pagamento.</p>
+            <p class="sub">Tudo do Lumos Básico e mais isto, com um único pagamento.</p>
             <div class="price"><b>US$9,99</b><s>US$17,99</s><em>Preço de lançamento</em></div>
             <p class="note">Um único pagamento, para sempre, em até duas TVs. Desbloqueie em Configurações na sua TV.</p>
             <ul class="ticks perks">
@@ -1061,7 +1062,7 @@
           <details><summary>Quais TVs e aparelhos de streaming funcionam com o Lumos?</summary><p>Qualquer aparelho Android TV ou Google TV com Android 9.0 ou mais novo: TVs TCL, Sony, Hisense, Philips e Xiaomi, Nvidia Shield, Chromecast com Google TV e os boxes Onn 4K. O Lumos se adapta ao seu aparelho, então também roda liso em TVs modestas.</p></details>
           <details><summary>O Lumos rastreia o que eu assisto ou mostra anúncios?</summary><p>Não. O Lumos não tem anúncios, nem rastreamento, nem conta própria. As recomendações são calculadas na sua TV, e seu histórico e suas contas ficam nela. Só contamos quantas TVs usam o Lumos e em qual plano, de forma anônima. Leia a <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">política de privacidade</a>.</p></details>
           <details><summary>O Lumos é grátis?</summary><p>O Lumos Básico é grátis para sempre: Início, Apps, Continuar assistindo, Buscar, os perfis e os perfis infantis, YouTube, letras de músicas e pular aberturas e resumos. O Lumos Maxima desbloqueia todo o resto com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima. A licença é verificada com a Polar.sh, o provedor de pagamentos.</p></details>
-          <details><summary>O Lumos tem perfis e controle parental?</summary><p>Sim, os dois na versão grátis. Cada pessoa pode ter um perfil com seu Continuar assistindo, suas recomendações, suas configurações e seu idioma, e um PIN. O perfil de uma criança mostra só o que é adequado para a idade que você escolher, abre só os apps que você permitir e pode ter um limite por dia e uma hora de dormir. O Lumos não consegue escolher o que há dentro de outro app, então deixe aberto um perfil infantil na Netflix ou no Disney+.</p></details>
+          <details><summary>O Lumos tem perfis e controle parental?</summary><p>Sim, os dois na versão grátis. Cada pessoa pode ter um perfil com seu Continuar assistindo, suas configurações, seu idioma e seu PIN. As recomendações pessoais fazem parte do Maxima. O perfil de uma criança mostra só o que é adequado para a idade que você escolher, abre só os apps que você permitir e pode ter um limite por dia e uma hora de dormir. Precisa de uma chave grátis do TMDB. O Lumos não controla o que há dentro de outros apps: na Netflix ou no Disney+, escolha você o perfil infantil deles.</p></details>
           <details><summary>O Lumos substitui ou apaga o launcher da minha TV?</summary><p>Não. O Lumos nunca remove nem desativa o launcher original. Você pode voltar para ele ou desinstalar o Lumos como qualquer outro app.</p></details>
           <details><summary>Por que instalar com o Lumos Setup?</summary><p>Nas Android TVs mais novas, apps instalados direto de um arquivo baixado não conseguem ativar o botão Início. O Lumos Setup instala o Lumos do jeito que uma loja de apps faz, então tudo funciona. Ele é minúsculo, não faz nada em segundo plano e você pode desinstalar depois. Já instalou o Lumos pelo arquivo? Abra Configurações › Tela inicial › O botão Início abre o Lumos, e ele guia você em uma reinstalação de um minuto que mantém suas configurações.</p></details>
           <details><summary>Qual é a diferença entre o Lumos e o Projectivy ou o Plume?</summary><p>O Projectivy é o launcher mais personalizável e está na Play Store. O Plume é minúsculo, minimalista e de código aberto. O Lumos gira em torno do que você assiste: recomendações calculadas na TV, uma página para cada título e extras para o Stremio. O Lumos tem código fechado e a maior parte dele exige um upgrade de pagamento único. A <a href="compare/">página de comparação</a> tem os detalhes, inclusive onde os outros são melhores.</p></details>

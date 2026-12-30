@@ -515,7 +515,7 @@ page(
 <tr><th>13 a 15 años</th><td>La mayoría de las películas y series, sin terror ni nada clasificado para adultos.</td></tr>
 </tbody></table></div>
 <p>No hay una lista de títulos aprobados. Lumos calcula una edad para cada uno a partir de las clasificaciones que le dieron distintos países, sus géneros y temas, y la guía para padres de IMDb, que puede subir la edad pero nunca bajarla. Si no hay nada sólido en qué basarse, el título no aparece.</p>
-<p>Con alguno se va a equivocar para tu familia. Mantén presionado OK en cualquier película o serie, elige <b>Para los niños</b>, y se muestra siempre o nunca, sea cual sea su edad.</p>
+<p>A veces no coincidirá con el criterio de tu familia. Mantén presionado OK en cualquier película o serie, elige <b>Para los niños</b>, y se muestra siempre o nunca, sea cual sea su edad.</p>
 
 <h2>Apps, límite por día y hora de dormir</h2>
 <p>Solo se abren las apps que eliges. Todo lo demás está bloqueado, también las apps que instales después, hasta que las permitas.</p>
@@ -562,7 +562,7 @@ page(
 
 <p>Cada perfil tiene lo suyo:</p>
 <ul>
-  <li>Seguir viendo, historial y recomendaciones</li>
+  <li>Seguir viendo e historial, y recomendaciones con Lumos Maxima</li>
   <li>filas, pestañas y ajustes, que empiezan como una copia de los tuyos y después van por su cuenta</li>
   <li>idioma, para los menús, el audio y los subtítulos</li>
   <li>cuentas, si esa persona tiene una de Stremio, Trakt o Simkl</li>
@@ -660,7 +660,7 @@ page(
     "Las entradas HDMI en la pantalla de inicio de tu TV",
     "Cómo cambiar de entrada HDMI en Android TV y Google TV, y cómo poner tu consola o decodificador en la pantalla de inicio como una app más, gratis, con Lumos o Projectivy.",
     """
-<p class="lede">Tu consola está conectada a la TV, pero para llegar a ella sales de la pantalla de inicio, abres un menú de entradas y cuentas. Algunos launchers ponen las entradas HDMI junto a tus apps, así la consola es una cosa más que se abre.</p>
+<p class="lede">Tu consola está conectada a la TV, pero para llegar a ella sales de la pantalla de inicio, abres un menú y buscas la entrada correcta. Algunos launchers ponen las entradas HDMI junto a tus apps, así la consola es una cosa más que se abre.</p>
 
 <h2>La forma de siempre</h2>
 <p>Presiona el botón <b>Input</b> o <b>Source</b> del control y elige el puerto HDMI de la lista. Si no tienes ese botón, busca <b>Entradas</b> en la configuración rápida de la TV o en <b>Configuración</b>. Los nombres cambian según la marca.</p>
@@ -678,7 +678,7 @@ page(
 
 <h2>Qué puedes esperar</h2>
 <ul>
-  <li><b>Es para las TV.</b> Una caja o un stick, como un Chromecast o una Shield, no tiene entradas HDMI para mostrar. Está conectado a una.</li>
+  <li><b>Es para las TV.</b> Una caja o un stick, como un Chromecast o una Shield, no tiene entradas HDMI para mostrar. Es el aparato el que se conecta a una entrada de la TV.</li>
   <li><b>Depende de la marca.</b> La TV tiene que dejar que otras apps abran sus entradas. Lumos muestra solo las que de verdad puede abrir. Lo probé en una TV TCL.</li>
   <li><b>Atrás puede no funcionar.</b> En esa TV, Atrás no hace nada en una entrada HDMI. Inicio sí.</li>
 </ul>
