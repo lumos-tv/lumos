@@ -6,6 +6,12 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumostv.app/" />
   </url>
+  <url><loc>https://lumostv.app/features/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumostv.app/features/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://lumostv.app/es/features/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/features/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lumostv.app/features/" />
+  </url>
   <url><loc>https://lumostv.app/compare/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumostv.app/compare/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumostv.app/es/compare/" />
@@ -96,6 +102,12 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumostv.app/" />
   </url>
+  <url><loc>https://lumostv.app/es/features/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumostv.app/features/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://lumostv.app/es/features/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/features/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lumostv.app/features/" />
+  </url>
   <url><loc>https://lumostv.app/es/compare/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumostv.app/compare/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumostv.app/es/compare/" />
@@ -185,6 +197,12 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://lumostv.app/es/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumostv.app/" />
+  </url>
+  <url><loc>https://lumostv.app/pt/features/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumostv.app/features/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://lumostv.app/es/features/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/features/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lumostv.app/features/" />
   </url>
   <url><loc>https://lumostv.app/pt/compare/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumostv.app/compare/" />

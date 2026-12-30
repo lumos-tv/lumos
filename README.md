@@ -16,7 +16,7 @@
 
 <br />
 
-<img src="docs/assets/v3/readme-hero.webp" alt="Lumos on a TV: a cinematic Home, Picked for you, Discover and a title page" width="900" />
+<img src="docs/assets/v3/readme-hero.webp" alt="Lumos on a TV: Picked for you on Home, with Discover and Universes behind it" width="900" />
 
 </div>
 
@@ -45,11 +45,11 @@ Stock TV launchers bury what you watch under ads and sponsored rows. **Lumos** g
   </tr>
   <tr>
     <td><img src="docs/assets/v3/details-960.webp" alt="A title page with ratings, seasons and cast" /></td>
-    <td><img src="docs/assets/v3/home-hawkeye-960.webp" alt="Lumos Home with full-bleed artwork" /></td>
+    <td><img src="docs/assets/v3/home-continue-960.webp" alt="Lumos Home with full-bleed artwork" /></td>
   </tr>
   <tr>
     <td><b>Everything before you press play.</b> IMDb, Rotten Tomatoes, Metacritic and Letterboxd ratings, trailers, season recaps, episodes with what you've seen, cast and sagas.</td>
-    <td><b>A cinematic home.</b> Full-bleed artwork and title logos, rows in the order you like, and trailers playing behind the title you're on.</td>
+    <td><b>A cinematic home.</b> Full-bleed artwork and title logos, wide cards or posters row by row, rows in the order you like, and trailers playing behind the title you're on.</td>
   </tr>
   <tr>
     <td><img src="docs/assets/v3/profiles-960.webp" alt="Lumos asking who's watching, with three profiles" /></td>
@@ -77,6 +77,7 @@ Stock TV launchers bury what you watch under ads and sponsored rows. **Lumos** g
 | Home, Apps, HDMI inputs, Continue watching, Search | ✓ | ✓ |
 | Profiles, kids' profiles, daily limit and bedtime | ✓ | ✓ |
 | YouTube channels and interests | ✓ | ✓ |
+| Wide cards, posters or posters that open, row by row | ✓ | ✓ |
 | Skip intro and recap, Next episode at the credits | ✓ | ✓ |
 | Personal picks and every row your way | | ✓ |
 | Discover, Universes and Pick together | | ✓ |

@@ -4,6 +4,7 @@ Same pages, same order and same HTML structure as content_en.py; only the text c
 Names the app shows (Seguir viendo, Saltar intro, Elegir juntos…) follow the app's own
 translation table. {root} is the Spanish home page, {site} the top of the site.
 """
+import features
 from site_common import ISSUES, collector
 
 LANG = "es"
@@ -45,6 +46,20 @@ CORRECTIONS = (
 )
 
 PAGES, page = collector()
+
+
+# --------------------------------------------------------------------------- every feature
+page(
+    "features/",
+    'Todo lo que hace Lumos: cada función, gratis y en Lumos Maxima',
+    'Todo lo que hace Lumos',
+    'Todas las funciones de Lumos, la pantalla de inicio sin anuncios para Android TV y Google TV: qué es gratis y qué viene con Lumos Maxima, explicado punto por punto.',
+    features.body('es', """
+<p class="lede">Todo en un solo lugar. Lo que no tiene marca está en Lumos Básico, que es gratis para siempre. Lo que dice <span class="mx">Maxima</span> viene con la mejora de pago único: US$9.99, de por vida, en hasta dos TV. Cada instalación empieza con siete días de todo.</p>
+<p>Películas, Series, Descubrir, tus recomendaciones y los perfiles de niños necesitan una clave de TMDB, la base de datos de donde vienen las imágenes y las sinopsis. Es gratis, y la TV muestra un código para agregarla desde tu teléfono. Para reproducir en Stremio necesitas tu propio Stremio con tus addons: Lumos no trae ninguno.</p>
+"""),
+    [('Funciones', None)],
+)
 
 
 # --------------------------------------------------------------------------- compare hub
@@ -396,7 +411,7 @@ page(
 <p>Si los subtítulos van adelantados o atrasados con ese stream, Lumos también los corrige. La guía sobre <a href="{root}guides/stremio-subtitles-out-of-sync/">subtítulos desincronizados</a> explica cómo, y cuándo no puede.</p>
 <p>Solo usa los addons que ya tienes en Stremio. Lumos no ofrece streams ni addons propios. Si prefieres elegir tú, hay un ajuste para que Reproducir abra siempre la lista de streams.</p>
 
-<figure><img src="{site}assets/v3/home-hawkeye-960.webp" alt="Inicio de Lumos con una serie seleccionada y una fila Seguir viendo" width="960" height="540" loading="lazy" /><figcaption>Seguir viendo en el Inicio de Lumos, leído de la biblioteca de Stremio.</figcaption></figure>
+<figure><img src="{site}assets/v3/home-continue-960.webp" alt="Inicio de Lumos con una serie seleccionada y una fila Seguir viendo" width="960" height="540" loading="lazy" /><figcaption>Seguir viendo en el Inicio de Lumos, leído de la biblioteca de Stremio.</figcaption></figure>
 
 <h2>Saltar intro, saltar resumen y siguiente episodio</h2>
 <p>Mientras Stremio reproduce, Lumos muestra un pequeño botón Saltar sobre el reproductor en el momento justo. Así funciona:</p>

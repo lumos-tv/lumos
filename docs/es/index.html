@@ -21,14 +21,14 @@
   <meta property="og:title" content="Lumos: una pantalla de inicio sin anuncios para Android TV y Google TV" />
   <meta property="og:description" content="Una pantalla de inicio para Android TV y Google TV sin anuncios. Las recomendaciones se calculan en la TV, cada persona tiene su perfil, también los niños, y Stremio gana el botón para saltar intros." />
   <meta property="og:url" content="https://lumostv.app/es/" />
-  <meta property="og:image" content="https://lumostv.app/assets/v3/og-image.jpg" />
+  <meta property="og:image" content="https://lumostv.app/assets/v3/es/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="La pantalla de inicio de Lumos en una TV: imágenes a pantalla completa, el logo del título y una fila Elegidos para ti" />
+  <meta property="og:image:alt" content="La pantalla de inicio de Lumos en una TV: una serie a pantalla completa y una fila Seguir viendo" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Lumos: una pantalla de inicio sin anuncios para Android TV y Google TV" />
   <meta name="twitter:description" content="Una pantalla de inicio para Android TV y Google TV sin anuncios. Las recomendaciones se calculan en la TV, cada persona tiene su perfil, también los niños, y Stremio gana el botón para saltar intros." />
-  <meta name="twitter:image" content="https://lumostv.app/assets/v3/og-image.jpg" />
+  <meta name="twitter:image" content="https://lumostv.app/assets/v3/es/og-image.jpg" />
 
   <link rel="icon" type="image/png" sizes="512x512" href="../assets/lumos-mark.png" />
   <link rel="apple-touch-icon" href="../assets/v3/apple-touch-icon.png" />
@@ -55,7 +55,7 @@
     },
     "url": "https://lumostv.app/es/",
     "downloadUrl": "https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk",
-    "image": "https://lumostv.app/assets/v3/og-image.jpg",
+    "image": "https://lumostv.app/assets/v3/es/og-image.jpg",
     "screenshot": [
       "https://lumostv.app/assets/v3/es/home-picked.webp",
       "https://lumostv.app/assets/v3/es/home-recs.webp",
@@ -513,7 +513,7 @@
       .flow { display: none; }
       .steps, .perks { grid-template-columns: 1fr; }
       .tile, .sync, .openin { padding: 24px; }
-      .seek .box { min-width: 0; }
+      .seek .box { min-width: 0; padding: 12px 16px; margin-bottom: 34px; }
       .skipbtn, .nextep { bottom: 24%; transform-origin: right bottom; scale: .8; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -668,6 +668,85 @@
       .wall.back .plane { gap: 18px; } .wall.back .wrow img { width: 300px; }
     }
     @media (prefers-reduced-motion: reduce) { .wrow { animation: none; } }
+    /* Screens beside a text stand in space, like the one at the top */
+    .split .tv { perspective: 1500px; }
+    .split .tv-frame { padding: 0; background: none; border-radius: 12px; transform: rotateY(-15deg) rotateX(5deg); box-shadow: 0 0 0 1px rgba(239,237,232,.1), 0 46px 90px rgba(0,0,0,.6); }
+    .split.rev .tv-frame { transform: rotateY(15deg) rotateX(5deg); }
+    .split .tv-screen { border-radius: 12px; }
+    .split .tv-stand { display: none; }
+    .copy > p.fine { font-size: 15px; color: var(--faint); margin: 20px 0 22px; }
+    .under { max-width: 680px; margin: 36px auto 0; text-align: center; color: var(--muted); text-wrap: pretty; }
+
+    /* Subtitles in sync: the scene, and its two tracks floating in front */
+    .subs { position: relative; perspective: 1500px; padding-bottom: 96px; }
+    .still { position: relative; transform: rotateY(-15deg) rotateX(5deg); border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 1px rgba(239,237,232,.1), 0 46px 90px rgba(0,0,0,.6); }
+    .still img { width: 100%; }
+    .still::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.6)); }
+    .still p { position: absolute; z-index: 1; left: 0; right: 0; bottom: 27%; text-align: center; font-size: clamp(16px, 1.7vw, 24px); font-weight: 600; text-shadow: 0 1px 3px #000, 0 0 12px rgba(0,0,0,.8); }
+    .tracks { position: absolute; left: -6%; right: 9%; bottom: 0; padding: 20px 24px 22px; border-radius: 14px; background: rgba(20,20,23,.94); box-shadow: 0 0 0 1px rgba(239,237,232,.12), 0 34px 70px rgba(0,0,0,.6); transform: rotateY(-15deg) rotateX(5deg) translateZ(70px); }
+    .trk { display: grid; grid-template-columns: 118px 1fr; align-items: center; gap: 14px; }
+    .trk + .trk { margin-top: 12px; }
+    .trk b { font-size: 14px; font-weight: 500; color: var(--muted); }
+    .ln { position: relative; height: 26px; border-radius: 6px; background: rgba(239,237,232,.05); overflow: hidden; }
+    .ln i { position: absolute; top: 4px; bottom: 4px; border-radius: 4px; background: rgba(239,237,232,.34); }
+    .sub .ln i { background: var(--gold); animation: insync 7s var(--ease) infinite; }
+    @keyframes insync { 0%, 24% { transform: translateX(var(--d)); opacity: .55; } 44%, 92% { transform: none; opacity: 1; } 100% { transform: translateX(var(--d)); opacity: .55; } }
+    .tag { position: absolute; right: 24px; top: -15px; padding: 5px 12px; border-radius: 8px; font-size: 13.5px; font-weight: 600; color: #15130e; background: var(--gold); animation: tagin 7s ease infinite; }
+    @keyframes tagin { 0%, 32% { opacity: 0; transform: translateY(6px); } 44%, 92% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+    /* Rows that change how they look */
+    #rows { padding-bottom: 110px; }
+    #rows .head { margin-bottom: 0; }
+    .rowstage { height: 720px; perspective: 1700px; pointer-events: none; -webkit-mask: linear-gradient(transparent, #000 14%, #000 84%, transparent); mask: linear-gradient(transparent, #000 14%, #000 84%, transparent); overflow: hidden; }
+    .rp { display: grid; gap: 26px; width: max-content; margin: 64px 0 0 max(-40px, calc((100vw - 1500px) / 2)); transform: rotateX(20deg) rotateY(-14deg) rotateZ(5deg); transform-origin: 30% 40%; }
+    .rk p { font-size: 17px; margin-bottom: 10px; color: var(--faint); }
+    .rk p b { font-weight: 600; color: var(--text); margin-right: 8px; }
+    .rk p span { display: none; }
+    .rk.w .sw, .rk.o .so, .rk.p .sp { display: inline; }
+    .rc { display: flex; gap: 14px; height: 172px; }
+    .cd { position: relative; flex: none; height: 172px; width: 115px; border-radius: 10px; overflow: hidden; background: #17181c; transition: width .8s var(--ease), box-shadow .5s; }
+    .rk.w .cd, .rk.o .cd.open { width: 306px; }
+    .rk.at .cd.open { box-shadow: 0 0 0 3px #efede8; }
+    .cd img { position: absolute; top: 0; left: 50%; height: 172px; max-width: none; transform: translateX(-50%); transition: opacity .6s; }
+    .cd img.w { width: 306px; opacity: 0; object-fit: cover; }
+    .cd img.p { left: 0; width: 100%; transform: none; object-fit: cover; }
+    .rk.w .cd img.w, .rk.o .cd.open img.w { opacity: 1; }
+    .rk.w .cd img.p, .rk.o .cd.open img.p { opacity: 0; }
+
+    /* Lumos Maxima: three screens in space, then what it adds */
+    #maxima { padding-bottom: 40px; }
+    .planes { position: relative; height: 470px; perspective: 1600px; }
+    .planes img { position: absolute; width: 54%; border-radius: 12px; box-shadow: 0 0 0 1px rgba(239,237,232,.12), 0 46px 90px rgba(0,0,0,.65); }
+    .planes .a { left: -3%; top: 40px; transform: rotateY(24deg) rotateX(4deg) translateZ(-120px); }
+    .planes .c { right: -3%; top: 40px; transform: rotateY(-24deg) rotateX(4deg) translateZ(-120px); }
+    .planes .b { left: 23%; top: 88px; z-index: 1; transform: rotateX(6deg); }
+    .adds { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 34px; margin-top: 40px; }
+    .adds h3 { font-family: var(--serif); font-weight: 400; font-size: 28px; letter-spacing: -.01em; padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+    .adds dt { font-weight: 600; font-size: 16px; }
+    .adds dd { color: var(--muted); font-size: 15px; line-height: 1.55; margin: 3px 0 20px; text-wrap: pretty; }
+    @media (max-width: 1080px) {
+      .subs { max-width: 720px; }
+      .tracks { left: 0; right: 4%; }
+      .adds { grid-template-columns: 1fr 1fr; gap: 26px 34px; }
+      .planes { height: 44vw; }
+      .planes .b { top: 7vw; } .planes .a, .planes .c { top: 1vw; }
+    }
+    @media (max-width: 640px) {
+      .split .tv-frame { transform: rotateY(-9deg) rotateX(4deg); } .split.rev .tv-frame { transform: rotateY(9deg) rotateX(4deg); }
+      .ov .found span:last-child { display: none; }
+      .subs { padding-bottom: 142px; }
+      .still, .tracks { transform: rotateY(-9deg) rotateX(4deg); }
+      .still p { bottom: 20%; font-size: 15px; }
+      .tracks { padding: 16px 16px 18px; right: 0; }
+      .trk { grid-template-columns: 1fr; gap: 6px; }
+      .rowstage { height: 470px; }
+      .rp { margin-top: 60px; margin-left: -16px; gap: 18px; }
+      .rc, .cd, .cd img { height: 108px; } .cd { width: 72px; } .rk.w .cd, .rk.o .cd.open, .cd img.w { width: 192px; }
+      .rc { gap: 10px; } .rk p { font-size: 15px; margin-bottom: 7px; }
+      .adds { grid-template-columns: 1fr; }
+      .planes { height: 58vw; margin-inline: -6px; } .planes img { width: 74%; } .planes .b { left: 13%; top: 13vw; } .planes .a { left: -16%; } .planes .c { right: -16%; }
+    }
+    @media (prefers-reduced-motion: reduce) { .sub .ln i, .tag { animation: none; } }
   </style>
 </head>
 <body>
@@ -681,7 +760,7 @@
         </svg><span style="font-size:26px;margin-left:-1px">umos</span>
       </a>
       <div class="nav-links">
-        <a href="#why">Funciones</a>
+        <a href="features/">Funciones</a>
         <a href="#stremio">Stremio</a>
         <a href="compare/">Comparar</a>
         <a href="guides/">Guías</a>
@@ -711,11 +790,11 @@
       <div class="stage" id="stage" role="img" aria-label="La pantalla de inicio de Lumos en una TV, pasando de un título a otro">
         <div class="rig" id="rig">
           <div class="slab">
-            <img class="shot on" src="../assets/v3/es/home-picked.webp" alt="" width="1600" height="900" />
-            <img class="shot" src="../assets/v3/es/home-peacemaker.webp" alt="" width="1600" height="900" />
-            <img class="shot" src="../assets/v3/es/home-hawkeye.webp" alt="" width="1600" height="900" loading="lazy" />
-            <img class="shot" src="../assets/v3/es/home-lanterns.webp" alt="" width="1600" height="900" loading="lazy" />
-            <img class="shot" src="../assets/v3/es/home-boys.webp" alt="" width="1600" height="900" loading="lazy" />
+            <img class="shot on" src="../assets/v3/es/home-now.webp" alt="" width="1600" height="900" />
+            <img class="shot" src="../assets/v3/es/home-apps.webp" alt="" width="1600" height="900" />
+            <img class="shot" src="../assets/v3/es/home-picked.webp" alt="" width="1600" height="900" loading="lazy" />
+            <img class="shot" src="../assets/v3/es/home-continue.webp" alt="" width="1600" height="900" loading="lazy" />
+            <img class="shot" src="../assets/v3/es/home-services.webp" alt="" width="1600" height="900" loading="lazy" />
           </div>
         </div>
       </div>
@@ -728,25 +807,95 @@
       <div class="wrap">
         <div class="head">
           <h2>El título que eliges se lleva toda la pantalla.</h2>
-          <p>Ves su imagen, su logo, las calificaciones y una línea sobre la historia. No hay banners de cosas que no pediste, y tú decides qué filas aparecen y en qué orden.</p>
+          <p>Ves su imagen, su logo, las calificaciones y una línea sobre la historia. No hay anuncios ni banners de cosas que no pediste.</p>
         </div>
         <div class="cinema">
           <div class="tv">
             <div class="tv-glow"></div>
             <div class="tv-frame"><div class="tv-screen" id="cinema">
-              <img class="fade on" src="../assets/v3/es/home-hawkeye.webp" srcset="../assets/v3/es/home-hawkeye-960.webp 960w, ../assets/v3/es/home-hawkeye.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="Inicio de Lumos con En el corazón del mar a pantalla completa" width="1600" height="900" loading="lazy" />
-              <img class="fade" src="../assets/v3/es/home-lanterns.webp" srcset="../assets/v3/es/home-lanterns-960.webp 960w, ../assets/v3/es/home-lanterns.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="Inicio de Lumos con Stranger Things" width="1600" height="900" loading="lazy" />
-              <img class="fade" src="../assets/v3/es/home-apps.webp" srcset="../assets/v3/es/home-apps-960.webp 960w, ../assets/v3/es/home-apps.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="Inicio de Lumos con tus apps y Elegidos para ti" width="1600" height="900" loading="lazy" />
-              <img class="fade" src="../assets/v3/es/home-peacemaker.webp" srcset="../assets/v3/es/home-peacemaker-960.webp 960w, ../assets/v3/es/home-peacemaker.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="Inicio de Lumos con Palomas negras y Seguir viendo" width="1600" height="900" loading="lazy" />
+              <img class="fade on" src="../assets/v3/es/home-continue.webp" srcset="../assets/v3/es/home-continue-960.webp 960w, ../assets/v3/es/home-continue.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="Inicio de Lumos con Seguir viendo y el título elegido a pantalla completa" width="1600" height="900" loading="lazy" />
+              <img class="fade" src="../assets/v3/es/home-picked.webp" srcset="../assets/v3/es/home-picked-960.webp 960w, ../assets/v3/es/home-picked.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="La fila Elegidos para ti en el Inicio de Lumos" width="1600" height="900" loading="lazy" />
+              <img class="fade" src="../assets/v3/es/home-apps.webp" srcset="../assets/v3/es/home-apps-960.webp 960w, ../assets/v3/es/home-apps.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="Tus apps en el Inicio de Lumos: Stremio, Netflix, Disney+, Spotify, YouTube, la TV en vivo y una entrada HDMI" width="1600" height="900" loading="lazy" />
+              <img class="fade" src="../assets/v3/es/home-services.webp" srcset="../assets/v3/es/home-services-960.webp 960w, ../assets/v3/es/home-services.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="Una fila de Inicio con los estrenos de tus servicios de streaming" width="1600" height="900" loading="lazy" />
             </div></div>
             <div class="tv-stand"></div>
           </div>
         </div>
         <div class="three">
           <div class="mini"><b>Primero la imagen</b><span>Fondos a pantalla completa y logos de títulos que cambian mientras te mueves.</span></div>
-          <div class="mini"><b>Filas que tú eliges</b><span>Activa o desactiva filas y ponlas en tu orden, en Inicio, Películas y Series.</span></div>
-          <div class="mini"><b>Tráileres detrás de Inicio</b><span>Deja que una vista previa se reproduzca detrás del título que eliges.</span></div>
+          <div class="mini"><b>Tus apps en una fila</b><span>Streaming, TV en vivo y las entradas HDMI de la TV, en el orden que quieras.</span></div>
+          <div class="mini"><b>Tráileres detrás de Inicio</b><span>El título que eliges empieza a reproducirse detrás de las filas. Es parte de Lumos Maxima.</span></div>
         </div>
+      </div>
+    </section>
+
+    <!-- 5. Built for Stremio -->
+    <section class="stremio" id="stremio">
+      <div class="wrap">
+        <div class="head">
+          <h2>Stremio, en la pantalla de inicio de tu TV.</h2>
+          <p>Lo que dejaste a medias en Stremio es lo primero que ves al encender la TV. Saltar intro y Saltar resumen aparecen sobre el reproductor, y el siguiente episodio queda listo en los créditos. Todo eso es gratis, y saltar también funciona en Stremio Origin y Nuvio. Con Lumos Maxima, Reproducir va directo al video, y los catálogos de tus addons pueden ser filas de Inicio.</p>
+        </div>
+        <div class="player-wrap" id="playerBox">
+          <div class="steps-list" role="tablist" aria-label="Funciones de reproducción">
+            <button class="st on" role="tab" aria-selected="true"><strong>Instant Play</strong><small>El mejor stream, elegido por ti con un solo botón.</small><span class="bar"></span></button>
+            <button class="st" role="tab" aria-selected="false"><strong>Saltar resumen</strong><small>El "en episodios anteriores" se va con un botón, o solo.</small><span class="bar"></span></button>
+            <button class="st" role="tab" aria-selected="false"><strong>Saltar intro</strong><small>Directo de vuelta a la historia.</small><span class="bar"></span></button>
+            <button class="st" role="tab" aria-selected="false"><strong>Siguiente episodio</strong><small>Sigue solo en los créditos. A continuación también para películas.</small><span class="bar"></span></button>
+          </div>
+          <div class="player" id="player" aria-hidden="true">
+            <div class="bd"></div><div class="shade"></div>
+            <div class="ttl"><b>The Boys</b><span>Temporada 4 · Episodio 3</span></div>
+            <div class="ov seek on"><div class="box"><small>Instant Play</small><div class="line"><span class="spin"></span><span class="l1">Buscando el mejor stream…</span><span class="l2">Reproduciendo en 4K HDR</span></div><div class="found"><span>✓ Mejor opción</span><span>4K</span><span>HDR</span><span>Español</span><span>5.1</span></div></div></div>
+            <div class="ov skipbtn" data-o="1"><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg>Saltar resumen</div>
+            <div class="ov skipbtn" data-o="2"><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg>Saltar intro</div>
+            <div class="ov nextep" data-o="3"><div class="thumb"></div><div><b>Siguiente episodio</b><span>Temporada 4 · Episodio 4</span></div><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg></div>
+            <div class="bottom"><div class="prog"><i id="prog"></i></div><div class="times"><span id="tnow">0:00</span><span>1:01:12</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtitles in sync -->
+    <section id="subtitles">
+      <div class="wrap split">
+        <div class="copy">
+          <h2>Subtítulos que siguen el ritmo del video.</h2>
+          <p>Los subtítulos hechos para otra copia de la película se adelantan, se atrasan o se corren cada vez más. Lumos compara sus tiempos con los de tu video y pone cada línea en su lugar, sin demorar el comienzo.</p>
+          <ul class="ticks">
+            <li>Corrige un atraso constante, otra velocidad u otros cortes</li>
+            <li>En el idioma que elijas, y en un segundo para cuando no hay nada en el primero</li>
+            <li>En la lista del reproductor es el que se llama <b>Lumos · Sync</b></li>
+          </ul>
+          <p class="fine">Es parte de Lumos Maxima, en la app oficial de Stremio. El video tiene que traer sus propios subtítulos, en cualquier idioma, para que Lumos pueda comparar.</p>
+          <p><a class="btn btn-glass" href="guides/stremio-subtitles-out-of-sync/">Cómo funciona y cuándo no puede</a></p>
+        </div>
+        <div class="subs" id="subs" aria-hidden="true">
+          <div class="still"><img src="../assets/v3/subs-still.webp" alt="" width="1200" height="675" loading="lazy" /><p>Te dije que íbamos a llegar.</p></div>
+          <div class="tracks">
+            <div class="trk"><b>Lo que dicen</b><div class="ln"><i style="left:3%;width:13%"></i><i style="left:21%;width:20%"></i><i style="left:47%;width:9%"></i><i style="left:61%;width:16%"></i><i style="left:83%;width:12%"></i></div></div>
+            <div class="trk sub"><b>Subtítulos</b><div class="ln"><i style="left:3%;width:13%;--d:58%"></i><i style="left:21%;width:20%;--d:44%"></i><i style="left:47%;width:9%;--d:112%"></i><i style="left:61%;width:16%;--d:72%"></i><i style="left:83%;width:12%;--d:108%"></i></div></div>
+            <span class="tag">Lumos · Sync</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Each row its own way -->
+    <section id="rows" class="has-wall">
+      <div class="wrap">
+        <div class="head">
+          <h2>Cada fila puede verse a su manera.</h2>
+          <p>Tarjetas horizontales para lo que estás viendo, pósteres para las tendencias, o pósteres que se abren al detenerte en ellos. Elige un estilo para todo o ve fila por fila. Está en la versión gratis.</p>
+        </div>
+      </div>
+      <div class="rowstage" aria-hidden="true"><div class="rp" id="rowplane">
+          <div class="rk o at"><p><b>Elegidos para ti</b> <span class="sw">Horizontal</span><span class="so">Póster que se abre</span><span class="sp">Póster</span></p><div class="rc"><div class="cd open"><img class="w" src="../assets/v3/rows/silo-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/silo-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/andor-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/andor-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/arcane-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/arcane-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/shogun-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/shogun-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/chernobyl-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/chernobyl-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/barbie-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/barbie-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/fallout-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/fallout-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/tlou-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/tlou-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/oppenheimer-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/oppenheimer-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/johnwick-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/johnwick-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/dark-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/dark-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/peaky-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/peaky-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/succession-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/succession-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/blade-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/blade-p.webp" alt="" width="260" height="390" loading="lazy" /></div></div></div>
+          <div class="rk w"><p><b>Seguir viendo</b> <span class="sw">Horizontal</span><span class="so">Póster que se abre</span><span class="sp">Póster</span></p><div class="rc"><div class="cd open"><img class="w" src="../assets/v3/rows/oppenheimer-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/oppenheimer-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/johnwick-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/johnwick-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/dark-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/dark-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/peaky-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/peaky-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/succession-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/succession-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/blade-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/blade-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/silo-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/silo-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/andor-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/andor-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/arcane-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/arcane-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/shogun-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/shogun-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/chernobyl-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/chernobyl-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/barbie-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/barbie-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/fallout-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/fallout-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/tlou-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/tlou-p.webp" alt="" width="260" height="390" loading="lazy" /></div></div></div>
+          <div class="rk p"><p><b>Tendencias de hoy</b> <span class="sw">Horizontal</span><span class="so">Póster que se abre</span><span class="sp">Póster</span></p><div class="rc"><div class="cd open"><img class="w" src="../assets/v3/rows/chernobyl-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/chernobyl-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/barbie-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/barbie-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/fallout-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/fallout-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/tlou-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/tlou-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/oppenheimer-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/oppenheimer-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/johnwick-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/johnwick-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/dark-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/dark-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/peaky-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/peaky-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/succession-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/succession-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/blade-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/blade-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/silo-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/silo-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/andor-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/andor-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/arcane-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/arcane-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="../assets/v3/rows/shogun-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="../assets/v3/rows/shogun-p.webp" alt="" width="260" height="390" loading="lazy" /></div></div></div>
+      </div></div>
+      <div class="wrap">
+        <p class="under">Con Lumos Maxima también eliges qué filas aparecen, en qué orden y en qué pestaña, y Películas y Series tienen filas propias.</p>
       </div>
     </section>
 
@@ -771,7 +920,7 @@
           </div>
           <div class="tv">
             <div class="tv-glow" style="background:radial-gradient(closest-side, rgba(200,110,50,.24), transparent)"></div>
-            <div class="tv-frame"><div class="tv-screen"><img src="../assets/v3/es/universes.webp" srcset="../assets/v3/es/universes-960.webp 960w, ../assets/v3/es/universes.webp 1600w" sizes="(max-width: 1080px) 100vw, 620px" alt="Universos en Lumos: Dune, El padrino, John Wick y más, con cuántas viste" width="1600" height="900" loading="lazy" /></div></div>
+            <div class="tv-frame"><div class="tv-screen"><img src="../assets/v3/es/universes.webp" srcset="../assets/v3/es/universes-960.webp 960w, ../assets/v3/es/universes.webp 1600w" sizes="(max-width: 1080px) 100vw, 620px" alt="Universos en Lumos: Duna, El padrino, Toy Story y más, con cuántas viste" width="1600" height="900" loading="lazy" /></div></div>
             <div class="tv-stand"></div>
           </div>
         </div>
@@ -782,7 +931,7 @@
     <section class="has-wall" style="padding-top:20px">
       <div class="wrap split">
         <div class="copy">
-          <h2>Aprende lo que te gusta, en la TV.</h2>
+          <h2>Lumos aprende lo que te gusta.</h2>
           <p>Lumos se fija en lo que terminas, en lo que marcas con Me encanta y en lo que dejas a medias. Con eso arma filas como Elegidos para ti, Porque viste, Joyas ocultas y Novedades en tus servicios. Todo esto se calcula en la TV. No hay cuenta de Lumos ni servidor, así que tu historial nunca se sube a ningún lado.</p>
           <ul class="ticks">
             <li>Para ajustarlo más rápido, desliza en tu teléfono por lo último que viste</li>
@@ -803,7 +952,7 @@
       <div class="wrap">
         <div class="split rev">
           <div class="copy">
-            <h2>Para las noches en que no te decides.</h2>
+            <h2>Encuentra qué ver según tu ánimo.</h2>
             <p>Descubrir te deja explorar por estado de ánimo, desde una noche acogedora en casa hasta un buen rompecabezas mental. También puedes filtrar por género, década, calificación, duración o elenco.</p>
             <ul class="ticks">
               <li>Cada título muestra un porcentaje de coincidencia según tus gustos</li>
@@ -812,14 +961,14 @@
           </div>
           <div class="tv">
             <div class="tv-glow" style="background:radial-gradient(closest-side, rgba(70,170,120,.28), transparent)"></div>
-            <div class="tv-frame"><div class="tv-screen"><img src="../assets/v3/es/discover.webp" srcset="../assets/v3/es/discover-960.webp 960w, ../assets/v3/es/discover.webp 1600w" sizes="(max-width: 1080px) 100vw, 620px" alt="Descubrir de Lumos con estados de ánimo, un porcentaje de coincidencia y filtros" width="1600" height="900" loading="lazy" /></div></div>
+            <div class="tv-frame"><div class="tv-screen"><img src="../assets/v3/es/discover.webp" srcset="../assets/v3/es/discover-960.webp 960w, ../assets/v3/es/discover.webp 1600w" sizes="(max-width: 1080px) 100vw, 620px" alt="Descubrir de Lumos con estados de ánimo, filtros y películas para ti" width="1600" height="900" loading="lazy" /></div></div>
             <div class="tv-stand"></div>
           </div>
         </div>
 
         <div class="together">
           <div class="copy">
-            <h2>¿No hay acuerdo? Elegir juntos.</h2>
+            <h2>¿No se ponen de acuerdo? Elijan juntos.</h2>
             <p>Cada quien escanea un código y elige algunos títulos en su teléfono. Después Lumos muestra en la TV el que tienen en común.</p>
           </div>
           <div class="duo" id="duo" aria-hidden="true">
@@ -876,44 +1025,17 @@
       </div>
     </section>
 
-    <!-- 5. Built for Stremio -->
-    <section class="stremio" id="stremio">
-      <div class="wrap">
-        <div class="head">
-          <h2>Hecho para quienes ven con Stremio.</h2>
-          <p>Reproducir elige un stream que se ajusta a tu calidad e idioma, y los subtítulos adelantados o atrasados vuelven a ir a tiempo con el video. Saltar intro y Saltar resumen aparecen sobre el reproductor, y el siguiente episodio queda listo en los créditos. Saltar es gratis y también funciona en Stremio Origin y Nuvio. Instant Play y los subtítulos sincronizados vienen con Lumos Maxima.</p>
-        </div>
-        <div class="player-wrap" id="playerBox">
-          <div class="steps-list" role="tablist" aria-label="Funciones de reproducción">
-            <button class="st on" role="tab" aria-selected="true"><strong>Instant Play</strong><small>El mejor stream, elegido por ti con un solo botón.</small><span class="bar"></span></button>
-            <button class="st" role="tab" aria-selected="false"><strong>Saltar resumen</strong><small>El "en episodios anteriores" se va con un botón, o solo.</small><span class="bar"></span></button>
-            <button class="st" role="tab" aria-selected="false"><strong>Saltar intro</strong><small>Directo de vuelta a la historia.</small><span class="bar"></span></button>
-            <button class="st" role="tab" aria-selected="false"><strong>Siguiente episodio</strong><small>Sigue solo en los créditos. A continuación también para películas.</small><span class="bar"></span></button>
-          </div>
-          <div class="player" id="player" aria-hidden="true">
-            <div class="bd"></div><div class="shade"></div>
-            <div class="ttl"><b>The Boys</b><span>Temporada 4 · Episodio 3</span></div>
-            <div class="ov seek on"><div class="box"><small>Instant Play</small><div class="line"><span class="spin"></span><span class="l1">Buscando el mejor stream…</span><span class="l2">Reproduciendo en 4K HDR</span></div><div class="found"><span>✓ Mejor opción</span><span>4K</span><span>HDR</span><span>Español</span><span>5.1</span></div></div></div>
-            <div class="ov skipbtn" data-o="1"><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg>Saltar resumen</div>
-            <div class="ov skipbtn" data-o="2"><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg>Saltar intro</div>
-            <div class="ov nextep" data-o="3"><div class="thumb"></div><div><b>Siguiente episodio</b><span>Temporada 4 · Episodio 4</span></div><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg></div>
-            <div class="bottom"><div class="prog"><i id="prog"></i></div><div class="times"><span id="tnow">0:00</span><span>1:01:12</span></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- 5b. Streaming apps -->
     <section id="apps" style="padding-top:40px">
       <div class="wrap split">
         <div class="copy">
-          <h2>Netflix, Disney+ y tus otras apps también.</h2>
+          <h2>También funciona con Netflix, Disney+ y tus otras apps.</h2>
           <p>No necesitas Stremio. Un título se abre en la app de streaming que lo tiene, y un episodio se abre en ese mismo episodio en Netflix, Disney+, Prime Video, Apple TV y Hulu, no en el primero. Lo que dejaste a la mitad en Disney+ o Netflix aparece en Seguir viendo, con las imágenes de Lumos, y sigue en esa app.</p>
           <ul class="ticks">
             <li>En la página de cada título eliges qué app lo abre</li>
             <li>Si terminas algo que empezaste desde Lumos, cuenta como visto</li>
             <li>Una fila muestra las novedades en tus servicios</li>
-            <li>Las entradas HDMI de la TV también están, junto a tus apps, con el nombre de lo que tengas conectado</li>
+            <li>Las entradas HDMI de la TV aparecen junto a tus apps, con el nombre de lo que tengas conectado</li>
           </ul>
         </div>
         <div class="openin" aria-hidden="true">
@@ -966,7 +1088,7 @@
         </div>
         <div class="split rev" style="margin-top:88px">
           <div class="copy">
-            <h2>Los niños tienen uno hecho para su edad.</h2>
+            <h2>Perfiles para niños, a la medida de su edad.</h2>
             <p>Elige su edad y solo ven películas y series adecuadas. Los perfiles y los perfiles de niños están en la versión gratis. El de un niño necesita una clave gratis de TMDB, y la TV muestra un código para agregarla desde tu teléfono.</p>
             <ul class="ticks">
               <li>Solo se abren las apps que eliges, y las nuevas quedan bloqueadas</li>
@@ -1002,6 +1124,45 @@
       </div>
     </section>
 
+    <!-- What Lumos Maxima adds -->
+    <section id="maxima" class="has-wall">
+      <div class="wrap">
+        <div class="head">
+          <h2>Lo que suma Lumos Maxima.</h2>
+          <p>Un Inicio armado con tus gustos, más formas de encontrar algo y un botón Reproducir que va directo al video. Cada instalación empieza con siete días de todo esto.</p>
+        </div>
+        <div class="planes" aria-hidden="true">
+          <img class="a" src="../assets/v3/es/discover.webp" srcset="../assets/v3/es/discover-960.webp 960w, ../assets/v3/es/discover.webp 1600w" sizes="(max-width: 640px) 80vw, 620px" alt="" width="1600" height="900" loading="lazy" />
+          <img class="b" src="../assets/v3/es/home-picked.webp" srcset="../assets/v3/es/home-picked-960.webp 960w, ../assets/v3/es/home-picked.webp 1600w" sizes="(max-width: 640px) 80vw, 620px" alt="" width="1600" height="900" loading="lazy" />
+          <img class="c" src="../assets/v3/es/universes.webp" srcset="../assets/v3/es/universes-960.webp 960w, ../assets/v3/es/universes.webp 1600w" sizes="(max-width: 640px) 80vw, 620px" alt="" width="1600" height="900" loading="lazy" />
+        </div>
+        <div class="adds">
+          <div><h3>En Inicio</h3><dl>
+            <dt>Filas hechas para ti</dt><dd>Elegidos para ti, Porque viste, Joyas ocultas, un director que te encanta, lo que va con una tarde de lluvia.</dd>
+            <dt>Inicio en tu orden</dt><dd>Enciende, apaga y mueve filas en Inicio, Películas y Series. Los catálogos de tus addons de Stremio también pueden ser filas.</dd>
+            <dt>Tráileres detrás de Inicio</dt><dd>Hasta en 4K si lo eliges, con o sin sonido.</dd>
+          </dl></div>
+          <div><h3>Para elegir</h3><dl>
+            <dt>Descubrir</dt><dd>Estados de ánimo, géneros, décadas y personas, con cuánto coincide cada título con tus gustos.</dd>
+            <dt>Universos</dt><dd>Sagas enteras en orden, con lo que ya viste marcado.</dd>
+            <dt>Mi lista y Elegir juntos</dt><dd>Lo que guardaste, con lo mejor para esta noche primero, y una votación desde el teléfono de cada uno.</dd>
+          </dl></div>
+          <div><h3>Para ver</h3><dl>
+            <dt>Instant Play</dt><dd>Reproducir elige el stream en tu calidad y tu idioma, y lo empieza.</dd>
+            <dt>Subtítulos sincronizados</dt><dd>Corregidos con los tiempos del video que se está reproduciendo.</dd>
+            <dt>A continuación</dt><dd>Tres títulos parecidos cuando termina una película o una serie.</dd>
+          </dl></div>
+          <div><h3>Todo el año</h3><dl>
+            <dt>Un solo historial</dt><dd>Stremio, Trakt y Simkl en un solo Seguir viendo, sin duplicados.</dd>
+            <dt>Lumos Ambient</dt><dd>Un protector de pantalla con las imágenes de lo que ves, o la letra de la canción que suena.</dd>
+            <dt>Wrapped</dt><dd>Tu año en películas y series, listo para compartir.</dd>
+          </dl></div>
+        </div>
+        <p class="under">Películas, Series, Descubrir y tus recomendaciones necesitan una clave gratis de TMDB, que además trae los logos y las sinopsis en tu idioma. La TV muestra un código para agregarla desde tu teléfono.</p>
+        <p class="under"><a class="btn btn-glass" href="features/">Todas las funciones, explicadas</a></p>
+      </div>
+    </section>
+
     <!-- Pricing -->
     <section id="pricing">
       <div class="wrap">
@@ -1020,6 +1181,7 @@
               <li><b>Tus apps</b>, las entradas HDMI y el botón de inicio del control</li>
               <li><b>Perfiles</b>, y perfiles de niños con límite de tiempo</li>
               <li><b>Seguir viendo</b> y Buscar</li>
+              <li><b>Tres estilos de tarjeta</b>, fila por fila</li>
               <li><b>Saltar intros y resúmenes</b>, Siguiente episodio</li>
               <li><b>YouTube</b>, con tus canales e intereses</li>
             </ul>
@@ -1027,7 +1189,7 @@
           </div>
           <div class="plan max">
             <h3>Lumos Maxima</h3>
-            <p class="sub">Todo lo de Lumos Básico y además esto, con un solo pago.</p>
+            <p class="sub">Todo lo de Lumos Básico y todo esto, con un solo pago.</p>
             <div class="price"><b>US$9.99</b><s>US$17.99</s><em>Precio de lanzamiento</em></div>
             <p class="note">Un solo pago, de por vida, en hasta dos TV. Desbloquéalo desde Ajustes en tu TV.</p>
             <ul class="ticks perks">
@@ -1047,13 +1209,13 @@
     <section id="install" style="padding-top:40px">
       <div class="wrap">
         <div class="head">
-          <h2>Dos minutos, sin computadora.</h2>
+          <h2>Se instala en dos minutos, sin computadora.</h2>
         </div>
         <div class="steps">
           <div class="step"><h3>Consigue Lumos Setup</h3><p>En tu TV, abre la app <b>Downloader</b> e ingresa el código <b>5170614</b>. O ingresa <b>lumostv.app/LumosSetup.apk</b> en cualquier app de descargas, o envía el archivo desde tu teléfono.</p></div>
           <div class="step"><h3>Instala Lumos</h3><p>Abre Lumos Setup y presiona Install Lumos. Instala la última versión como lo hace una tienda de apps, así que el botón de inicio funciona en cualquier TV.</p></div>
           <div class="step"><h3>Configúralo</h3><p>Abre Lumos y escanea el código QR de bienvenida para configurarlo desde tu teléfono. Conecta Stremio, Trakt o Simkl si los usas.</p></div>
-          <div class="step"><h3>Hazlo tu inicio</h3><p>Ajustes › Pantalla de inicio › El botón Inicio abre Lumos. Tu launcher original sigue instalado, intacto.</p></div>
+          <div class="step"><h3>Ponlo como pantalla de inicio</h3><p>Ajustes › Pantalla de inicio › El botón Inicio abre Lumos. Tu launcher original sigue instalado, intacto.</p></div>
         </div>
       </div>
     </section>
@@ -1110,7 +1272,7 @@
             <div class="wrow"><img src="../assets/v3/wall/13.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/14.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/08.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/15.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/12.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/16.webp" alt="" width="436" height="244" loading="lazy" /></div>
             <div class="wrow"><img src="../assets/v3/wall/09.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/10.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/01.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/06.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/07.webp" alt="" width="436" height="244" loading="lazy" /><img src="../assets/v3/wall/11.webp" alt="" width="436" height="244" loading="lazy" /></div>
           </div></div>
-          <h2>Dale a tu TV una mejor primera pantalla.</h2>
+          <h2>Dale a tu TV una mejor pantalla de inicio.</h2>
           <p>Descarga gratis. Siete días de todo incluido, y después decides.</p>
           <p class="dl-code">En tu TV: abre <b>Downloader</b> e ingresa <b class="code">5170614</b></p>
           <div class="cta">
@@ -1233,6 +1395,22 @@
     };
     steps.forEach((s, k) => s.addEventListener('click', () => showStep(k)));
     new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) showStep(pi); else clearTimeout(ptimer); }), { threshold: .3 }).observe(player);
+
+    // Rows: every few seconds one of them changes its look, and the open poster moves on
+    const plane = document.getElementById('rowplane'), rks = [...plane.querySelectorAll('.rk')], looks = ['w', 'o', 'p'];
+    let rk = 0, rowsOn = false;
+    new IntersectionObserver(es => { rowsOn = es[0].isIntersecting; }).observe(plane);
+    every(2600, () => {
+      if (!rowsOn || document.hidden) return;
+      rks.forEach((r, k) => {
+        r.classList.toggle('at', k === rk);
+        if (k === rk) { const now = looks.findIndex(x => r.classList.contains(x)); r.classList.replace(looks[now], looks[(now + 1) % 3]); return; }
+        if (!r.classList.contains('o')) return;
+        const c = [...r.querySelectorAll('.cd')], at = c.findIndex(x => x.classList.contains('open'));
+        c[at].classList.remove('open'); c[(at + 1) % 4].classList.add('open');
+      });
+      rk = (rk + 1) % rks.length;
+    });
 
     // Fast tile: a row gliding by
     const glide = document.getElementById('glide');

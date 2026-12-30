@@ -3,6 +3,7 @@
 Placeholders in the HTML: {root} is the home page of this language (links to other
 pages), {site} is the top of the site (images, CSS, the APK).
 """
+import features
 from site_common import ISSUES, collector
 
 LANG = "en"            # folder and hreflang
@@ -44,6 +45,20 @@ CORRECTIONS = (
 )
 
 PAGES, page = collector()
+
+
+# --------------------------------------------------------------------------- every feature
+page(
+    "features/",
+    'Everything Lumos does: every feature, free and in Lumos Maxima',
+    'Everything Lumos does',
+    "All the features of Lumos, the ad-free home screen for Android TV and Google TV: what's free and what comes with Lumos Maxima, explained one by one.",
+    features.body('en', """
+<p class="lede">All of it in one place. What has no mark is in Lumos Basic, which is free forever. What says <span class="mx">Maxima</span> comes with the one-time upgrade: $9.99, for life, on up to two TVs. Every install starts with seven days of everything.</p>
+<p>Movies, Series, Discover, your picks and kids' profiles need a key from TMDB, the database the artwork and story lines come from. It's free, and the TV shows a code to add it from your phone. Playing in Stremio needs your own Stremio with your addons: Lumos doesn't provide any.</p>
+"""),
+    [('Features', None)],
+)
 
 
 # --------------------------------------------------------------------------- compare hub
@@ -395,7 +410,7 @@ page(
 <p>If the subtitles run early or late for that stream, Lumos also corrects them. The guide on <a href="{root}guides/stremio-subtitles-out-of-sync/">subtitles out of sync</a> explains how, and when it can't.</p>
 <p>It only uses the addons you already have in Stremio. Lumos does not provide streams or addons of its own. If you prefer to choose, a setting makes Play always open the stream list instead.</p>
 
-<figure><img src="{site}assets/v3/home-hawkeye-960.webp" alt="Lumos Home with a series in focus and a Continue watching row" width="960" height="540" loading="lazy" /><figcaption>Continue watching on Lumos Home, read from the Stremio library.</figcaption></figure>
+<figure><img src="{site}assets/v3/home-continue-960.webp" alt="Lumos Home with a series in focus and a Continue watching row" width="960" height="540" loading="lazy" /><figcaption>Continue watching on Lumos Home, read from the Stremio library.</figcaption></figure>
 
 <h2>Skip intro, skip recap and next episode</h2>
 <p>While Stremio is playing, Lumos shows a small Skip button over the player at the right moment. This is how it works:</p>

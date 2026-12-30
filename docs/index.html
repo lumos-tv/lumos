@@ -24,7 +24,7 @@
   <meta property="og:image" content="https://lumostv.app/assets/v3/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="The Lumos home screen on a TV: full-bleed artwork, title logo and a Picked for you row" />
+  <meta property="og:image:alt" content="The Lumos home screen on a TV: a series on the whole screen, with a Continue watching row" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Lumos: an ad-free home screen for Android TV and Google TV" />
   <meta name="twitter:description" content="A home screen for Android TV and Google TV with no ads. Recommendations are worked out on the TV, everyone gets a profile, the kids too, and Stremio gets skip intro." />
@@ -421,7 +421,7 @@
       .flow { display: none; }
       .steps, .perks { grid-template-columns: 1fr; }
       .tile, .sync, .openin { padding: 24px; }
-      .seek .box { min-width: 0; }
+      .seek .box { min-width: 0; padding: 12px 16px; margin-bottom: 34px; }
       .skipbtn, .nextep { bottom: 24%; transform-origin: right bottom; scale: .8; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -576,6 +576,85 @@
       .wall.back .plane { gap: 18px; } .wall.back .wrow img { width: 300px; }
     }
     @media (prefers-reduced-motion: reduce) { .wrow { animation: none; } }
+    /* Screens beside a text stand in space, like the one at the top */
+    .split .tv { perspective: 1500px; }
+    .split .tv-frame { padding: 0; background: none; border-radius: 12px; transform: rotateY(-15deg) rotateX(5deg); box-shadow: 0 0 0 1px rgba(239,237,232,.1), 0 46px 90px rgba(0,0,0,.6); }
+    .split.rev .tv-frame { transform: rotateY(15deg) rotateX(5deg); }
+    .split .tv-screen { border-radius: 12px; }
+    .split .tv-stand { display: none; }
+    .copy > p.fine { font-size: 15px; color: var(--faint); margin: 20px 0 22px; }
+    .under { max-width: 680px; margin: 36px auto 0; text-align: center; color: var(--muted); text-wrap: pretty; }
+
+    /* Subtitles in sync: the scene, and its two tracks floating in front */
+    .subs { position: relative; perspective: 1500px; padding-bottom: 96px; }
+    .still { position: relative; transform: rotateY(-15deg) rotateX(5deg); border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 1px rgba(239,237,232,.1), 0 46px 90px rgba(0,0,0,.6); }
+    .still img { width: 100%; }
+    .still::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.6)); }
+    .still p { position: absolute; z-index: 1; left: 0; right: 0; bottom: 27%; text-align: center; font-size: clamp(16px, 1.7vw, 24px); font-weight: 600; text-shadow: 0 1px 3px #000, 0 0 12px rgba(0,0,0,.8); }
+    .tracks { position: absolute; left: -6%; right: 9%; bottom: 0; padding: 20px 24px 22px; border-radius: 14px; background: rgba(20,20,23,.94); box-shadow: 0 0 0 1px rgba(239,237,232,.12), 0 34px 70px rgba(0,0,0,.6); transform: rotateY(-15deg) rotateX(5deg) translateZ(70px); }
+    .trk { display: grid; grid-template-columns: 118px 1fr; align-items: center; gap: 14px; }
+    .trk + .trk { margin-top: 12px; }
+    .trk b { font-size: 14px; font-weight: 500; color: var(--muted); }
+    .ln { position: relative; height: 26px; border-radius: 6px; background: rgba(239,237,232,.05); overflow: hidden; }
+    .ln i { position: absolute; top: 4px; bottom: 4px; border-radius: 4px; background: rgba(239,237,232,.34); }
+    .sub .ln i { background: var(--gold); animation: insync 7s var(--ease) infinite; }
+    @keyframes insync { 0%, 24% { transform: translateX(var(--d)); opacity: .55; } 44%, 92% { transform: none; opacity: 1; } 100% { transform: translateX(var(--d)); opacity: .55; } }
+    .tag { position: absolute; right: 24px; top: -15px; padding: 5px 12px; border-radius: 8px; font-size: 13.5px; font-weight: 600; color: #15130e; background: var(--gold); animation: tagin 7s ease infinite; }
+    @keyframes tagin { 0%, 32% { opacity: 0; transform: translateY(6px); } 44%, 92% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+    /* Rows that change how they look */
+    #rows { padding-bottom: 110px; }
+    #rows .head { margin-bottom: 0; }
+    .rowstage { height: 720px; perspective: 1700px; pointer-events: none; -webkit-mask: linear-gradient(transparent, #000 14%, #000 84%, transparent); mask: linear-gradient(transparent, #000 14%, #000 84%, transparent); overflow: hidden; }
+    .rp { display: grid; gap: 26px; width: max-content; margin: 64px 0 0 max(-40px, calc((100vw - 1500px) / 2)); transform: rotateX(20deg) rotateY(-14deg) rotateZ(5deg); transform-origin: 30% 40%; }
+    .rk p { font-size: 17px; margin-bottom: 10px; color: var(--faint); }
+    .rk p b { font-weight: 600; color: var(--text); margin-right: 8px; }
+    .rk p span { display: none; }
+    .rk.w .sw, .rk.o .so, .rk.p .sp { display: inline; }
+    .rc { display: flex; gap: 14px; height: 172px; }
+    .cd { position: relative; flex: none; height: 172px; width: 115px; border-radius: 10px; overflow: hidden; background: #17181c; transition: width .8s var(--ease), box-shadow .5s; }
+    .rk.w .cd, .rk.o .cd.open { width: 306px; }
+    .rk.at .cd.open { box-shadow: 0 0 0 3px #efede8; }
+    .cd img { position: absolute; top: 0; left: 50%; height: 172px; max-width: none; transform: translateX(-50%); transition: opacity .6s; }
+    .cd img.w { width: 306px; opacity: 0; object-fit: cover; }
+    .cd img.p { left: 0; width: 100%; transform: none; object-fit: cover; }
+    .rk.w .cd img.w, .rk.o .cd.open img.w { opacity: 1; }
+    .rk.w .cd img.p, .rk.o .cd.open img.p { opacity: 0; }
+
+    /* Lumos Maxima: three screens in space, then what it adds */
+    #maxima { padding-bottom: 40px; }
+    .planes { position: relative; height: 470px; perspective: 1600px; }
+    .planes img { position: absolute; width: 54%; border-radius: 12px; box-shadow: 0 0 0 1px rgba(239,237,232,.12), 0 46px 90px rgba(0,0,0,.65); }
+    .planes .a { left: -3%; top: 40px; transform: rotateY(24deg) rotateX(4deg) translateZ(-120px); }
+    .planes .c { right: -3%; top: 40px; transform: rotateY(-24deg) rotateX(4deg) translateZ(-120px); }
+    .planes .b { left: 23%; top: 88px; z-index: 1; transform: rotateX(6deg); }
+    .adds { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 34px; margin-top: 40px; }
+    .adds h3 { font-family: var(--serif); font-weight: 400; font-size: 28px; letter-spacing: -.01em; padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+    .adds dt { font-weight: 600; font-size: 16px; }
+    .adds dd { color: var(--muted); font-size: 15px; line-height: 1.55; margin: 3px 0 20px; text-wrap: pretty; }
+    @media (max-width: 1080px) {
+      .subs { max-width: 720px; }
+      .tracks { left: 0; right: 4%; }
+      .adds { grid-template-columns: 1fr 1fr; gap: 26px 34px; }
+      .planes { height: 44vw; }
+      .planes .b { top: 7vw; } .planes .a, .planes .c { top: 1vw; }
+    }
+    @media (max-width: 640px) {
+      .split .tv-frame { transform: rotateY(-9deg) rotateX(4deg); } .split.rev .tv-frame { transform: rotateY(9deg) rotateX(4deg); }
+      .ov .found span:last-child { display: none; }
+      .subs { padding-bottom: 142px; }
+      .still, .tracks { transform: rotateY(-9deg) rotateX(4deg); }
+      .still p { bottom: 20%; font-size: 15px; }
+      .tracks { padding: 16px 16px 18px; right: 0; }
+      .trk { grid-template-columns: 1fr; gap: 6px; }
+      .rowstage { height: 470px; }
+      .rp { margin-top: 60px; margin-left: -16px; gap: 18px; }
+      .rc, .cd, .cd img { height: 108px; } .cd { width: 72px; } .rk.w .cd, .rk.o .cd.open, .cd img.w { width: 192px; }
+      .rc { gap: 10px; } .rk p { font-size: 15px; margin-bottom: 7px; }
+      .adds { grid-template-columns: 1fr; }
+      .planes { height: 58vw; margin-inline: -6px; } .planes img { width: 74%; } .planes .b { left: 13%; top: 13vw; } .planes .a { left: -16%; } .planes .c { right: -16%; }
+    }
+    @media (prefers-reduced-motion: reduce) { .sub .ln i, .tag { animation: none; } }
   </style>
 </head>
 <body>
@@ -589,7 +668,7 @@
         </svg><span style="font-size:26px;margin-left:-1px">umos</span>
       </a>
       <div class="nav-links">
-        <a href="#why">Features</a>
+        <a href="features/">Features</a>
         <a href="#stremio">Stremio</a>
         <a href="compare/">Compare</a>
         <a href="guides/">Guides</a>
@@ -619,11 +698,11 @@
       <div class="stage" id="stage" role="img" aria-label="The Lumos home screen on a TV, changing between titles">
         <div class="rig" id="rig">
           <div class="slab">
-            <img class="shot on" src="assets/v3/home-picked.webp" alt="" width="1600" height="900" />
-            <img class="shot" src="assets/v3/home-peacemaker.webp" alt="" width="1600" height="900" />
-            <img class="shot" src="assets/v3/home-hawkeye.webp" alt="" width="1600" height="900" loading="lazy" />
-            <img class="shot" src="assets/v3/home-lanterns.webp" alt="" width="1600" height="900" loading="lazy" />
-            <img class="shot" src="assets/v3/home-boys.webp" alt="" width="1600" height="900" loading="lazy" />
+            <img class="shot on" src="assets/v3/home-now.webp" alt="" width="1600" height="900" />
+            <img class="shot" src="assets/v3/home-apps.webp" alt="" width="1600" height="900" />
+            <img class="shot" src="assets/v3/home-picked.webp" alt="" width="1600" height="900" loading="lazy" />
+            <img class="shot" src="assets/v3/home-continue.webp" alt="" width="1600" height="900" loading="lazy" />
+            <img class="shot" src="assets/v3/home-services.webp" alt="" width="1600" height="900" loading="lazy" />
           </div>
         </div>
       </div>
@@ -636,25 +715,95 @@
       <div class="wrap">
         <div class="head">
           <h2>The title you're on gets the whole screen.</h2>
-          <p>You see its artwork, its logo, the ratings and a line about the story. There are no banners for things you didn't ask about, and you decide which rows appear and in what order.</p>
+          <p>You see its artwork, its logo, the ratings and a line about the story. There are no ads and no banners for things you didn't ask about.</p>
         </div>
         <div class="cinema">
           <div class="tv">
             <div class="tv-glow"></div>
             <div class="tv-frame"><div class="tv-screen" id="cinema">
-              <img class="fade on" src="assets/v3/home-hawkeye.webp" srcset="assets/v3/home-hawkeye-960.webp 960w, assets/v3/home-hawkeye.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="Lumos Home with Hawkeye in full-bleed artwork" width="1600" height="900" loading="lazy" />
-              <img class="fade" src="assets/v3/home-lanterns.webp" srcset="assets/v3/home-lanterns-960.webp 960w, assets/v3/home-lanterns.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="Lumos Home with Lanterns" width="1600" height="900" loading="lazy" />
-              <img class="fade" src="assets/v3/home-apps.webp" srcset="assets/v3/home-apps-960.webp 960w, assets/v3/home-apps.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="Lumos Home with your apps and Picked for you" width="1600" height="900" loading="lazy" />
-              <img class="fade" src="assets/v3/home-peacemaker.webp" srcset="assets/v3/home-peacemaker-960.webp 960w, assets/v3/home-peacemaker.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="Lumos Home with Peacemaker and Continue watching" width="1600" height="900" loading="lazy" />
+              <img class="fade on" src="assets/v3/home-continue.webp" srcset="assets/v3/home-continue-960.webp 960w, assets/v3/home-continue.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="Lumos Home with Continue watching and the title in focus across the whole screen" width="1600" height="900" loading="lazy" />
+              <img class="fade" src="assets/v3/home-picked.webp" srcset="assets/v3/home-picked-960.webp 960w, assets/v3/home-picked.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="The Picked for you row on Lumos Home" width="1600" height="900" loading="lazy" />
+              <img class="fade" src="assets/v3/home-apps.webp" srcset="assets/v3/home-apps-960.webp 960w, assets/v3/home-apps.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="Your apps on Lumos Home: Stremio, Netflix, Disney+, Spotify, YouTube, live TV and an HDMI input" width="1600" height="900" loading="lazy" />
+              <img class="fade" src="assets/v3/home-services.webp" srcset="assets/v3/home-services-960.webp 960w, assets/v3/home-services.webp 1600w" sizes="(max-width: 1080px) 100vw, 1020px" alt="A Home row with the new releases on your streaming services" width="1600" height="900" loading="lazy" />
             </div></div>
             <div class="tv-stand"></div>
           </div>
         </div>
         <div class="three">
           <div class="mini"><b>Artwork first</b><span>Full-bleed backdrops and title logos that change as you move.</span></div>
-          <div class="mini"><b>Rows you choose</b><span>Turn rows on or off and put them in your order, on Home, Movies and Series.</span></div>
-          <div class="mini"><b>Trailers behind Home</b><span>Let a preview play behind the title you're on.</span></div>
+          <div class="mini"><b>Your apps in one row</b><span>Streaming, live TV and the TV's HDMI inputs, in the order you like.</span></div>
+          <div class="mini"><b>Trailers behind Home</b><span>The title you're on starts playing behind the rows. Part of Lumos Maxima.</span></div>
         </div>
+      </div>
+    </section>
+
+    <!-- 5. Built for Stremio -->
+    <section class="stremio" id="stremio">
+      <div class="wrap">
+        <div class="head">
+          <h2>Stremio, on your TV's home screen.</h2>
+          <p>What you left halfway in Stremio is the first thing you see when the TV turns on. Skip intro and Skip recap appear over the player, and the next episode is lined up at the credits. All of that is free, and skipping also works in Stremio Origin and Nuvio. With Lumos Maxima, Play goes straight to the video, and your addons' catalogs can be rows on Home.</p>
+        </div>
+        <div class="player-wrap" id="playerBox">
+          <div class="steps-list" role="tablist" aria-label="Playback features">
+            <button class="st on" role="tab" aria-selected="true"><strong>Instant Play</strong><small>The best stream, picked for you in one press.</small><span class="bar"></span></button>
+            <button class="st" role="tab" aria-selected="false"><strong>Skip recap</strong><small>"Previously on" gone in one press, or automatically.</small><span class="bar"></span></button>
+            <button class="st" role="tab" aria-selected="false"><strong>Skip intro</strong><small>Straight back to the story.</small><span class="bar"></span></button>
+            <button class="st" role="tab" aria-selected="false"><strong>Next episode</strong><small>Rolls on at the credits. Up next for movies too.</small><span class="bar"></span></button>
+          </div>
+          <div class="player" id="player" aria-hidden="true">
+            <div class="bd"></div><div class="shade"></div>
+            <div class="ttl"><b>The Boys</b><span>Season 4 · Episode 3</span></div>
+            <div class="ov seek on"><div class="box"><small>Instant Play</small><div class="line"><span class="spin"></span><span class="l1">Finding the best stream…</span><span class="l2">Playing in 4K HDR</span></div><div class="found"><span>✓ Best match</span><span>4K</span><span>HDR</span><span>English</span><span>5.1</span></div></div></div>
+            <div class="ov skipbtn" data-o="1"><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg>Skip recap</div>
+            <div class="ov skipbtn" data-o="2"><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg>Skip intro</div>
+            <div class="ov nextep" data-o="3"><div class="thumb"></div><div><b>Next episode</b><span>Season 4 · Episode 4</span></div><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg></div>
+            <div class="bottom"><div class="prog"><i id="prog"></i></div><div class="times"><span id="tnow">0:00</span><span>1:01:12</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtitles in sync -->
+    <section id="subtitles">
+      <div class="wrap split">
+        <div class="copy">
+          <h2>Subtitles that keep up with the video.</h2>
+          <p>Subtitles made for another copy of a movie start early, run late, or drift further off as it plays. Lumos compares their times with the ones in your video and puts every line back in its place, without holding up the start.</p>
+          <ul class="ticks">
+            <li>It fixes a constant delay, a different speed and different cuts</li>
+            <li>In the language you choose, and a second one for when there's nothing in the first</li>
+            <li>In the player's list, it's the one called <b>Lumos · Sync</b></li>
+          </ul>
+          <p class="fine">Part of Lumos Maxima, in the official Stremio app. The video has to bring its own subtitles, in any language, for Lumos to compare with.</p>
+          <p><a class="btn btn-glass" href="guides/stremio-subtitles-out-of-sync/">How it works, and when it can't</a></p>
+        </div>
+        <div class="subs" id="subs" aria-hidden="true">
+          <div class="still"><img src="assets/v3/subs-still.webp" alt="" width="1200" height="675" loading="lazy" /><p>I told you we'd make it.</p></div>
+          <div class="tracks">
+            <div class="trk"><b>What they say</b><div class="ln"><i style="left:3%;width:13%"></i><i style="left:21%;width:20%"></i><i style="left:47%;width:9%"></i><i style="left:61%;width:16%"></i><i style="left:83%;width:12%"></i></div></div>
+            <div class="trk sub"><b>Subtitles</b><div class="ln"><i style="left:3%;width:13%;--d:58%"></i><i style="left:21%;width:20%;--d:44%"></i><i style="left:47%;width:9%;--d:112%"></i><i style="left:61%;width:16%;--d:72%"></i><i style="left:83%;width:12%;--d:108%"></i></div></div>
+            <span class="tag">Lumos · Sync</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Each row its own way -->
+    <section id="rows" class="has-wall">
+      <div class="wrap">
+        <div class="head">
+          <h2>Every row can look its own way.</h2>
+          <p>Wide cards for what you're watching, posters for what's trending, or posters that open when you stop on them. Pick one look for everything, or go row by row. It's in the free version.</p>
+        </div>
+      </div>
+      <div class="rowstage" aria-hidden="true"><div class="rp" id="rowplane">
+          <div class="rk o at"><p><b>Picked for you</b> <span class="sw">Wide</span><span class="so">Poster that opens</span><span class="sp">Poster</span></p><div class="rc"><div class="cd open"><img class="w" src="assets/v3/rows/silo-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/silo-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/andor-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/andor-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/arcane-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/arcane-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/shogun-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/shogun-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/chernobyl-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/chernobyl-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/barbie-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/barbie-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/fallout-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/fallout-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/tlou-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/tlou-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/oppenheimer-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/oppenheimer-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/johnwick-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/johnwick-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/dark-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/dark-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/peaky-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/peaky-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/succession-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/succession-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/blade-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/blade-p.webp" alt="" width="260" height="390" loading="lazy" /></div></div></div>
+          <div class="rk w"><p><b>Continue watching</b> <span class="sw">Wide</span><span class="so">Poster that opens</span><span class="sp">Poster</span></p><div class="rc"><div class="cd open"><img class="w" src="assets/v3/rows/oppenheimer-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/oppenheimer-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/johnwick-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/johnwick-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/dark-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/dark-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/peaky-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/peaky-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/succession-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/succession-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/blade-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/blade-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/silo-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/silo-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/andor-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/andor-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/arcane-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/arcane-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/shogun-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/shogun-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/chernobyl-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/chernobyl-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/barbie-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/barbie-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/fallout-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/fallout-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/tlou-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/tlou-p.webp" alt="" width="260" height="390" loading="lazy" /></div></div></div>
+          <div class="rk p"><p><b>Trending today</b> <span class="sw">Wide</span><span class="so">Poster that opens</span><span class="sp">Poster</span></p><div class="rc"><div class="cd open"><img class="w" src="assets/v3/rows/chernobyl-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/chernobyl-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/barbie-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/barbie-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/fallout-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/fallout-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/tlou-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/tlou-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/oppenheimer-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/oppenheimer-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/johnwick-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/johnwick-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/dark-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/dark-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/peaky-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/peaky-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/succession-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/succession-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/blade-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/blade-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/silo-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/silo-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/andor-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/andor-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/arcane-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/arcane-p.webp" alt="" width="260" height="390" loading="lazy" /></div><div class="cd"><img class="w" src="assets/v3/rows/shogun-w.webp" alt="" width="480" height="270" loading="lazy" /><img class="p" src="assets/v3/rows/shogun-p.webp" alt="" width="260" height="390" loading="lazy" /></div></div></div>
+      </div></div>
+      <div class="wrap">
+        <p class="under">With Lumos Maxima you also choose which rows appear, in what order and on which tab, and Movies and Series get rows of their own.</p>
       </div>
     </section>
 
@@ -679,7 +828,7 @@
           </div>
           <div class="tv">
             <div class="tv-glow" style="background:radial-gradient(closest-side, rgba(200,110,50,.24), transparent)"></div>
-            <div class="tv-frame"><div class="tv-screen"><img src="assets/v3/universes.webp" srcset="assets/v3/universes-960.webp 960w, assets/v3/universes.webp 1600w" sizes="(max-width: 1080px) 100vw, 620px" alt="Universes in Lumos: Dune, The Godfather, John Wick and more, with how many you've watched" width="1600" height="900" loading="lazy" /></div></div>
+            <div class="tv-frame"><div class="tv-screen"><img src="assets/v3/universes.webp" srcset="assets/v3/universes-960.webp 960w, assets/v3/universes.webp 1600w" sizes="(max-width: 1080px) 100vw, 620px" alt="Universes in Lumos: Dune, The Godfather, Toy Story and more, with how many you've watched" width="1600" height="900" loading="lazy" /></div></div>
             <div class="tv-stand"></div>
           </div>
         </div>
@@ -690,7 +839,7 @@
     <section class="has-wall" style="padding-top:20px">
       <div class="wrap split">
         <div class="copy">
-          <h2>It learns what you like, on the TV.</h2>
+          <h2>Lumos learns what you like.</h2>
           <p>Lumos looks at what you finish, what you mark as loved and what you drop halfway. From that it builds rows such as Picked for you, Because you watched, Hidden gems and New on your services. All of this is computed on the TV. There is no Lumos account and no server, so your history is never uploaded.</p>
           <ul class="ticks">
             <li>To tune it faster, swipe through your recent watches on your phone</li>
@@ -711,7 +860,7 @@
       <div class="wrap">
         <div class="split rev">
           <div class="copy">
-            <h2>For the nights you can't decide.</h2>
+            <h2>Find something for the mood you're in.</h2>
             <p>Discover lets you browse by mood, from a cozy night in to a proper mind-bender. You can also filter by genre, decade, rating, runtime or cast.</p>
             <ul class="ticks">
               <li>Each title shows a match score based on your taste</li>
@@ -720,7 +869,7 @@
           </div>
           <div class="tv">
             <div class="tv-glow" style="background:radial-gradient(closest-side, rgba(70,170,120,.28), transparent)"></div>
-            <div class="tv-frame"><div class="tv-screen"><img src="assets/v3/discover.webp" srcset="assets/v3/discover-960.webp 960w, assets/v3/discover.webp 1600w" sizes="(max-width: 1080px) 100vw, 620px" alt="Lumos Discover with moods, a match score and filters" width="1600" height="900" loading="lazy" /></div></div>
+            <div class="tv-frame"><div class="tv-screen"><img src="assets/v3/discover.webp" srcset="assets/v3/discover-960.webp 960w, assets/v3/discover.webp 1600w" sizes="(max-width: 1080px) 100vw, 620px" alt="Lumos Discover with moods, filters and movies for you" width="1600" height="900" loading="lazy" /></div></div>
             <div class="tv-stand"></div>
           </div>
         </div>
@@ -784,44 +933,17 @@
       </div>
     </section>
 
-    <!-- 5. Built for Stremio -->
-    <section class="stremio" id="stremio">
-      <div class="wrap">
-        <div class="head">
-          <h2>Made for people who watch with Stremio.</h2>
-          <p>Play picks a stream that fits your quality and language, and subtitles that run early or late are put back in time with the video. Skip intro and Skip recap appear over the player, and the next episode is lined up at the credits. Skipping is free and also works in Stremio Origin and Nuvio. Instant Play and the subtitles in sync come with Lumos Maxima.</p>
-        </div>
-        <div class="player-wrap" id="playerBox">
-          <div class="steps-list" role="tablist" aria-label="Playback features">
-            <button class="st on" role="tab" aria-selected="true"><strong>Instant Play</strong><small>The best stream, picked for you in one press.</small><span class="bar"></span></button>
-            <button class="st" role="tab" aria-selected="false"><strong>Skip recap</strong><small>"Previously on" gone in one press, or automatically.</small><span class="bar"></span></button>
-            <button class="st" role="tab" aria-selected="false"><strong>Skip intro</strong><small>Straight back to the story.</small><span class="bar"></span></button>
-            <button class="st" role="tab" aria-selected="false"><strong>Next episode</strong><small>Rolls on at the credits. Up next for movies too.</small><span class="bar"></span></button>
-          </div>
-          <div class="player" id="player" aria-hidden="true">
-            <div class="bd"></div><div class="shade"></div>
-            <div class="ttl"><b>The Boys</b><span>Season 4 · Episode 3</span></div>
-            <div class="ov seek on"><div class="box"><small>Instant Play</small><div class="line"><span class="spin"></span><span class="l1">Finding the best stream…</span><span class="l2">Playing in 4K HDR</span></div><div class="found"><span>✓ Best match</span><span>4K</span><span>HDR</span><span>English</span><span>5.1</span></div></div></div>
-            <div class="ov skipbtn" data-o="1"><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg>Skip recap</div>
-            <div class="ov skipbtn" data-o="2"><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg>Skip intro</div>
-            <div class="ov nextep" data-o="3"><div class="thumb"></div><div><b>Next episode</b><span>Season 4 · Episode 4</span></div><svg class="ring" viewBox="0 0 26 26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" cx="13" cy="13" r="11"/></svg></div>
-            <div class="bottom"><div class="prog"><i id="prog"></i></div><div class="times"><span id="tnow">0:00</span><span>1:01:12</span></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- 5b. Streaming apps -->
     <section id="apps" style="padding-top:40px">
       <div class="wrap split">
         <div class="copy">
-          <h2>Netflix, Disney+ and your other apps, too.</h2>
+          <h2>It works with Netflix, Disney+ and your other apps.</h2>
           <p>You don't need Stremio. A title opens in the streaming app that has it, and an episode opens on that episode in Netflix, Disney+, Prime Video, Apple TV and Hulu, not on the first one. What you left halfway in Disney+ or Netflix shows up in Continue watching, with Lumos's artwork, and resumes in that app.</p>
           <ul class="ticks">
             <li>A title's page lets you choose which app opens it</li>
             <li>Finish something you started from Lumos and it counts as watched</li>
             <li>A row shows what's new on your services</li>
-            <li>The TV's HDMI inputs are there too, next to your apps, by the name of what's plugged in</li>
+            <li>The TV's HDMI inputs appear next to your apps, by the name of what's plugged in</li>
           </ul>
         </div>
         <div class="openin" aria-hidden="true">
@@ -874,7 +996,7 @@
         </div>
         <div class="split rev" style="margin-top:88px">
           <div class="copy">
-            <h2>The kids get one made for their age.</h2>
+            <h2>Kids' profiles, made for their age.</h2>
             <p>Choose their age and they see only the movies and series that suit it. Profiles and kids' profiles are in the free version. A kids' profile needs a free TMDB key, and the TV shows a code to add it from your phone.</p>
             <ul class="ticks">
               <li>Only the apps you choose open, and new ones stay blocked</li>
@@ -910,6 +1032,45 @@
       </div>
     </section>
 
+    <!-- What Lumos Maxima adds -->
+    <section id="maxima" class="has-wall">
+      <div class="wrap">
+        <div class="head">
+          <h2>What Lumos Maxima adds.</h2>
+          <p>A Home worked out from your own taste, more ways to find something, and a Play button that goes straight to the video. Every install starts with seven days of all of it.</p>
+        </div>
+        <div class="planes" aria-hidden="true">
+          <img class="a" src="assets/v3/discover.webp" srcset="assets/v3/discover-960.webp 960w, assets/v3/discover.webp 1600w" sizes="(max-width: 640px) 80vw, 620px" alt="" width="1600" height="900" loading="lazy" />
+          <img class="b" src="assets/v3/home-picked.webp" srcset="assets/v3/home-picked-960.webp 960w, assets/v3/home-picked.webp 1600w" sizes="(max-width: 640px) 80vw, 620px" alt="" width="1600" height="900" loading="lazy" />
+          <img class="c" src="assets/v3/universes.webp" srcset="assets/v3/universes-960.webp 960w, assets/v3/universes.webp 1600w" sizes="(max-width: 640px) 80vw, 620px" alt="" width="1600" height="900" loading="lazy" />
+        </div>
+        <div class="adds">
+          <div><h3>On Home</h3><dl>
+            <dt>Rows made for you</dt><dd>Picked for you, Because you watched, Hidden gems, a director you love, what suits a rainy evening.</dd>
+            <dt>Home in your order</dt><dd>Turn rows on or off and move them, on Home, Movies and Series. Your Stremio addons' catalogs can be rows too.</dd>
+            <dt>Trailers behind Home</dt><dd>Up to 4K if you choose it, with or without sound.</dd>
+          </dl></div>
+          <div><h3>Choosing</h3><dl>
+            <dt>Discover</dt><dd>Moods, genres, decades and people, and how well each title matches your taste.</dd>
+            <dt>Universes</dt><dd>Whole sagas in order, with what you've seen marked.</dd>
+            <dt>Watchlist and Pick together</dt><dd>What you saved, with tonight's best first, and a vote from everyone's phone.</dd>
+          </dl></div>
+          <div><h3>Watching</h3><dl>
+            <dt>Instant Play</dt><dd>Play picks the stream in your quality and language, and starts it.</dd>
+            <dt>Subtitles in sync</dt><dd>Corrected against the times of the video that's playing.</dd>
+            <dt>Up next</dt><dd>Three titles like it when a movie or a series ends.</dd>
+          </dl></div>
+          <div><h3>All year round</h3><dl>
+            <dt>One history</dt><dd>Stremio, Trakt and Simkl in a single Continue watching, without duplicates.</dd>
+            <dt>Lumos Ambient</dt><dd>A screensaver with the artwork of what you watch, or the lyrics of the song that's playing.</dd>
+            <dt>Wrapped</dt><dd>Your year in movies and series, ready to share.</dd>
+          </dl></div>
+        </div>
+        <p class="under">Movies, Series, Discover and your picks need a free key from TMDB, which also brings logos and story lines in your language. The TV shows a code to add it from your phone.</p>
+        <p class="under"><a class="btn btn-glass" href="features/">Every feature, explained</a></p>
+      </div>
+    </section>
+
     <!-- Pricing -->
     <section id="pricing">
       <div class="wrap">
@@ -928,6 +1089,7 @@
               <li><b>Your apps</b>, HDMI inputs and the remote's Home button</li>
               <li><b>Profiles</b>, and kids' profiles with a time limit</li>
               <li><b>Continue watching</b> and Search</li>
+              <li><b>Three card styles</b>, row by row</li>
               <li><b>Skip intros and recaps</b>, Next episode</li>
               <li><b>YouTube</b> channels and interests</li>
             </ul>
@@ -935,7 +1097,7 @@
           </div>
           <div class="plan max">
             <h3>Lumos Maxima</h3>
-            <p class="sub">Everything in Lumos Basic, plus this, with one payment.</p>
+            <p class="sub">Everything in Lumos Basic and all of this, with one payment.</p>
             <div class="price"><b>$9.99</b><s>$17.99</s><em>Launch price</em></div>
             <p class="note">One payment, for life, on up to two TVs. Unlock it from Settings on your TV.</p>
             <ul class="ticks perks">
@@ -955,7 +1117,7 @@
     <section id="install" style="padding-top:40px">
       <div class="wrap">
         <div class="head">
-          <h2>Two minutes, no computer.</h2>
+          <h2>Install it in two minutes, without a computer.</h2>
         </div>
         <div class="steps">
           <div class="step"><h3>Get Lumos Setup</h3><p>On your TV, open the <b>Downloader</b> app and enter the code <b>5170614</b>. Or enter <b>lumostv.app/LumosSetup.apk</b> in any downloader, or send the file from your phone.</p></div>
@@ -1018,7 +1180,7 @@
             <div class="wrow"><img src="assets/v3/wall/13.webp" alt="" width="436" height="244" loading="lazy" /><img src="assets/v3/wall/14.webp" alt="" width="436" height="244" loading="lazy" /><img src="assets/v3/wall/08.webp" alt="" width="436" height="244" loading="lazy" /><img src="assets/v3/wall/15.webp" alt="" width="436" height="244" loading="lazy" /><img src="assets/v3/wall/12.webp" alt="" width="436" height="244" loading="lazy" /><img src="assets/v3/wall/16.webp" alt="" width="436" height="244" loading="lazy" /></div>
             <div class="wrow"><img src="assets/v3/wall/09.webp" alt="" width="436" height="244" loading="lazy" /><img src="assets/v3/wall/10.webp" alt="" width="436" height="244" loading="lazy" /><img src="assets/v3/wall/01.webp" alt="" width="436" height="244" loading="lazy" /><img src="assets/v3/wall/06.webp" alt="" width="436" height="244" loading="lazy" /><img src="assets/v3/wall/07.webp" alt="" width="436" height="244" loading="lazy" /><img src="assets/v3/wall/11.webp" alt="" width="436" height="244" loading="lazy" /></div>
           </div></div>
-          <h2>Give your TV a better first screen.</h2>
+          <h2>Give your TV a better home screen.</h2>
           <p>Free to download. Seven days of everything, then decide.</p>
           <p class="dl-code">On your TV: open <b>Downloader</b> and enter <b class="code">5170614</b></p>
           <div class="cta">
@@ -1141,6 +1303,22 @@
     };
     steps.forEach((s, k) => s.addEventListener('click', () => showStep(k)));
     new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) showStep(pi); else clearTimeout(ptimer); }), { threshold: .3 }).observe(player);
+
+    // Rows: every few seconds one of them changes its look, and the open poster moves on
+    const plane = document.getElementById('rowplane'), rks = [...plane.querySelectorAll('.rk')], looks = ['w', 'o', 'p'];
+    let rk = 0, rowsOn = false;
+    new IntersectionObserver(es => { rowsOn = es[0].isIntersecting; }).observe(plane);
+    every(2600, () => {
+      if (!rowsOn || document.hidden) return;
+      rks.forEach((r, k) => {
+        r.classList.toggle('at', k === rk);
+        if (k === rk) { const now = looks.findIndex(x => r.classList.contains(x)); r.classList.replace(looks[now], looks[(now + 1) % 3]); return; }
+        if (!r.classList.contains('o')) return;
+        const c = [...r.querySelectorAll('.cd')], at = c.findIndex(x => x.classList.contains('open'));
+        c[at].classList.remove('open'); c[(at + 1) % 4].classList.add('open');
+      });
+      rk = (rk + 1) % rks.length;
+    });
 
     // Fast tile: a row gliding by
     const glide = document.getElementById('glide');

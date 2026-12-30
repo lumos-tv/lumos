@@ -132,7 +132,7 @@ def render(lang, p):
 <header class="bar">
   <a class="wm" href="{root}" aria-label="{ui['home_aria']}">{WORDMARK}</a>
   <nav class="links" aria-label="{ui['nav_aria']}">
-    <a href="{root}#why">{ui['features']}</a>
+    <a href="{root}features/">{ui['features']}</a>
     <a href="{root}compare/">{ui['compare']}</a>
     <a href="{root}guides/">{ui['guides']}</a>
     <a class="btn" href="{site}LumosSetup.apk">{ui['download']}</a>

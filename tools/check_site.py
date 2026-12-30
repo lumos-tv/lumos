@@ -31,7 +31,7 @@ SAME = re.compile(
     r"Voicemails for Isabelle|Chappie|Alive|Google Play Store\.?|Conectado|Comparar|Principal|No\.?|0 rastreadores|"
     r"Android TV 9\.0\+, Google TV|EntertainmentApplication|SoftwareApplication|4K|HDR|5\.1|P|dev\.lumos\.launcher|"
     r"adb shell appops set PACKAGE_NAME ACCESS_RESTRICTED_SETTINGS allow|lumostv\.app/LumosSetup\.apk|"
-    r"AVPasión|Lumos · Sync|Input|Source|Apps|Never|Settings › Profiles › Ask for PIN again after|Bug report|Feature request|Trailers|Feedback|[\W\d_]*)$")   # last: a source's name, what Stremio and remotes say in English, GitHub's form names, and shared words
+    r"AVPasión|Lumos · Sync|Maxima|Lumos Ambient|Wrapped|Input|Source|Apps|Never|Settings › Profiles › Ask for PIN again after|Bug report|Feature request|Trailers|Feedback|[\W\d_]*)$")   # last: a source's name, what Stremio and remotes say in English, GitHub's form names, and shared words
 problems, same_as_english = [], []
 
 

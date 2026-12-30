@@ -17,9 +17,9 @@ A home screen for Android TV and Google TV with no ads. Recommendations are work
 Una pantalla de inicio para Android TV y Google TV sin anuncios. Las recomendaciones se calculan en la TV, cada persona tiene su perfil, también los niños, y Stremio gana el botón para saltar intros.
 Uma tela inicial para Android TV e Google TV sem anúncios. As recomendações são calculadas na TV, cada pessoa tem seu perfil, inclusive as crianças, e o Stremio ganha o botão de pular aberturas.
 
-The Lumos home screen on a TV: full-bleed artwork, title logo and a Picked for you row
-La pantalla de inicio de Lumos en una TV: imágenes a pantalla completa, el logo del título y una fila Elegidos para ti
-A tela inicial do Lumos em uma TV: arte em tela cheia, logo do título e uma fileira Escolhidos para você
+The Lumos home screen on a TV: a series on the whole screen, with a Continue watching row
+La pantalla de inicio de Lumos en una TV: una serie a pantalla completa y una fila Seguir viendo
+A tela inicial do Lumos em uma TV: uma série em tela cheia e uma fileira Continuar assistindo
 
 # ---- JSON-LD
 Home screen launcher
@@ -149,25 +149,9 @@ The title you're on gets the whole screen.
 El título que eliges se lleva toda la pantalla.
 O título em foco ganha a tela inteira.
 
-You see its artwork, its logo, the ratings and a line about the story. There are no banners for things you didn't ask about, and you decide which rows appear and in what order.
-Ves su imagen, su logo, las calificaciones y una línea sobre la historia. No hay banners de cosas que no pediste, y tú decides qué filas aparecen y en qué orden.
-Você vê a arte, o logo, as avaliações e uma linha sobre a história. Não há banners de coisas que você não pediu, e é você quem decide quais fileiras aparecem e em que ordem.
-
-Lumos Home with Hawkeye in full-bleed artwork
-Inicio de Lumos con En el corazón del mar a pantalla completa
-Início do Lumos com Interestelar em tela cheia
-
-Lumos Home with Lanterns
-Inicio de Lumos con Stranger Things
-Início do Lumos com Stranger Things
-
-Lumos Home with your apps and Picked for you
-Inicio de Lumos con tus apps y Elegidos para ti
-Início do Lumos com seus apps e Escolhidos para você
-
-Lumos Home with Peacemaker and Continue watching
-Inicio de Lumos con Palomas negras y Seguir viendo
-Início do Lumos com Origem e Continuar assistindo
+You see its artwork, its logo, the ratings and a line about the story. There are no ads and no banners for things you didn't ask about.
+Ves su imagen, su logo, las calificaciones y una línea sobre la historia. No hay anuncios ni banners de cosas que no pediste.
+Você vê a arte, o logo, as avaliações e uma linha sobre a história. Não há anúncios nem banners de coisas que você não pediu.
 
 Artwork first
 Primero la imagen
@@ -177,26 +161,26 @@ Full-bleed backdrops and title logos that change as you move.
 Fondos a pantalla completa y logos de títulos que cambian mientras te mueves.
 Fundos em tela cheia e logos dos títulos que mudam conforme você navega.
 
-Rows you choose
-Filas que tú eliges
-Fileiras que você escolhe
+Your apps in one row
+Tus apps en una fila
+Seus apps em uma fileira
 
-Turn rows on or off and put them in your order, on Home, Movies and Series.
-Activa o desactiva filas y ponlas en tu orden, en Inicio, Películas y Series.
-Ative ou desative fileiras e coloque na sua ordem, em Início, Filmes e Séries.
+Streaming, live TV and the TV's HDMI inputs, in the order you like.
+Streaming, TV en vivo y las entradas HDMI de la TV, en el orden que quieras.
+Streaming, TV ao vivo e as entradas HDMI da TV, na ordem que você quiser.
 
 Trailers behind Home
 Tráileres detrás de Inicio
 Trailers atrás do Início
 
-Let a preview play behind the title you're on.
-Deja que una vista previa se reproduzca detrás del título que eliges.
-Deixe uma prévia passar atrás do título em foco.
+The title you're on starts playing behind the rows. Part of Lumos Maxima.
+El título que eliges empieza a reproducirse detrás de las filas. Es parte de Lumos Maxima.
+O título em foco começa a passar atrás das fileiras. Faz parte do Lumos Maxima.
 
 # ---- 2. taste
-It learns what you like, on the TV.
-Aprende lo que te gusta, en la TV.
-Ele aprende o que você gosta, na TV.
+Lumos learns what you like.
+Lumos aprende lo que te gusta.
+O Lumos aprende do que você gosta.
 
 Lumos looks at what you finish, what you mark as loved and what you drop halfway. From that it builds rows such as Picked for you, Because you watched, Hidden gems and New on your services. All of this is computed on the TV. There is no Lumos account and no server, so your history is never uploaded.
 Lumos se fija en lo que terminas, en lo que marcas con Me encanta y en lo que dejas a medias. Con eso arma filas como Elegidos para ti, Porque viste, Joyas ocultas y Novedades en tus servicios. Todo esto se calcula en la TV. No hay cuenta de Lumos ni servidor, así que tu historial nunca se sube a ningún lado.
@@ -211,9 +195,9 @@ Puedes importar tus calificaciones de Letterboxd
 Você pode importar suas avaliações do Letterboxd
 
 # ---- 3. discover + pick together
-For the nights you can't decide.
-Para las noches en que no te decides.
-Para as noites em que você não se decide.
+Find something for the mood you're in.
+Encuentra qué ver según tu ánimo.
+Encontre o que ver conforme o seu humor.
 
 Discover lets you browse by mood, from a cozy night in to a proper mind-bender. You can also filter by genre, decade, rating, runtime or cast.
 Descubrir te deja explorar por estado de ánimo, desde una noche acogedora en casa hasta un buen rompecabezas mental. También puedes filtrar por género, década, calificación, duración o elenco.
@@ -223,13 +207,13 @@ Each title shows a match score based on your taste
 Cada título muestra un porcentaje de coincidencia según tus gustos
 Cada título mostra uma porcentagem de relevância com base no seu gosto
 
-Lumos Discover with moods, a match score and filters
-Descubrir de Lumos con estados de ánimo, un porcentaje de coincidencia y filtros
-O Descobrir do Lumos com o clima Aconchegante escolhido e uma porcentagem de relevância
+Lumos Discover with moods, filters and movies for you
+Descubrir de Lumos con estados de ánimo, filtros y películas para ti
+O Descobrir do Lumos com climas, filtros e filmes para você
 
 Can't agree? Pick together.
-¿No hay acuerdo? Elegir juntos.
-Sem acordo? Escolher juntos.
+¿No se ponen de acuerdo? Elijan juntos.
+Não chegam a um acordo? Escolham juntos.
 
 Everyone scans a code and picks a few titles on their phone. Lumos then shows the one you have in common on the TV.
 Cada quien escanea un código y elige algunos títulos en su teléfono. Después Lumos muestra en la TV el que tienen en común.
@@ -281,13 +265,13 @@ La página de un título en Lumos con calificaciones, temporadas y elenco
 A página de um título no Lumos com avaliações, temporadas e elenco
 
 # ---- 5. stremio
-Made for people who watch with Stremio.
-Hecho para quienes ven con Stremio.
-Feito para quem assiste pelo Stremio.
+Stremio, on your TV's home screen.
+Stremio, en la pantalla de inicio de tu TV.
+Stremio, na tela inicial da sua TV.
 
-Play picks a stream that fits your quality and language, and subtitles that run early or late are put back in time with the video. Skip intro and Skip recap appear over the player, and the next episode is lined up at the credits. Skipping is free and also works in Stremio Origin and Nuvio. Instant Play and the subtitles in sync come with Lumos Maxima.
-Reproducir elige un stream que se ajusta a tu calidad e idioma, y los subtítulos adelantados o atrasados vuelven a ir a tiempo con el video. Saltar intro y Saltar resumen aparecen sobre el reproductor, y el siguiente episodio queda listo en los créditos. Saltar es gratis y también funciona en Stremio Origin y Nuvio. Instant Play y los subtítulos sincronizados vienen con Lumos Maxima.
-Assistir escolhe um stream que combina com a sua qualidade e o seu idioma, e as legendas adiantadas ou atrasadas voltam a acompanhar o vídeo. Pular abertura e Pular resumo aparecem sobre o player, e o próximo episódio fica pronto nos créditos. Pular é grátis e também funciona no Stremio Origin e no Nuvio. O Instant Play e as legendas sincronizadas vêm com o Lumos Maxima.
+What you left halfway in Stremio is the first thing you see when the TV turns on. Skip intro and Skip recap appear over the player, and the next episode is lined up at the credits. All of that is free, and skipping also works in Stremio Origin and Nuvio. With Lumos Maxima, Play goes straight to the video, and your addons' catalogs can be rows on Home.
+Lo que dejaste a medias en Stremio es lo primero que ves al encender la TV. Saltar intro y Saltar resumen aparecen sobre el reproductor, y el siguiente episodio queda listo en los créditos. Todo eso es gratis, y saltar también funciona en Stremio Origin y Nuvio. Con Lumos Maxima, Reproducir va directo al video, y los catálogos de tus addons pueden ser filas de Inicio.
+O que você parou no meio no Stremio é a primeira coisa que aparece quando a TV liga. Pular abertura e Pular resumo aparecem sobre o player, e o próximo episódio fica pronto nos créditos. Tudo isso é grátis, e pular também funciona no Stremio Origin e no Nuvio. Com o Lumos Maxima, Assistir vai direto para o vídeo, e os catálogos dos seus addons podem ser fileiras do Início.
 
 Playback features
 Funciones de reproducción
@@ -424,9 +408,9 @@ Grátis para sempre
 <b>Tus apps</b>, las entradas HDMI y el botón de inicio del control
 <b>Seus apps</b>, as entradas HDMI e o botão Início do controle
 
-Everything in Lumos Basic, plus this, with one payment.
-Todo lo de Lumos Básico y además esto, con un solo pago.
-Tudo do Lumos Básico e mais isto, com um único pagamento.
+Everything in Lumos Basic and all of this, with one payment.
+Todo lo de Lumos Básico y todo esto, con un solo pago.
+Tudo do Lumos Básico e tudo isto, com um único pagamento.
 
 $9.99
 US$9.99
@@ -473,9 +457,9 @@ Empezar la prueba gratis
 Começar o teste grátis
 
 # ---- install
-Two minutes, no computer.
-Dos minutos, sin computadora.
-Dois minutos, sem computador.
+Install it in two minutes, without a computer.
+Se instala en dos minutos, sin computadora.
+Instale em dois minutos, sem computador.
 
 Get Lumos Setup
 Consigue Lumos Setup
@@ -502,7 +486,7 @@ Abre Lumos y escanea el código QR de bienvenida para configurarlo desde tu tel�
 Abra o Lumos e escaneie o QR code de boas-vindas para configurar pelo celular. Conecte o Stremio, o Trakt ou o Simkl se você usa.
 
 Make it Home
-Hazlo tu inicio
+Ponlo como pantalla de inicio
 Use como tela inicial
 
 Settings › Home screen › Home button opens Lumos. Your stock launcher stays installed, untouched.
@@ -632,9 +616,9 @@ Seguir viendo, saltar intro y, con la versión de pago, reproducir con un solo b
 Continuar assistindo, pular abertura e, com a versão paga, reprodução em um toque
 
 # ---- final + footer
-Give your TV a better first screen.
-Dale a tu TV una mejor primera pantalla.
-Dê à sua TV uma primeira tela melhor.
+Give your TV a better home screen.
+Dale a tu TV una mejor pantalla de inicio.
+Dê à sua TV uma tela inicial melhor.
 
 Free to download. Seven days of everything, then decide.
 Descarga gratis. Siete días de todo incluido, y después decides.
@@ -677,9 +661,9 @@ Titles and story lines in your language: English, Spanish or Portuguese
 Títulos y sinopsis en tu idioma: español, inglés o portugués
 Títulos e sinopses no seu idioma: português, inglês ou espanhol
 
-Netflix, Disney+ and your other apps, too.
-Netflix, Disney+ y tus otras apps también.
-Netflix, Disney+ e seus outros apps também.
+It works with Netflix, Disney+ and your other apps.
+También funciona con Netflix, Disney+ y tus otras apps.
+Também funciona com Netflix, Disney+ e seus outros apps.
 
 You don't need Stremio. A title opens in the streaming app that has it, and an episode opens on that episode in Netflix, Disney+, Prime Video, Apple TV and Hulu, not on the first one. What you left halfway in Disney+ or Netflix shows up in Continue watching, with Lumos's artwork, and resumes in that app.
 No necesitas Stremio. Un título se abre en la app de streaming que lo tiene, y un episodio se abre en ese mismo episodio en Netflix, Disney+, Prime Video, Apple TV y Hulu, no en el primero. Lo que dejaste a la mitad en Disney+ o Netflix aparece en Seguir viendo, con las imágenes de Lumos, y sigue en esa app.
@@ -772,9 +756,9 @@ Open a universe and you get all its movies and series, in release or story order
 Abre un universo y tienes todas sus películas y series, en orden de estreno o de la historia, con las que ya viste marcadas y la siguiente lista. También puedes buscar cualquier franquicia.
 Abra um universo e você tem todos os filmes e séries, em ordem de lançamento ou da história, com os que já viu marcados e o próximo pronto. Também dá para buscar qualquer franquia.
 
-Universes in Lumos: Dune, The Godfather, John Wick and more, with how many you've watched
-Universos en Lumos: Dune, El padrino, John Wick y más, con cuántas viste
-Universos no Lumos: Duna, O Poderoso Chefão, John Wick e mais, com quantos você já viu
+Universes in Lumos: Dune, The Godfather, Toy Story and more, with how many you've watched
+Universos en Lumos: Duna, El padrino, Toy Story y más, con cuántas viste
+Universos no Lumos: Duna, O Poderoso Chefão, Toy Story e mais, com quantos você já viu
 
 With Stremio, it says if it will play in 4K, HDR or Dolby Vision before you press Play
 Con Stremio, te dice si se va a ver en 4K, HDR o Dolby Vision antes de pulsar Reproducir
@@ -788,9 +772,9 @@ Profiles for everyone, kids too
 Perfiles para todos, también los niños
 Perfis para todos, inclusive as crianças
 
-The TV's HDMI inputs are there too, next to your apps, by the name of what's plugged in
-Las entradas HDMI de la TV también están, junto a tus apps, con el nombre de lo que tengas conectado
-As entradas HDMI da TV também estão lá, junto dos seus apps, com o nome do que estiver conectado
+The TV's HDMI inputs appear next to your apps, by the name of what's plugged in
+Las entradas HDMI de la TV aparecen junto a tus apps, con el nombre de lo que tengas conectado
+As entradas HDMI da TV aparecem junto dos seus apps, com o nome do que estiver conectado
 
 # ---- profiles and kids
 
@@ -802,9 +786,9 @@ Up to eight people, each with their own Continue watching, rows, settings and la
 Hasta ocho personas, cada una con su Seguir viendo, sus filas, sus ajustes y su idioma, y con sus propias recomendaciones en Maxima. Varias pueden compartir una cuenta de Stremio, y Lumos separa lo que cada una reproduce en él. Ponle un PIN a un perfil si quieres que sea solo tuyo.
 Até oito pessoas, cada uma com seu Continuar assistindo, suas fileiras, suas configurações e seu idioma, e com as próprias recomendações no Maxima. Várias podem dividir uma conta do Stremio, e o Lumos separa o que cada uma assiste nele. Coloque um PIN em um perfil se quiser que ele seja só seu.
 
-The kids get one made for their age.
-Los niños tienen uno hecho para su edad.
-As crianças têm um feito para a idade delas.
+Kids' profiles, made for their age.
+Perfiles para niños, a la medida de su edad.
+Perfis infantis, na medida da idade delas.
 
 Choose their age and they see only the movies and series that suit it. Profiles and kids' profiles are in the free version. A kids' profile needs a free TMDB key, and the TV shows a code to add it from your phone.
 Elige su edad y solo ven películas y series adecuadas. Los perfiles y los perfiles de niños están en la versión gratis. El de un niño necesita una clave gratis de TMDB, y la TV muestra un código para agregarla desde tu teléfono.
@@ -885,3 +869,208 @@ Abra o console como mais um app
 Three of the animated pictures a profile can have: a detective, an astronaut and a lion
 Tres de las imágenes animadas que puede tener un perfil: un detective, una astronauta y un león
 Três das imagens animadas que um perfil pode ter: um detetive, uma astronauta e um leão
+
+# ---- subtitles, rows, Lumos Maxima (0.9.10)
+Lumos Home with Continue watching and the title in focus across the whole screen
+Inicio de Lumos con Seguir viendo y el título elegido a pantalla completa
+Início do Lumos com Continuar assistindo e o título em foco na tela inteira
+
+The Picked for you row on Lumos Home
+La fila Elegidos para ti en el Inicio de Lumos
+A fileira Escolhidos para você no Início do Lumos
+
+Your apps on Lumos Home: Stremio, Netflix, Disney+, Spotify, YouTube, live TV and an HDMI input
+Tus apps en el Inicio de Lumos: Stremio, Netflix, Disney+, Spotify, YouTube, la TV en vivo y una entrada HDMI
+Seus apps no Início do Lumos: Stremio, Netflix, Disney+, Spotify, YouTube, a TV ao vivo e uma entrada HDMI
+
+A Home row with the new releases on your streaming services
+Una fila de Inicio con los estrenos de tus servicios de streaming
+Uma fileira do Início com os lançamentos dos seus serviços de streaming
+
+Subtitles that keep up with the video.
+Subtítulos que siguen el ritmo del video.
+Legendas que acompanham o vídeo.
+
+Subtitles made for another copy of a movie start early, run late, or drift further off as it plays. Lumos compares their times with the ones in your video and puts every line back in its place, without holding up the start.
+Los subtítulos hechos para otra copia de la película se adelantan, se atrasan o se corren cada vez más. Lumos compara sus tiempos con los de tu video y pone cada línea en su lugar, sin demorar el comienzo.
+Legendas feitas para outra cópia do filme se adiantam, atrasam ou se afastam cada vez mais. O Lumos compara os tempos delas com os do seu vídeo e coloca cada fala no lugar, sem atrasar o começo.
+
+It fixes a constant delay, a different speed and different cuts
+Corrige un atraso constante, otra velocidad u otros cortes
+Corrige um atraso constante, outra velocidade ou outros cortes
+
+In the language you choose, and a second one for when there's nothing in the first
+En el idioma que elijas, y en un segundo para cuando no hay nada en el primero
+No idioma que você escolher, e em um segundo para quando não há nada no primeiro
+
+In the player's list, it's the one called <b>Lumos · Sync</b>
+En la lista del reproductor es el que se llama <b>Lumos · Sync</b>
+Na lista do player, é a que se chama <b>Lumos · Sync</b>
+
+Part of Lumos Maxima, in the official Stremio app. The video has to bring its own subtitles, in any language, for Lumos to compare with.
+Es parte de Lumos Maxima, en la app oficial de Stremio. El video tiene que traer sus propios subtítulos, en cualquier idioma, para que Lumos pueda comparar.
+Faz parte do Lumos Maxima, no app oficial do Stremio. O vídeo precisa trazer as próprias legendas, em qualquer idioma, para o Lumos poder comparar.
+
+How it works, and when it can't
+Cómo funciona y cuándo no puede
+Como funciona e quando não consegue
+
+I told you we'd make it.
+Te dije que íbamos a llegar.
+Eu falei que a gente ia chegar.
+
+What they say
+Lo que dicen
+O que dizem
+
+Subtitles
+Subtítulos
+Legendas
+
+Every row can look its own way.
+Cada fila puede verse a su manera.
+Cada fileira pode ter o seu visual.
+
+Wide cards for what you're watching, posters for what's trending, or posters that open when you stop on them. Pick one look for everything, or go row by row. It's in the free version.
+Tarjetas horizontales para lo que estás viendo, pósteres para las tendencias, o pósteres que se abren al detenerte en ellos. Elige un estilo para todo o ve fila por fila. Está en la versión gratis.
+Cartões horizontais para o que você está assistindo, pôsteres para o que está em alta, ou pôsteres que se abrem quando você para neles. Escolha um estilo para tudo ou vá fileira por fileira. Está na versão grátis.
+
+Wide
+Horizontal
+Horizontal
+
+Poster that opens
+Póster que se abre
+Pôster que se abre
+
+Poster
+Póster
+Pôster
+
+Picked for you
+Elegidos para ti
+Escolhidos para você
+
+Trending today
+Tendencias de hoy
+Em alta hoje
+
+With Lumos Maxima you also choose which rows appear, in what order and on which tab, and Movies and Series get rows of their own.
+Con Lumos Maxima también eliges qué filas aparecen, en qué orden y en qué pestaña, y Películas y Series tienen filas propias.
+Com o Lumos Maxima você também escolhe quais fileiras aparecem, em que ordem e em que aba, e Filmes e Séries têm fileiras próprias.
+
+On Home
+En Inicio
+No Início
+
+Rows made for you
+Filas hechas para ti
+Fileiras feitas para você
+
+Picked for you, Because you watched, Hidden gems, a director you love, what suits a rainy evening.
+Elegidos para ti, Porque viste, Joyas ocultas, un director que te encanta, lo que va con una tarde de lluvia.
+Escolhidos para você, Porque você assistiu, Joias escondidas, um diretor que você ama, o que combina com uma noite de chuva.
+
+Home in your order
+Inicio en tu orden
+O Início na sua ordem
+
+Turn rows on or off and move them, on Home, Movies and Series. Your Stremio addons' catalogs can be rows too.
+Enciende, apaga y mueve filas en Inicio, Películas y Series. Los catálogos de tus addons de Stremio también pueden ser filas.
+Ligue, desligue e mova fileiras em Início, Filmes e Séries. Os catálogos dos seus addons do Stremio também podem ser fileiras.
+
+Up to 4K if you choose it, with or without sound.
+Hasta en 4K si lo eliges, con o sin sonido.
+Até em 4K se você escolher, com ou sem som.
+
+Choosing
+Para elegir
+Para escolher
+
+Discover
+Descubrir
+Descobrir
+
+Moods, genres, decades and people, and how well each title matches your taste.
+Estados de ánimo, géneros, décadas y personas, con cuánto coincide cada título con tus gustos.
+Climas, gêneros, décadas e pessoas, com o quanto cada título combina com o seu gosto.
+
+Universes
+Universos
+Universos
+
+Whole sagas in order, with what you've seen marked.
+Sagas enteras en orden, con lo que ya viste marcado.
+Sagas inteiras em ordem, com o que você já viu marcado.
+
+Watchlist and Pick together
+Mi lista y Elegir juntos
+Minha lista e Escolher juntos
+
+What you saved, with tonight's best first, and a vote from everyone's phone.
+Lo que guardaste, con lo mejor para esta noche primero, y una votación desde el teléfono de cada uno.
+O que você salvou, com o melhor para hoje à noite primeiro, e uma votação pelo celular de cada um.
+
+Watching
+Para ver
+Para assistir
+
+Play picks the stream in your quality and language, and starts it.
+Reproducir elige el stream en tu calidad y tu idioma, y lo empieza.
+Assistir escolhe o stream na sua qualidade e no seu idioma, e começa.
+
+Subtitles in sync
+Subtítulos sincronizados
+Legendas sincronizadas
+
+Corrected against the times of the video that's playing.
+Corregidos con los tiempos del video que se está reproduciendo.
+Corrigidas com os tempos do vídeo que está passando.
+
+Up next
+A continuación
+A seguir
+
+Three titles like it when a movie or a series ends.
+Tres títulos parecidos cuando termina una película o una serie.
+Três títulos parecidos quando um filme ou uma série termina.
+
+All year round
+Todo el año
+O ano todo
+
+One history
+Un solo historial
+Um só histórico
+
+Stremio, Trakt and Simkl in a single Continue watching, without duplicates.
+Stremio, Trakt y Simkl en un solo Seguir viendo, sin duplicados.
+Stremio, Trakt e Simkl em um só Continuar assistindo, sem duplicatas.
+
+A screensaver with the artwork of what you watch, or the lyrics of the song that's playing.
+Un protector de pantalla con las imágenes de lo que ves, o la letra de la canción que suena.
+Um protetor de tela com as imagens do que você assiste, ou a letra da música que está tocando.
+
+Your year in movies and series, ready to share.
+Tu año en películas y series, listo para compartir.
+Seu ano em filmes e séries, pronto para compartilhar.
+
+What Lumos Maxima adds.
+Lo que suma Lumos Maxima.
+O que o Lumos Maxima acrescenta.
+
+A Home worked out from your own taste, more ways to find something, and a Play button that goes straight to the video. Every install starts with seven days of all of it.
+Un Inicio armado con tus gustos, más formas de encontrar algo y un botón Reproducir que va directo al video. Cada instalación empieza con siete días de todo esto.
+Um Início montado com o seu gosto, mais formas de encontrar algo e um botão Assistir que vai direto para o vídeo. Toda instalação começa com sete dias de tudo isso.
+
+Movies, Series, Discover and your picks need a free key from TMDB, which also brings logos and story lines in your language. The TV shows a code to add it from your phone.
+Películas, Series, Descubrir y tus recomendaciones necesitan una clave gratis de TMDB, que además trae los logos y las sinopsis en tu idioma. La TV muestra un código para agregarla desde tu teléfono.
+Filmes, Séries, Descobrir e as suas recomendações precisam de uma chave grátis do TMDB, que também traz os logos e as sinopses no seu idioma. A TV mostra um código para adicioná-la pelo celular.
+
+Every feature, explained
+Todas las funciones, explicadas
+Todos os recursos, explicados
+
+<b>Three card styles</b>, row by row
+<b>Tres estilos de tarjeta</b>, fila por fila
+<b>Três estilos de cartão</b>, fileira por fileira

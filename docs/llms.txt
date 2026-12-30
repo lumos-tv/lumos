@@ -18,7 +18,8 @@ Key facts:
 - The stock launcher is never removed or disabled.
 
 ## Pages
-- [Home](https://lumostv.app/): features, pricing, install steps and FAQ
+- [Home](https://lumostv.app/): overview, pricing, install steps and FAQ
+- [Everything Lumos does](https://lumostv.app/features/): each feature explained, with a mark on the ones that are part of Lumos Maxima
 - [Lumos compared with other launchers](https://lumostv.app/compare/): Projectivy, Plume and the Google TV home screen side by side
 - [Lumos vs Projectivy Launcher](https://lumostv.app/compare/projectivy-launcher/)
 - [Lumos vs Plume Launcher](https://lumostv.app/compare/plume-launcher/)

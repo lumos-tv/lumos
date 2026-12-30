@@ -4,6 +4,7 @@ Same pages, same order and same HTML structure as content_en.py; only the text c
 Names the app shows (Continuar assistindo, Pular abertura, Escolher juntos…) follow the
 app's own translation table. {root} is the Portuguese home page, {site} the top of the site.
 """
+import features
 from site_common import ISSUES, collector
 
 LANG = "pt"            # folder: docs/pt/
@@ -45,6 +46,20 @@ CORRECTIONS = (
 )
 
 PAGES, page = collector()
+
+
+# --------------------------------------------------------------------------- every feature
+page(
+    "features/",
+    'Tudo o que o Lumos faz: cada recurso, grátis e no Lumos Maxima',
+    'Tudo o que o Lumos faz',
+    'Todos os recursos do Lumos, a tela inicial sem anúncios para Android TV e Google TV: o que é grátis e o que vem com o Lumos Maxima, explicado ponto por ponto.',
+    features.body('pt', """
+<p class="lede">Tudo em um só lugar. O que não tem marca está no Lumos Básico, que é grátis para sempre. O que diz <span class="mx">Maxima</span> vem com o upgrade de pagamento único: US$9,99, para sempre, em até duas TVs. Toda instalação começa com sete dias de tudo.</p>
+<p>Filmes, Séries, Descobrir, as suas recomendações e os perfis infantis precisam de uma chave do TMDB, o banco de dados de onde vêm as imagens e as sinopses. É grátis, e a TV mostra um código para adicioná-la pelo celular. Para assistir no Stremio você precisa do seu próprio Stremio com os seus addons: o Lumos não traz nenhum.</p>
+"""),
+    [('Recursos', None)],
+)
 
 
 # --------------------------------------------------------------------------- compare hub
@@ -396,7 +411,7 @@ page(
 <p>Se as legendas estiverem adiantadas ou atrasadas com esse stream, o Lumos também corrige. O guia sobre <a href="{root}guides/stremio-subtitles-out-of-sync/">legendas fora de sincronia</a> explica como, e quando ele não consegue.</p>
 <p>Ele só usa os addons que você já tem no Stremio. O Lumos não fornece streams nem addons próprios. Se preferir escolher, há uma configuração que faz Assistir sempre abrir a lista de streams.</p>
 
-<figure><img src="{site}assets/v3/home-hawkeye-960.webp" alt="Início do Lumos com uma série em foco e uma fileira Continuar assistindo" width="960" height="540" loading="lazy" /><figcaption>Continuar assistindo no Início do Lumos, lido da biblioteca do Stremio.</figcaption></figure>
+<figure><img src="{site}assets/v3/home-continue-960.webp" alt="Início do Lumos com uma série em foco e uma fileira Continuar assistindo" width="960" height="540" loading="lazy" /><figcaption>Continuar assistindo no Início do Lumos, lido da biblioteca do Stremio.</figcaption></figure>
 
 <h2>Pular abertura, pular resumo e próximo episódio</h2>
 <p>Enquanto o Stremio reproduz, o Lumos mostra um pequeno botão Pular sobre o player no momento certo. Funciona assim:</p>
