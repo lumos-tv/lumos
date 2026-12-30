@@ -488,9 +488,9 @@ Um único pagamento, para sempre, em até duas TVs. Desbloqueie em Configuraçõ
 <b>Saltar intros y resúmenes</b>, Siguiente episodio
 <b>Pular aberturas e resumos</b>, Próximo episódio
 
-<b>Trailers</b> behind Home, song lyrics and Wrapped
-<b>Tráileres</b> detrás de Inicio, letras de canciones y Wrapped
-<b>Trailers</b> atrás do Início, letras de músicas e Wrapped
+<b>Trailers</b> behind Home, Lumos Ambient, song lyrics and Wrapped
+<b>Tráileres</b> detrás de Inicio, Lumos Ambient, letras de canciones y Wrapped
+<b>Trailers</b> atrás do Início, Lumos Ambient, letras de músicas e Wrapped
 
 Start the free trial
 Empezar la prueba gratis
