@@ -116,9 +116,9 @@ Your TV, <em class="g">finally</em> about what you watch.
 Tu TV, <em class="g">por fin</em> dedicada a lo que ves.
 Sua TV, <em class="g">finalmente</em> focada no que você assiste.
 
-Lumos is a home screen for Android TV and Google TV. It shows what you're watching and what you'd probably like next, with no ads or sponsored rows. Your recommendations are worked out on the TV itself, not on a server.
-Lumos es una pantalla de inicio para Android TV y Google TV. Muestra lo que estás viendo y lo que probablemente te guste después, sin anuncios ni filas patrocinadas. Tus recomendaciones se calculan en la propia TV, no en un servidor.
-O Lumos é uma tela inicial para Android TV e Google TV. Ele mostra o que você está assistindo e o que provavelmente vai gostar de ver depois, sem anúncios nem fileiras patrocinadas. Suas recomendações são calculadas na própria TV, não em um servidor.
+Lumos is a home screen that shows what you're watching and what you'd probably like next, with no ads or sponsored rows. Your recommendations are worked out on the TV itself, not on a server.
+Lumos es una pantalla de inicio que muestra lo que estás viendo y lo que probablemente te guste después, sin anuncios ni filas patrocinadas. Tus recomendaciones se calculan en la propia TV, no en un servidor.
+O Lumos é uma tela inicial que mostra o que você está assistindo e o que provavelmente vai gostar de ver depois, sem anúncios nem fileiras patrocinadas. Suas recomendações são calculadas na própria TV, não em um servidor.
 
 Download for free
 Descargar gratis
@@ -301,7 +301,7 @@ Next episode
 Siguiente episodio
 Próximo episódio
 
-Rolls on at the credits. Up next for movies too.
+Starts by itself at the credits. Up next for movies too.
 Sigue solo en los créditos. A continuación también para películas.
 Segue sozinho nos créditos. A seguir também para filmes.
 
@@ -328,10 +328,6 @@ Reproduzindo em 4K HDR
 English
 Español
 Português
-
-and more
-y más
-e mais
 
 # ---- 6. history
 One Continue watching for everything.
@@ -481,9 +477,9 @@ Set it up
 Configúralo
 Configure
 
-Open Lumos and scan the welcome QR code to set it up from your phone. Connect Stremio, Trakt or Simkl if you use them.
-Abre Lumos y escanea el código QR de bienvenida para configurarlo desde tu teléfono. Conecta Stremio, Trakt o Simkl si los usas.
-Abra o Lumos e escaneie o QR code de boas-vindas para configurar pelo celular. Conecte o Stremio, o Trakt ou o Simkl se você usa.
+Open Lumos and scan the welcome QR code to set it up from your phone. Connect Stremio, Trakt or Simkl if you use them. Movies, Series and Discover also need a free TMDB key, which you add there.
+Abre Lumos y escanea el código QR de bienvenida para configurarlo desde tu teléfono. Conecta Stremio, Trakt o Simkl si los usas. Películas, Series y Descubrir necesitan además una clave gratis de TMDB, que se agrega ahí mismo.
+Abra o Lumos e escaneie o QR code de boas-vindas para configurar pelo celular. Conecte o Stremio, o Trakt ou o Simkl se você usa. Filmes, Séries e Descobrir também precisam de uma chave grátis do TMDB, que você adiciona ali mesmo.
 
 Make it Home
 Ponlo como pantalla de inicio
@@ -681,22 +677,6 @@ A row shows what's new on your services
 Una fila muestra las novedades en tus servicios
 Uma fileira mostra as novidades nos seus serviços
 
-On a title's page
-En la página de un título
-Na página de um título
-
-Watch on Netflix
-Ver en Netflix
-Assistir na Netflix
-
-Watch on Disney+
-Ver en Disney+
-Assistir no Disney+
-
-Watch on Prime Video
-Ver en Prime Video
-Assistir no Prime Video
-
 Is Lumos available in Spanish and Portuguese?
 ¿Lumos está en español y portugués?
 O Lumos está em português e espanhol?
@@ -892,20 +872,20 @@ Subtítulos que siguen el ritmo del video.
 Legendas que acompanham o vídeo.
 
 Subtitles made for another copy of a movie start early, run late, or drift further off as it plays. Lumos compares their times with the ones in your video and puts every line back in its place, without holding up the start.
-Los subtítulos hechos para otra copia de la película se adelantan, se atrasan o se corren cada vez más. Lumos compara sus tiempos con los de tu video y pone cada línea en su lugar, sin demorar el comienzo.
+Los subtítulos hechos para otra copia de la película se adelantan, se atrasan o se desfasan cada vez más. Lumos compara sus tiempos con los de tu video y pone cada línea en su lugar, sin demorar el comienzo.
 Legendas feitas para outra cópia do filme se adiantam, atrasam ou se afastam cada vez mais. O Lumos compara os tempos delas com os do seu vídeo e coloca cada fala no lugar, sem atrasar o começo.
 
 It fixes a constant delay, a different speed and different cuts
 Corrige un atraso constante, otra velocidad u otros cortes
 Corrige um atraso constante, outra velocidade ou outros cortes
 
-In the language you choose, and a second one for when there's nothing in the first
-En el idioma que elijas, y en un segundo para cuando no hay nada en el primero
-No idioma que você escolher, e em um segundo para quando não há nada no primeiro
+In the language you choose, and in a backup one when there are none in it
+En el idioma que elijas, y en otro de respaldo cuando no hay subtítulos en ese
+No idioma que você escolher, e em outro de reserva quando não há legendas nele
 
 In the player's list, it's the one called <b>Lumos · Sync</b>
-En la lista del reproductor es el que se llama <b>Lumos · Sync</b>
-Na lista do player, é a que se chama <b>Lumos · Sync</b>
+En el reproductor aparecen como <b>Lumos · Sync</b>
+No player, aparecem como <b>Lumos · Sync</b>
 
 Part of Lumos Maxima, in the official Stremio app. The video has to bring its own subtitles, in any language, for Lumos to compare with.
 Es parte de Lumos Maxima, en la app oficial de Stremio. El video tiene que traer sus propios subtítulos, en cualquier idioma, para que Lumos pueda comparar.
@@ -1016,8 +996,8 @@ Para ver
 Para assistir
 
 Play picks the stream in your quality and language, and starts it.
-Reproducir elige el stream en tu calidad y tu idioma, y lo empieza.
-Assistir escolhe o stream na sua qualidade e no seu idioma, e começa.
+Reproducir elige el stream en tu calidad y tu idioma, y empieza a reproducirlo.
+Assistir escolhe o stream na sua qualidade e no seu idioma, e começa a reproduzir.
 
 Subtitles in sync
 Subtítulos sincronizados
@@ -1035,9 +1015,9 @@ Three titles like it when a movie or a series ends.
 Tres títulos parecidos cuando termina una película o una serie.
 Três títulos parecidos quando um filme ou uma série termina.
 
-All year round
-Todo el año
-O ano todo
+Also included
+También incluye
+Também inclui
 
 One history
 Un solo historial
@@ -1061,7 +1041,7 @@ O que o Lumos Maxima acrescenta.
 
 A Home worked out from your own taste, more ways to find something, and a Play button that goes straight to the video. Every install starts with seven days of all of it.
 Un Inicio armado con tus gustos, más formas de encontrar algo y un botón Reproducir que va directo al video. Cada instalación empieza con siete días de todo esto.
-Um Início montado com o seu gosto, mais formas de encontrar algo e um botão Assistir que vai direto para o vídeo. Toda instalação começa com sete dias de tudo isso.
+Um Início montado a partir do seu gosto, mais formas de encontrar algo e um botão Assistir que vai direto para o vídeo. Toda instalação começa com sete dias de tudo isso.
 
 Movies, Series, Discover and your picks need a free key from TMDB, which also brings logos and story lines in your language. The TV shows a code to add it from your phone.
 Películas, Series, Descubrir y tus recomendaciones necesitan una clave gratis de TMDB, que además trae los logos y las sinopsis en tu idioma. La TV muestra un código para agregarla desde tu teléfono.
@@ -1074,3 +1054,7 @@ Todos os recursos, explicados
 <b>Three card styles</b>, row by row
 <b>Tres estilos de tarjeta</b>, fila por fila
 <b>Três estilos de cartão</b>, fileira por fileira
+
+A row of titles like one you watched
+Una fila de títulos parecidos a uno que viste
+Uma fileira de títulos parecidos com um que você viu

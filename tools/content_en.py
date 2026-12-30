@@ -17,6 +17,7 @@ UI = {
     "features": "Features",
     "compare": "Compare",
     "guides": "Guides",
+    "faq": "FAQ",
     "download": "Download",
     "by": "By the developer of Lumos · Updated %s",
     "short_answers": "Short answers",

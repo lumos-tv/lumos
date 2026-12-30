@@ -133,8 +133,10 @@ def render(lang, p):
   <a class="wm" href="{root}" aria-label="{ui['home_aria']}">{WORDMARK}</a>
   <nav class="links" aria-label="{ui['nav_aria']}">
     <a href="{root}features/">{ui['features']}</a>
+    <a href="{root}#stremio">Stremio</a>
     <a href="{root}compare/">{ui['compare']}</a>
     <a href="{root}guides/">{ui['guides']}</a>
+    <a href="{root}#faq">{ui['faq']}</a>
     <a class="btn" href="{site}LumosSetup.apk">{ui['download']}</a>
   </nav>
 </header>

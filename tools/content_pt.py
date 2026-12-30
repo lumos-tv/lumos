@@ -18,6 +18,7 @@ UI = {
     "features": "Recursos",
     "compare": "Comparar",
     "guides": "Guias",
+    "faq": "Perguntas",
     "download": "Baixar",
     "by": "Pelo desenvolvedor do Lumos · Atualizado em %s",
     "short_answers": "Respostas rápidas",
