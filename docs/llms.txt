@@ -4,8 +4,8 @@
 
 Key facts:
 - Works on Android TV and Google TV devices with Android 9.0 or newer.
-- Lumos Basic is free: Home, Apps, HDMI inputs, Continue watching, Search, profiles and kids' profiles, YouTube, song lyrics, and skipping intros, recaps and credits in Stremio, Stremio Origin and Nuvio.
-- Lumos Maxima is a one-time $9.99 upgrade (no subscription), with a 7-day trial on every install: personal picks and all rows, Discover and Universes, Stremio, Trakt and Simkl together, Instant Play (one-press play) with subtitles in sync, Up next, trailers behind Home, Lumos Ambient and Wrapped.
+- Lumos Basic is free: Home, Apps, HDMI inputs, Continue watching, Search, profiles and kids' profiles, YouTube, and skipping intros, recaps and credits in Stremio, Stremio Origin and Nuvio.
+- Lumos Maxima is a one-time $9.99 upgrade (no subscription), with a 7-day trial on every install: personal picks and all rows, Discover and Universes, Stremio, Trakt and Simkl together, Instant Play (one-press play) with subtitles in sync, Up next, trailers behind Home, Lumos Ambient with song lyrics and Wrapped.
 - Profiles: up to eight per TV, each with its own Continue watching, history, settings, language and optional PIN, and its own recommendations with Lumos Maxima. Several can share one Stremio account without mixing their history.
 - Kids' profiles: titles for the age chosen (up to 5, 6 to 8, 9 to 12, 13 to 15), only the apps allowed, a daily limit and a bedtime. They need a free TMDB key. Lumos can't filter what's inside other apps.
 - HDMI inputs show as apps on TVs that let other apps open them; boxes and sticks have none.

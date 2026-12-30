@@ -76,13 +76,13 @@ Stock TV launchers bury what you watch under ads and sponsored rows. **Lumos** g
 | Price | Free forever | **$9.99 once** at launch (normally $17.99) |
 | Home, Apps, HDMI inputs, Continue watching, Search | ✓ | ✓ |
 | Profiles, kids' profiles, daily limit and bedtime | ✓ | ✓ |
-| YouTube and song lyrics | ✓ | ✓ |
+| YouTube channels and interests | ✓ | ✓ |
 | Skip intro and recap, Next episode at the credits | ✓ | ✓ |
 | Personal picks and every row your way | | ✓ |
 | Discover, Universes and Pick together | | ✓ |
 | Stremio, Trakt and Simkl in one row | | ✓ |
 | Instant Play, subtitles in sync and Up next | | ✓ |
-| Trailers behind Home, Lumos Ambient and Wrapped | | ✓ |
+| Trailers behind Home, Lumos Ambient, song lyrics and Wrapped | | ✓ |
 
 No subscriptions. Every install starts with a 7-day Maxima trial, and a Maxima license covers up to two TVs. You unlock it from **Settings › Lumos Maxima** on the TV.
 
