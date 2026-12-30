@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kids' profile with a time limit on Android TV and Google TV</title>
+<meta name="description" content="How to set up a kids' profile on Android TV or Google TV: only titles for their age, only the apps you choose, a daily limit and a bedtime. Google's own profile and the one in Lumos, both free." />
+<link rel="canonical" href="https://lumostv.app/guides/android-tv-kids-profile/" />
+<link rel="alternate" hreflang="en" href="https://lumostv.app/guides/android-tv-kids-profile/" />
+<link rel="alternate" hreflang="es" href="https://lumostv.app/es/guides/android-tv-kids-profile/" />
+<link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/guides/android-tv-kids-profile/" />
+<link rel="alternate" hreflang="x-default" href="https://lumostv.app/guides/android-tv-kids-profile/" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0b0b0d" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Lumos" />
+<meta property="og:title" content="A kids' profile with a time limit on Android TV" />
+<meta property="og:description" content="How to set up a kids' profile on Android TV or Google TV: only titles for their age, only the apps you choose, a daily limit and a bedtime. Google's own profile and the one in Lumos, both free." />
+<meta property="og:url" content="https://lumostv.app/guides/android-tv-kids-profile/" />
+<meta property="og:image" content="https://lumostv.app/assets/v3/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" sizes="512x512" href="../../assets/lumos-mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../assets/pages.css" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A kids' profile with a time limit on Android TV", "description": "How to set up a kids' profile on Android TV or Google TV: only titles for their age, only the apps you choose, a daily limit and a bedtime. Google's own profile and the one in Lumos, both free.", "url": "https://lumostv.app/guides/android-tv-kids-profile/", "mainEntityOfPage": "https://lumostv.app/guides/android-tv-kids-profile/", "dateModified": "2026-12-30", "datePublished": "2026-12-30", "inLanguage": "en", "image": "https://lumostv.app/assets/v3/og-image.jpg", "author": {"@type": "Person", "name": "The Lumos developer", "url": "https://github.com/lumos-tv"}, "publisher": {"@type": "Organization", "name": "Lumos", "url": "https://lumostv.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumos", "item": "https://lumostv.app/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://lumostv.app/guides/"}, {"@type": "ListItem", "position": 3, "name": "Kids' profile", "item": "https://lumostv.app/guides/android-tv-kids-profile/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can you set a time limit on Android TV?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Google TV's kids profile has a daily limit and a bedtime. Lumos, a free home screen for Android TV and Google TV, has both too, and warns 5 minutes and 1 minute before the limit runs out."}}, {"@type": "Question", "name": "How do I block apps for a child on Android TV?", "acceptedAnswer": {"@type": "Answer", "text": "In Lumos, a child's profile opens only the apps you chose, and new apps stay blocked until you allow them. Google TV's kids profile also lets you choose the apps."}}, {"@type": "Question", "name": "Is the kids' profile in Lumos free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Profiles, kids' profiles, the PIN, the daily limit and the bedtime are all in the free version. A child's profile also needs a free TMDB key for the age ratings."}}]}</script>
+</head>
+<body>
+<header class="bar">
+  <a class="wm" href="../../" aria-label="Lumos home"><svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px"><defs><radialGradient id="ng" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFDF5" stop-opacity=".95"/><stop offset="30%" stop-color="#FFEAA6" stop-opacity=".55"/><stop offset="100%" stop-color="#F5CF76" stop-opacity="0"/></radialGradient></defs><circle cx="27" cy="20" r="36" fill="url(#ng)"/><path d="M23.5 24 L30.5 24 L32.2 102 L21.8 102 Z" fill="#fff"/><circle cx="27" cy="102" r="5.2" fill="#fff"/><circle cx="27" cy="20" r="5.6" fill="#FFFDF5"/></svg><span>umos</span></a>
+  <nav class="links" aria-label="Main">
+    <a href="../../#why">Features</a>
+    <a href="../../compare/">Compare</a>
+    <a href="../../guides/">Guides</a>
+    <a class="btn" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Download</a>
+  </nav>
+</header>
+<main>
+<p class="crumbs"><a href="../../">Lumos</a> / <a href="../../guides/">Guides</a> / Kids' profile</p>
+<h1>A kids' profile with a time limit on Android TV</h1>
+<p class="by">By the developer of Lumos · Updated December 2026</p>
+<p class="lede">A TV is harder to hand over than a phone. There is one remote, one history, and every app is a couple of presses away. Google TV has a kids profile of its own, and it may be all you need. Lumos, the home screen I make, has one too. This is what each of them does.</p>
+
+<h2>Google TV's own kids profile</h2>
+<p>On the Google TV home screen, open your profile picture, choose to add an account, then <b>Add a child</b>. The child doesn't need a Google account. You choose the apps, a limit for each day of up to eight hours, a bedtime, and a maximum rating for the movies and series Google suggests. Leaving the profile asks for your Google account's PIN or password.</p>
+<p>Two things to know, both from <a href="https://support.google.com/googletv/answer/10070481?hl=en">Google's help page</a>: it isn't available in every region or on every device, and the rating limit doesn't cover what the apps themselves suggest or show in search.</p>
+
+<h2>A child's profile in Lumos</h2>
+<p>It's in the free version. It replaces the home screen while the child uses the TV, with its own rows, its own Continue watching and its own recommendations.</p>
+<ol>
+  <li>Open <b>Settings › Profiles › Add a profile</b> and choose <b>For a child</b>.</li>
+  <li>Choose a name and a picture, then their age.</li>
+  <li>Decide if you want a PIN. Lumos asks for it to leave the profile and to open a blocked app. Without one, anyone can change profile.</li>
+  <li>Choose which apps they can open. None is fine: their movies and series play all the same.</li>
+</ol>
+<p>Lumos takes the ratings from TMDB, a film database, and a child's profile stays empty until you add a free TMDB key. The TV shows a code to do it from your phone.</p>
+
+<figure><img src="../../assets/v3/kids-960.webp" alt="A child's home screen in Lumos, with rows for their age and the time left today" width="960" height="540" loading="lazy" /><figcaption>Home for a child of 6 to 8. The time left today is at the top.</figcaption></figure>
+
+<h2>What it shows at each age</h2>
+<div class="tbl"><table>
+<thead><tr><th>Age</th><th>What's in it</th></tr></thead>
+<tbody>
+<tr><th>Up to 5</th><td>Cartoons and gentle movies, with big pictures and little to read.</td></tr>
+<tr><th>6 to 8</th><td>Family movies, cartoons and superheroes for their age.</td></tr>
+<tr><th>9 to 12</th><td>Adventure, fantasy and series for the whole family.</td></tr>
+<tr><th>13 to 15</th><td>Most movies and series, without horror or anything rated for adults.</td></tr>
+</tbody></table></div>
+<p>There is no list of approved titles. Lumos works out an age for each one from the ratings different countries gave it, its genres and themes, and IMDb's guide for parents, which can raise the age but never lower it. If there's nothing solid to go by, the title doesn't show.</p>
+<p>It will get some wrong for your family. Hold OK on any movie or series, choose <b>For the kids</b>, and it is always shown or never shown, whatever its age.</p>
+
+<h2>Apps, daily limit and bedtime</h2>
+<p>Only the apps you choose can be opened. Everything else is blocked, and so is any app you install later, until you allow it.</p>
+<p>The daily limit goes from 30 minutes to 3 hours. It counts while they browse or watch, in Lumos and in their apps, and starts again at 6 in the morning. Bedtime can be any half hour from 6 to 11 in the evening, and lasts until 6 in the morning. Lumos warns 5 minutes and 1 minute before the limit runs out, and you can give more time with your PIN.</p>
+
+<figure><img src="../../assets/v3/kids-limit-960.webp" alt="A child's profile in Lumos Settings, with a daily limit of 1 hour 30 minutes and bedtime at 8 pm" width="960" height="540" loading="lazy" /><figcaption>Settings › Profiles, with the child's name open.</figcaption></figure>
+
+<h2>What it can't do</h2>
+<ul>
+  <li><b>It can't filter inside another app.</b> If you allow Netflix or Disney+, leave a kids' profile open in it.</li>
+  <li><b>It needs two permissions.</b> <b>Home button opens Lumos</b> has to be on, or Home leads out of the profile. With Notification access, Lumos can also stop a title that isn't for their age when a player starts it.</li>
+  <li><b>It isn't a safe.</b> It keeps a child on what you chose. A teenager with time and access to the TV's own settings could turn Lumos off.</li>
+</ul>
+
+<h2>Which one to use</h2>
+<p>Use Google's if your child mostly watches inside Netflix, Disney+ or YouTube Kids and your TV offers it. Use the one in Lumos if you already use Lumos, if you watch through Stremio, or if you want what's on screen to follow the child's age. If the grown-ups at home share the TV too, see <a href="../../guides/android-tv-profiles/">a profile for each person</a>.</p>
+<h2>Short answers</h2>
+<h3>Can you set a time limit on Android TV?</h3>
+<p>Yes. Google TV's kids profile has a daily limit and a bedtime. Lumos, a free home screen for Android TV and Google TV, has both too, and warns 5 minutes and 1 minute before the limit runs out.</p>
+<h3>How do I block apps for a child on Android TV?</h3>
+<p>In Lumos, a child's profile opens only the apps you chose, and new apps stay blocked until you allow them. Google TV's kids profile also lets you choose the apps.</p>
+<h3>Is the kids' profile in Lumos free?</h3>
+<p>Yes. Profiles, kids' profiles, the PIN, the daily limit and the bedtime are all in the free version. A child's profile also needs a free TMDB key for the age ratings.</p>
+
+<section class="get">
+  <h2>If you want to try Lumos</h2>
+  <p>On your TV, open the <b>Downloader</b> app and enter <b class="code">5170614</b>. That downloads Lumos Setup, which installs Lumos. The basic home screen is free and every install starts with seven days of everything. The <a href="../../#install">install steps</a> are on the home page.</p>
+  <p><a class="btn" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Download Lumos Setup</a></p>
+</section>
+
+</main>
+<footer>
+  <nav aria-label="Footer">
+    <a href="../../">Home</a>
+    <a href="../../compare/">Compare</a>
+    <a href="../../guides/">Guides</a>
+    <a href="https://github.com/lumos-tv/lumos/releases">Releases</a>
+    <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">Privacy</a>
+    <a href="https://github.com/lumos-tv/lumos">GitHub</a>
+  </nav>
+  <nav class="langs" aria-label="Language">
+    <span aria-current="true">English</span>
+    <a href="../../es/guides/android-tv-kids-profile/" lang="es" hreflang="es">Español</a>
+    <a href="../../pt/guides/android-tv-kids-profile/" lang="pt-BR" hreflang="pt-BR">Português</a>
+  </nav>
+  <p class="owner">Lumos is made and owned by Lumos.</p>
+  <p>Lumos is an independent project. Projectivy Launcher, Plume Launcher, Stremio, Nuvio, Trakt and Simkl belong to their owners and are not affiliated with Lumos. Android TV and Google TV are trademarks of Google LLC.</p>
+</footer>
+</body>
+</html>

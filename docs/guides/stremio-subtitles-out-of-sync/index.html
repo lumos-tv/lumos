@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Subtitles out of sync in Stremio on Android TV: why, and how to fix it</title>
+<meta name="description" content="Why subtitles run early or late in Stremio on Android TV and Google TV, and four ways to fix it: another subtitle, the delay setting, Stremio's own auto sync, and Lumos." />
+<link rel="canonical" href="https://lumostv.app/guides/stremio-subtitles-out-of-sync/" />
+<link rel="alternate" hreflang="en" href="https://lumostv.app/guides/stremio-subtitles-out-of-sync/" />
+<link rel="alternate" hreflang="es" href="https://lumostv.app/es/guides/stremio-subtitles-out-of-sync/" />
+<link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/guides/stremio-subtitles-out-of-sync/" />
+<link rel="alternate" hreflang="x-default" href="https://lumostv.app/guides/stremio-subtitles-out-of-sync/" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0b0b0d" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Lumos" />
+<meta property="og:title" content="Subtitles out of sync in Stremio on your TV" />
+<meta property="og:description" content="Why subtitles run early or late in Stremio on Android TV and Google TV, and four ways to fix it: another subtitle, the delay setting, Stremio's own auto sync, and Lumos." />
+<meta property="og:url" content="https://lumostv.app/guides/stremio-subtitles-out-of-sync/" />
+<meta property="og:image" content="https://lumostv.app/assets/v3/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" sizes="512x512" href="../../assets/lumos-mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../assets/pages.css" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Subtitles out of sync in Stremio on your TV", "description": "Why subtitles run early or late in Stremio on Android TV and Google TV, and four ways to fix it: another subtitle, the delay setting, Stremio's own auto sync, and Lumos.", "url": "https://lumostv.app/guides/stremio-subtitles-out-of-sync/", "mainEntityOfPage": "https://lumostv.app/guides/stremio-subtitles-out-of-sync/", "dateModified": "2026-12-30", "datePublished": "2026-12-30", "inLanguage": "en", "image": "https://lumostv.app/assets/v3/og-image.jpg", "author": {"@type": "Person", "name": "The Lumos developer", "url": "https://github.com/lumos-tv"}, "publisher": {"@type": "Organization", "name": "Lumos", "url": "https://lumostv.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumos", "item": "https://lumostv.app/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://lumostv.app/guides/"}, {"@type": "ListItem", "position": 3, "name": "Subtitles in Stremio", "item": "https://lumostv.app/guides/stremio-subtitles-out-of-sync/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why are my Stremio subtitles out of sync?", "acceptedAnswer": {"@type": "Answer", "text": "The subtitle was made for a different copy of the film. It can start at another moment, run at another speed (25 pictures per second instead of 24) or have other cuts."}}, {"@type": "Question", "name": "Can Stremio sync subtitles automatically?", "acceptedAnswer": {"@type": "Answer", "text": "Since December 2026, for people on its Supporter plan. On Android TV it needs version 1.14.0 or newer. Lumos Maxima also does it, for what you play from Lumos in the official Stremio app."}}, {"@type": "Question", "name": "Why do the subtitles get worse as the film goes on?", "acceptedAnswer": {"@type": "Answer", "text": "They were made for a copy at another speed. Changing the delay only fixes one moment. You need another subtitle, or something that corrects the speed."}}]}</script>
+</head>
+<body>
+<header class="bar">
+  <a class="wm" href="../../" aria-label="Lumos home"><svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px"><defs><radialGradient id="ng" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFDF5" stop-opacity=".95"/><stop offset="30%" stop-color="#FFEAA6" stop-opacity=".55"/><stop offset="100%" stop-color="#F5CF76" stop-opacity="0"/></radialGradient></defs><circle cx="27" cy="20" r="36" fill="url(#ng)"/><path d="M23.5 24 L30.5 24 L32.2 102 L21.8 102 Z" fill="#fff"/><circle cx="27" cy="102" r="5.2" fill="#fff"/><circle cx="27" cy="20" r="5.6" fill="#FFFDF5"/></svg><span>umos</span></a>
+  <nav class="links" aria-label="Main">
+    <a href="../../#why">Features</a>
+    <a href="../../compare/">Compare</a>
+    <a href="../../guides/">Guides</a>
+    <a class="btn" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Download</a>
+  </nav>
+</header>
+<main>
+<p class="crumbs"><a href="../../">Lumos</a> / <a href="../../guides/">Guides</a> / Subtitles in Stremio</p>
+<h1>Subtitles out of sync in Stremio on your TV</h1>
+<p class="by">By the developer of Lumos · Updated December 2026</p>
+<p class="lede">The subtitles start fine and by the middle of the film they are a minute off. Or they are off from the first line. Which of the two it is tells you what's wrong and which fix will work.</p>
+
+<h2>Why it happens</h2>
+<p>A subtitle is a list of lines with a time for each one, made for one particular copy of the film. You are watching another copy. There are three ways they can differ:</p>
+<ul>
+  <li><b>It starts at another moment.</b> Your copy has a longer logo at the beginning, for example. Every line is off by the same amount.</li>
+  <li><b>It runs at another speed.</b> Films play at 24 pictures per second and many European copies at 25. The subtitles start well and drift further away, up to several minutes by the end.</li>
+  <li><b>It has other cuts.</b> A recap, a break or an extended scene. The subtitles are right until that point and wrong after it.</li>
+</ul>
+
+<h2>Four ways to fix it</h2>
+
+<h3>1. Choose another subtitle</h3>
+<p>Look at the languages in the player's subtitle list first. If the video brings its own subtitles in yours, those are almost always in time. If it doesn't, try the others on the list: some were made for a copy like yours.</p>
+
+<h3>2. Change the delay</h3>
+<p>Stremio lets you move the subtitles forwards or back in the player. This fixes the first problem, a constant difference. It can't fix a different speed or other cuts, because the difference keeps changing.</p>
+
+<h3>3. Stremio's auto sync</h3>
+<p>In December 2026 Stremio added its own auto sync, for people who pay for its Supporter plan. On Android TV it needs version 1.14.0 or newer and works when you choose a subtitle. <a href="https://www.avpasion.com/stremio-problemas-subtitulos-coinciden-audio/">AVPasión</a> puts the yearly plan at US$39.99. If you already support Stremio, try this before anything else.</p>
+
+<h3>4. Subtitles in sync in Lumos</h3>
+<p>Lumos is the home screen I make, and this is part of Lumos Maxima, the paid version: $9.99 once, with seven days to try it.</p>
+<p>When you press Play, Instant Play picks a stream and Lumos looks for subtitles in your language, in the subtitle addons you have in Stremio and in OpenSubtitles. Then it compares the times of their lines with those of the subtitles inside the video, in whatever language those are, and corrects what doesn't match: a constant difference, another speed or other cuts. The video doesn't wait for it.</p>
+<ol>
+  <li>Install Lumos and connect Stremio.</li>
+  <li>In <b>Settings › Playback</b>, check that <b>Instant Play</b> and <b>Subtitles in sync</b> are on. They are from the start.</li>
+  <li>Choose your subtitle language there, and a second one if you want it for when there's nothing in the first.</li>
+  <li>Press Play on a film or an episode. If the player doesn't show the subtitles by itself, choose the one called <b>Lumos · Sync</b> in its list.</li>
+</ol>
+
+<h2>When Lumos can't fix it</h2>
+<ul>
+  <li><b>The video has no subtitles inside.</b> Then there is nothing to compare with. I checked 20 files, and 18 of them had subtitles Lumos could read.</li>
+  <li><b>It isn't sure.</b> Then it leaves the subtitle as it was. A wrong correction is worse than none.</li>
+  <li><b>You play it in another way.</b> It works in the official Stremio app, with what you start from Lumos through Instant Play. It doesn't work in Stremio Origin or Nuvio.</li>
+</ul>
+
+<h2>If it's the sound that's late</h2>
+<p>When the voices don't match the lips, the subtitles aren't the problem. Restart the TV first. If you have a soundbar or a receiver, look for the audio delay in its settings or in the TV's.</p>
+<h2>Short answers</h2>
+<h3>Why are my Stremio subtitles out of sync?</h3>
+<p>The subtitle was made for a different copy of the film. It can start at another moment, run at another speed (25 pictures per second instead of 24) or have other cuts.</p>
+<h3>Can Stremio sync subtitles automatically?</h3>
+<p>Since December 2026, for people on its Supporter plan. On Android TV it needs version 1.14.0 or newer. Lumos Maxima also does it, for what you play from Lumos in the official Stremio app.</p>
+<h3>Why do the subtitles get worse as the film goes on?</h3>
+<p>They were made for a copy at another speed. Changing the delay only fixes one moment. You need another subtitle, or something that corrects the speed.</p>
+
+<section class="get">
+  <h2>If you want to try Lumos</h2>
+  <p>On your TV, open the <b>Downloader</b> app and enter <b class="code">5170614</b>. That downloads Lumos Setup, which installs Lumos. The basic home screen is free and every install starts with seven days of everything. The <a href="../../#install">install steps</a> are on the home page.</p>
+  <p><a class="btn" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Download Lumos Setup</a></p>
+</section>
+
+</main>
+<footer>
+  <nav aria-label="Footer">
+    <a href="../../">Home</a>
+    <a href="../../compare/">Compare</a>
+    <a href="../../guides/">Guides</a>
+    <a href="https://github.com/lumos-tv/lumos/releases">Releases</a>
+    <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">Privacy</a>
+    <a href="https://github.com/lumos-tv/lumos">GitHub</a>
+  </nav>
+  <nav class="langs" aria-label="Language">
+    <span aria-current="true">English</span>
+    <a href="../../es/guides/stremio-subtitles-out-of-sync/" lang="es" hreflang="es">Español</a>
+    <a href="../../pt/guides/stremio-subtitles-out-of-sync/" lang="pt-BR" hreflang="pt-BR">Português</a>
+  </nav>
+  <p class="owner">Lumos is made and owned by Lumos.</p>
+  <p>Lumos is an independent project. Projectivy Launcher, Plume Launcher, Stremio, Nuvio, Trakt and Simkl belong to their owners and are not affiliated with Lumos. Android TV and Google TV are trademarks of Google LLC.</p>
+</footer>
+</body>
+</html>

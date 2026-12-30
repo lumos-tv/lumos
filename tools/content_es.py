@@ -61,7 +61,7 @@ page(
   <li><b>Projectivy Launcher</b> es el que te conviene si quieres personalizarlo todo: fondos de pantalla, íconos, categorías, entradas HDMI. Está en Play Store y casi todo es gratis.</li>
   <li><b>Plume Launcher</b> es el que te conviene si quieres algo diminuto y de código abierto que muestre tus apps y tu siguiente episodio, y nada más.</li>
   <li><b>Lumos</b> es para quienes quieren que la pantalla de inicio gire en torno a películas y series: recomendaciones, una página para cada título y extras para Stremio. Es de código cerrado, y la mayoría de las funciones requieren una mejora de pago único.</li>
-  <li><b>La pantalla de inicio de Google TV</b> sigue siendo la opción más simple si no te molestan los anuncios o si usas perfiles para niños.</li>
+  <li><b>La pantalla de inicio de Google TV</b> sigue siendo la opción más simple si no te molestan los anuncios o si ya usas su perfil para niños.</li>
 </ul>
 
 <h2>Lado a lado</h2>
@@ -75,7 +75,7 @@ page(
 <tr><th>Idea principal</th><td>Primero películas y series, después las apps.</td><td>Primero las apps, con mucha personalización.</td><td>Tus apps y tu siguiente episodio, lo más liviano posible.</td><td>Las recomendaciones de Google entre tus servicios.</td></tr>
 <tr><th>Recomendaciones</th><td>Calculadas en la TV a partir de lo que ves.</td><td>Muestra las filas que publican tus apps.</td><td>Ninguna.</td><td>Desde tu cuenta de Google.</td></tr>
 <tr><th>Seguir viendo</th><td>De Stremio, Trakt y Simkl, más las apps que lo comparten, como Netflix y Disney+, combinados en una sola fila.</td><td>De las apps que lo publican en Android TV.</td><td>De las apps que lo publican en Android TV.</td><td>De las apps que lo publican en Android TV.</td></tr>
-<tr><th>Stremio</th><td>Reproducción con un solo botón, saltar intro y resumen, siguiente episodio.</td><td>Lo abre como una app.</td><td>Lo abre como una app y muestra su Seguir viendo.</td><td>Lo abre como una app.</td></tr>
+<tr><th>Stremio</th><td>Saltar intro y resumen, siguiente episodio. Reproducción con un solo botón y subtítulos sincronizados con la mejora.</td><td>Lo abre como una app.</td><td>Lo abre como una app y muestra su Seguir viendo.</td><td>Lo abre como una app.</td></tr>
 <tr><th>Personalización</th><td>Las filas y su orden, apps fijadas.</td><td>La mayor de todos los launchers.</td><td>Muy poca, a propósito.</td><td>Muy poca.</td></tr>
 <tr><th>Idiomas</th><td>Inglés, español y portugués de Brasil.</td><td>Muchos.</td><td>Varios.</td><td>Muchos.</td></tr>
 </tbody></table></div>
@@ -103,7 +103,7 @@ page(
 <ul>
   <li>Quieres instalarlo desde Play Store y terminar en un minuto.</li>
   <li>Quieres controlar cómo se ve todo: fondos de pantalla, formas de los íconos, categorías, espaciado.</li>
-  <li>Quieres tus entradas HDMI en la pantalla de inicio.</li>
+  <li>Quieres que la TV se encienda directo en una app o en una entrada HDMI.</li>
   <li>Lo quieres en un idioma que no sea inglés, español o portugués: por ahora Lumos tiene esos tres.</li>
   <li>No quieres pagar nada. Casi todo Projectivy es gratis.</li>
 </ul>
@@ -122,12 +122,12 @@ page(
 <div class="tbl"><table>
 <thead><tr><th></th><th>Lumos</th><th>Projectivy Launcher</th></tr></thead>
 <tbody>
-<tr><th>Precio</th><td>Versión básica gratis. US$9.99 una sola vez desbloquea las recomendaciones, Descubrir e Instant Play. Saltar intros es gratis.</td><td>Gratis. Una compra única opcional desbloquea opciones extra.</td></tr>
+<tr><th>Precio</th><td>Versión básica gratis. US$9.99 una sola vez desbloquea las recomendaciones, Descubrir e Instant Play. Saltar intros y los perfiles son gratis.</td><td>Gratis. Una compra única opcional desbloquea opciones extra.</td></tr>
 <tr><th>Instalación</th><td>Descargas Lumos Setup en la TV. Él instala Lumos.</td><td>Google Play Store.</td></tr>
 <tr><th>Qué muestra la pantalla de inicio</th><td>Una vista grande del título seleccionado, luego filas de películas y series, luego las apps.</td><td>Tus apps por categorías, más las filas que publican las apps.</td></tr>
 <tr><th>Recomendaciones</th><td>Propias, calculadas en la TV.</td><td>Lo que tus apps publiquen en Android TV.</td></tr>
 <tr><th>Personalización</th><td>Qué filas, su orden, apps fijadas.</td><td>Casi todo.</td></tr>
-<tr><th>Entradas HDMI</th><td>No.</td><td>Sí.</td></tr>
+<tr><th>Entradas HDMI</th><td>Sí, junto a tus apps.</td><td>Sí.</td></tr>
 <tr><th>Idiomas</th><td>Inglés, español y portugués de Brasil.</td><td>Muchos.</td></tr>
 <tr><th>Trayectoria</th><td>Nuevo. Todavía en la versión 0.9.</td><td>Varios años, con una gran base de usuarios.</td></tr>
 </tbody></table></div>
@@ -180,7 +180,7 @@ page(
 <tbody>
 <tr><th>Precio</th><td>Versión básica gratis. US$9.99 una sola vez por todo.</td><td>Gratis.</td></tr>
 <tr><th>Código fuente</th><td>Cerrado.</td><td>Abierto (GPL).</td></tr>
-<tr><th>Tamaño</th><td>Unos 7 MB.</td><td>Unos 0.5 MB.</td></tr>
+<tr><th>Tamaño</th><td>Unos 12 MB.</td><td>Unos 0.5 MB.</td></tr>
 <tr><th>Pantalla de inicio</th><td>La imagen del título seleccionado, filas de películas y series, apps.</td><td>Tus apps favoritas y tu siguiente episodio.</td></tr>
 <tr><th>Seguir viendo</th><td>Se lee de tus cuentas de Stremio, Trakt y Simkl, y de las apps que lo comparten con la TV, como Netflix y Disney+.</td><td>Se lee de la lista Watch Next de Android TV, que incluye Stremio y Nuvio.</td></tr>
 <tr><th>Recomendaciones y búsqueda</th><td>Sí, ambas propias.</td><td>No.</td></tr>
@@ -196,7 +196,7 @@ page(
     [("Comparar", "compare/"), ("Plume Launcher", None)],
     faq=[
         ("¿Plume Launcher es de código abierto?", "Sí. Plume Launcher se publica bajo la GPL y su código está en GitHub. Lumos es de código cerrado."),
-        ("¿Cuál es más liviano, Plume o Lumos?", "Plume. Pesa unos 0.5 MB y dibuja muy poco. Lumos pesa unos 7 MB y muestra imágenes, tráileres y recomendaciones."),
+        ("¿Cuál es más liviano, Plume o Lumos?", "Plume. Pesa unos 0.5 MB y dibuja muy poco. Lumos pesa unos 12 MB y muestra imágenes, tráileres y recomendaciones."),
         ("¿Plume muestra el Seguir viendo de Stremio?", "Sí, a través de la lista Watch Next de Android TV. Lumos lo lee de tu cuenta de Stremio y además puede iniciar el stream y mostrar Saltar intro."),
     ],
 )
@@ -206,7 +206,7 @@ page(
     "compare/google-tv-home/",
     "Lumos vs. la pantalla de inicio de Google TV: qué ganas y qué pierdes",
     "Lumos vs. la pantalla de inicio de Google TV",
-    "Qué cambia cuando reemplazas la pantalla de inicio original de Google TV por Lumos: sin anuncios y con recomendaciones locales, pero sin perfiles para niños ni pestaña En vivo. El launcher original sigue instalado.",
+    "Qué cambia cuando reemplazas la pantalla de inicio original de Google TV por Lumos: sin anuncios, con recomendaciones locales y perfiles con su propio historial, pero sin pestaña En vivo. El launcher original sigue instalado.",
     """
 <p class="lede">La pantalla de inicio de Google TV funciona, y para mucha gente está bien. Las razones habituales para cambiarla son el banner patrocinado de arriba, las filas que no puedes quitar y la sensación de que se pone más lenta con cada actualización.</p>
 
@@ -215,13 +215,14 @@ page(
   <li><b>Sin anuncios.</b> Lumos no tiene títulos patrocinados y nadie puede comprar un lugar en tu pantalla.</li>
   <li><b>Recomendaciones que se quedan en la TV.</b> Las de Google salen de tu cuenta de Google. Lumos calcula las suyas con lo que ves en esta TV y no sube nada.</li>
   <li><b>Filas que tú controlas.</b> Eliges qué filas existen y en qué orden.</li>
+  <li><b>Perfiles sin cuentas de Google.</b> Hasta ocho, cada uno con su historial y sus ajustes, y <a href="{root}guides/android-tv-kids-profile/">perfiles de niños</a> con un límite por día.</li>
   <li><b>Stremio como fuente de primera clase.</b> Google TV trata a Stremio como una app más.</li>
 </ul>
 
 <h2>A qué renuncias</h2>
 <p>Asegúrate de que esto no te importe antes de cambiar.</p>
 <ul>
-  <li><b>Perfiles y perfiles para niños.</b> Lumos tiene un solo historial por TV y no tiene controles parentales.</li>
+  <li><b>Lo que va con tu cuenta de Google.</b> El perfil para niños de Google la usa como candado y aparece en Family Link. El de Lumos se queda en esta TV.</li>
   <li><b>La pestaña En vivo y los canales gratis.</b> Lumos no muestra TV en vivo.</li>
   <li><b>Tu lista para ver de Google</b> en la pantalla de inicio. Lumos usa las listas de Stremio, Trakt o Simkl.</li>
   <li><b>Recomendaciones dentro de los servicios pagos.</b> Google sabe más sobre lo que Netflix o Disney+ están promocionando. Lumos muestra las novedades en tus servicios y abre los títulos en sus apps, pero sus recomendaciones salen de tu historial.</li>
@@ -240,7 +241,7 @@ page(
     [("Comparar", "compare/"), ("Pantalla de inicio de Google TV", None)],
     faq=[
         ("¿Lumos borra el launcher de Google TV?", "No. La pantalla de inicio original sigue instalada e intacta. Para volver, desactiva el servicio de accesibilidad de Lumos o desinstala Lumos."),
-        ("¿Lumos tiene perfiles para niños?", "No. Lumos guarda un solo historial por TV y no tiene controles parentales. Si dependes de los perfiles para niños de Google TV, quédate con la pantalla de inicio original."),
+        ("¿Lumos tiene perfiles para niños?", "Sí, en la versión gratis. El perfil de un niño muestra títulos para la edad que elijas, abre solo las apps que permitas y puede tener un límite por día, una hora de dormir y un PIN."),
     ],
 )
 
@@ -249,7 +250,7 @@ page(
     "guides/",
     "Guías sobre las pantallas de inicio de Android TV y Google TV",
     "Guías",
-    "Guías prácticas sobre las pantallas de inicio de Android TV y Google TV: quitar los anuncios, hacer que el botón de inicio abra otro launcher y poner Stremio en la pantalla de inicio.",
+    "Guías prácticas sobre las pantallas de inicio de Android TV y Google TV: quitar los anuncios, hacer que el botón de inicio abra otro launcher, perfiles para la familia y los niños, entradas HDMI y Stremio.",
     """
 <p class="lede">Notas sobre problemas con los que me topé mientras hacía un launcher. La mayoría sirve para cualquier launcher, no solo para Lumos.</p>
 <div class="list">
@@ -257,6 +258,10 @@ page(
   <a href="android-tv-home-button-launcher/"><b>Por qué el botón de inicio ignora tu nuevo launcher</b><span>La configuración restringida en Android 13 y posteriores, y tres formas de resolverla</span></a>
   <a href="stremio-android-tv-home-screen/"><b>Stremio en la pantalla de inicio de tu TV</b><span>Seguir viendo, reproducción con un solo botón y saltar intro</span></a>
   <a href="skip-intro-stremio-android-tv/"><b>Cómo saltar intros en Stremio en tu TV</b><span>Gratis, en cuatro pasos, y por qué a veces falta el botón</span></a>
+  <a href="stremio-subtitles-out-of-sync/"><b>Subtítulos desincronizados en Stremio</b><span>Por qué pasa y cuatro formas de arreglarlo</span></a>
+  <a href="android-tv-kids-profile/"><b>Un perfil de niños con límite de tiempo en Android TV</b><span>El que trae Google TV y el de Lumos</span></a>
+  <a href="android-tv-profiles/"><b>Un perfil para cada persona en la misma TV</b><span>Historial separado, incluso con una sola cuenta de Stremio</span></a>
+  <a href="hdmi-inputs-android-tv-home-screen/"><b>Las entradas HDMI en la pantalla de inicio</b><span>Abre la consola como una app más</span></a>
   <a href="best-android-tv-launchers/"><b>Launchers para Android TV en 2026</b><span>Siete, y para quién es cada uno</span></a>
 </div>
 <h2>Comparaciones</h2>
@@ -388,6 +393,7 @@ page(
 
 <h2>Reproducción con un solo botón</h2>
 <p>Stremio te pide que elijas un stream cada vez. Lumos tiene una función llamada Instant Play que elige por ti. Defines una vez tu calidad e idioma preferidos. Cuando presionas Reproducir, Lumos les pide streams a tus addons de Stremio, elige el que mejor coincide y se lo pasa al reproductor de Stremio.</p>
+<p>Si los subtítulos van adelantados o atrasados con ese stream, Lumos también los corrige. La guía sobre <a href="{root}guides/stremio-subtitles-out-of-sync/">subtítulos desincronizados</a> explica cómo, y cuándo no puede.</p>
 <p>Solo usa los addons que ya tienes en Stremio. Lumos no ofrece streams ni addons propios. Si prefieres elegir tú, hay un ajuste para que Reproducir abra siempre la lista de streams.</p>
 
 <figure><img src="{site}assets/v3/home-hawkeye-960.webp" alt="Inicio de Lumos con una serie seleccionada y una fila Seguir viendo" width="960" height="540" loading="lazy" /><figcaption>Seguir viendo en el Inicio de Lumos, leído de la biblioteca de Stremio.</figcaption></figure>
@@ -460,7 +466,7 @@ page(
 </ul>
 
 <h2>Cuánto cuesta</h2>
-<p>Saltar intros, resúmenes y créditos está en la versión gratis. También Seguir viendo en la pantalla de inicio y la búsqueda.</p>
+<p>Saltar intros, resúmenes y créditos está en la versión gratis. También Seguir viendo en la pantalla de inicio, la búsqueda y los perfiles.</p>
 <p>La parte de pago tiene las recomendaciones, Descubrir, A continuación, más de una cuenta conectada e Instant Play, que elige el stream por ti. Son US$9.99 una sola vez, y cada instalación empieza con siete días de todo eso.</p>
 
 <h2>¿Tengo que cambiar mi pantalla de inicio?</h2>
@@ -471,6 +477,218 @@ page(
         ("¿Se pueden saltar las intros en Stremio en Android TV?", "Sí. Lumos, una app gratis para Android TV y Google TV, muestra un botón Saltar intro sobre el reproductor de Stremio en los episodios cubiertos por bases de datos comunitarias."),
         ("¿Saltar intro es gratis en Lumos?", "Sí. Saltar intros, resúmenes y créditos es parte de la versión gratis. La mejora de US$9.99 por única vez es para las recomendaciones, Descubrir e Instant Play."),
         ("¿Funciona con VLC o MX Player?", "No. El botón se muestra sobre los reproductores propios de Stremio, Stremio Origin y Nuvio, no sobre un reproductor externo."),
+    ],
+)
+
+# --------------------------------------------------------------------------- kids
+page(
+    "guides/android-tv-kids-profile/",
+    "Perfil de niños con límite de tiempo en Android TV y Google TV",
+    "Un perfil de niños con límite de tiempo en Android TV",
+    "Cómo crear un perfil de niños en Android TV o Google TV: solo títulos para su edad, solo las apps que eliges, un límite por día y una hora de dormir. El de Google y el de Lumos, los dos gratis.",
+    """
+<p class="lede">Una TV es más difícil de prestar que un teléfono. Hay un solo control, un solo historial, y cualquier app está a un par de botones. Google TV trae su propio perfil para niños, y puede que te alcance. Lumos, la pantalla de inicio que hago yo, también tiene uno. Esto es lo que hace cada uno.</p>
+
+<h2>El perfil para niños de Google TV</h2>
+<p>En la pantalla de inicio de Google TV, abre tu foto de perfil, elige agregar una cuenta y luego <b>agregar un niño</b>. El niño no necesita una cuenta de Google. Tú eliges las apps, un límite por día de hasta ocho horas, una hora de dormir y una clasificación máxima para las películas y series que sugiere Google. Para salir del perfil pide el PIN o la contraseña de tu cuenta de Google.</p>
+<p>Dos cosas para saber, las dos de la <a href="https://support.google.com/googletv/answer/10070481?hl=es">página de ayuda de Google</a>: no está disponible en todas las regiones ni en todos los dispositivos, y el límite de clasificación no alcanza a lo que las propias apps sugieren o muestran al buscar.</p>
+
+<h2>El perfil de un niño en Lumos</h2>
+<p>Está en la versión gratis. Reemplaza la pantalla de inicio mientras el niño usa la TV, con sus propias filas, su propio Seguir viendo y sus propias recomendaciones.</p>
+<ol>
+  <li>Abre <b>Ajustes › Perfiles › Agregar un perfil</b> y elige <b>Para un niño</b>.</li>
+  <li>Elige un nombre y una imagen, y después su edad.</li>
+  <li>Decide si quieres un PIN. Lumos lo pide para salir del perfil y para abrir una app bloqueada. Sin PIN, cualquiera puede cambiar de perfil.</li>
+  <li>Elige qué apps puede abrir. Ninguna está bien: sus películas y series se reproducen igual.</li>
+</ol>
+<p>Lumos toma las clasificaciones de TMDB, una base de datos de cine, y el perfil de un niño queda vacío hasta que agregas una clave gratis de TMDB. La TV muestra un código para hacerlo desde tu teléfono.</p>
+
+<figure><img src="{site}assets/v3/kids-960.webp" alt="La pantalla de inicio de un niño en Lumos, con filas para su edad y el tiempo que le queda hoy" width="960" height="540" loading="lazy" /><figcaption>El inicio de un niño de 6 a 8 años. Arriba está el tiempo que le queda hoy.</figcaption></figure>
+
+<h2>Qué muestra en cada edad</h2>
+<div class="tbl"><table>
+<thead><tr><th>Edad</th><th>Qué hay</th></tr></thead>
+<tbody>
+<tr><th>Hasta 5 años</th><td>Dibujos y películas tranquilas, con imágenes grandes y poco para leer.</td></tr>
+<tr><th>6 a 8 años</th><td>Películas familiares, dibujos y superhéroes para su edad.</td></tr>
+<tr><th>9 a 12 años</th><td>Aventura, fantasía y series para toda la familia.</td></tr>
+<tr><th>13 a 15 años</th><td>La mayoría de las películas y series, sin terror ni nada clasificado para adultos.</td></tr>
+</tbody></table></div>
+<p>No hay una lista de títulos aprobados. Lumos calcula una edad para cada uno a partir de las clasificaciones que le dieron distintos países, sus géneros y temas, y la guía para padres de IMDb, que puede subir la edad pero nunca bajarla. Si no hay nada sólido en qué basarse, el título no aparece.</p>
+<p>Con alguno se va a equivocar para tu familia. Mantén presionado OK en cualquier película o serie, elige <b>Para los niños</b>, y se muestra siempre o nunca, sea cual sea su edad.</p>
+
+<h2>Apps, límite por día y hora de dormir</h2>
+<p>Solo se abren las apps que eliges. Todo lo demás está bloqueado, también las apps que instales después, hasta que las permitas.</p>
+<p>El límite por día va de 30 minutos a 3 horas. Cuenta mientras navegan o ven algo, en Lumos y en sus apps, y vuelve a empezar a las 6 de la mañana. La hora de dormir puede ser cualquier media hora entre las 18:00 y las 23:00, y dura hasta las 6 de la mañana. Lumos avisa 5 minutos y 1 minuto antes de que se acabe el límite, y puedes dar más tiempo con tu PIN.</p>
+
+<figure><img src="{site}assets/v3/kids-limit-960.webp" alt="El perfil de un niño en los Ajustes de Lumos, con un límite de 1 hora 30 minutos por día y hora de dormir a las 20:00" width="960" height="540" loading="lazy" /><figcaption>Ajustes › Perfiles, con el nombre del niño abierto.</figcaption></figure>
+
+<h2>Qué no puede hacer</h2>
+<ul>
+  <li><b>No puede filtrar dentro de otra app.</b> Si permites Netflix o Disney+, deja abierto en ella un perfil de niños.</li>
+  <li><b>Necesita dos permisos.</b> <b>El botón Inicio abre Lumos</b> tiene que estar activado, o el botón de inicio saca del perfil. Con el acceso a notificaciones, Lumos también puede detener un título que no es para su edad cuando empieza en un reproductor.</li>
+  <li><b>No es una caja fuerte.</b> Mantiene a un niño en lo que elegiste. Un adolescente con tiempo y acceso a la configuración de la TV podría desactivar Lumos.</li>
+</ul>
+
+<h2>Cuál usar</h2>
+<p>Usa el de Google si tu hijo mira sobre todo dentro de Netflix, Disney+ o YouTube Kids y tu TV lo ofrece. Usa el de Lumos si ya usas Lumos, si ves con Stremio o si quieres que lo que aparece en pantalla siga la edad del niño. Si los adultos de la casa también comparten la TV, mira <a href="{root}guides/android-tv-profiles/">un perfil para cada persona</a>.</p>
+""",
+    [("Guías", "guides/"), ("Perfil de niños", None)],
+    faq=[
+        ("¿Se puede poner un límite de tiempo en Android TV?", "Sí. El perfil para niños de Google TV tiene un límite por día y una hora de dormir. Lumos, una pantalla de inicio gratis para Android TV y Google TV, también tiene las dos cosas, y avisa 5 minutos y 1 minuto antes de que se acabe el límite."),
+        ("¿Cómo bloqueo apps para un niño en Android TV?", "En Lumos, el perfil de un niño abre solo las apps que elegiste, y las nuevas quedan bloqueadas hasta que las permitas. El perfil para niños de Google TV también te deja elegir las apps."),
+        ("¿El perfil de niños de Lumos es gratis?", "Sí. Los perfiles, los perfiles de niños, el PIN, el límite por día y la hora de dormir están en la versión gratis. El perfil de un niño necesita además una clave gratis de TMDB para las clasificaciones por edad."),
+    ],
+)
+
+# --------------------------------------------------------------------------- profiles
+page(
+    "guides/android-tv-profiles/",
+    "Perfiles separados en Android TV: historial y recomendaciones para cada persona",
+    "Un perfil para cada persona en la misma TV",
+    "Cómo separar el Seguir viendo y las recomendaciones de cada persona en una sola Android TV o Google TV, incluso si todos comparten una cuenta de Stremio. Gratis en Lumos.",
+    """
+<p class="lede">Cuando dos personas comparten una TV, Seguir viendo es de quien la usó último y las recomendaciones terminan sin ser para nadie. Netflix lo resuelve con perfiles, pero solo dentro de Netflix. Así se hace para toda la pantalla de inicio.</p>
+
+<h2>Con cuentas de Google</h2>
+<p>Google TV puede tener varias cuentas de Google, y cada una recibe sus recomendaciones y su lista. Ya viene incluido, así que pruébalo primero. Hay que agregar la cuenta de Google de todos a la TV, y no separa lo que ven en Stremio si comparten esa cuenta.</p>
+
+<h2>Con Lumos</h2>
+<p>Lumos, la pantalla de inicio que hago yo, tiene perfiles en su versión gratis. Una TV puede tener hasta ocho.</p>
+
+<figure><img src="{site}assets/v3/profiles-960.webp" alt="Lumos preguntando quién mira, con tres perfiles y sus imágenes" width="960" height="540" loading="lazy" /><figcaption>Puede preguntar cada vez que se enciende la TV, o seguir con el último perfil.</figcaption></figure>
+
+<p>Cada perfil tiene lo suyo:</p>
+<ul>
+  <li>Seguir viendo, historial y recomendaciones</li>
+  <li>filas, pestañas y ajustes, que empiezan como una copia de los tuyos y después van por su cuenta</li>
+  <li>idioma, para los menús, el audio y los subtítulos</li>
+  <li>cuentas, si esa persona tiene una de Stremio, Trakt o Simkl</li>
+  <li>PIN, si lo quiere</li>
+</ul>
+<p>La ciudad para el clima, el botón de inicio y las actualizaciones son iguales para todos.</p>
+
+<h3>Cómo se crea</h3>
+<ol>
+  <li>Abre <b>Ajustes › Perfiles › Agregar un perfil</b>.</li>
+  <li>Elige un nombre y una imagen. Lo que viste hasta ahora queda en el primer perfil, que se llama Principal.</li>
+  <li>En <b>Al encender la TV</b>, elige si Lumos pregunta quién mira o sigue con el último perfil.</li>
+</ol>
+<p>Para cambiar de perfil después, usa la imagen que está arriba a la derecha en la pantalla de inicio.</p>
+
+<h2>Si comparten una cuenta de Stremio</h2>
+<p>Stremio guarda en una sola biblioteca todo lo que se ve con esa cuenta, así que por sí solo los mezcla. En Lumos, dos perfiles pueden usar la misma cuenta y seguir separados. Lo que cada uno ve, marca o pone en Me encanta en Lumos cuenta solo para él.</p>
+<p>Lo que se vio fuera de Lumos, por ejemplo en un teléfono, no se puede distinguir. Va al primer perfil que tuvo la cuenta. Otro también puede tenerlo en cuenta, con <b>Contar lo que se vio fuera de Lumos</b>.</p>
+<p>Si crearon perfiles dentro de Stremio, puedes vincular cada perfil de Lumos con uno de ellos. Es opcional, y varios pueden compartir uno. Si Stremio pregunta siempre quién mira, abre <b>Settings › Profiles › Ask for PIN again after</b> en Stremio y elige <b>Never</b>. Si alguien ahí tiene un PIN, elige un tiempo, para que Stremio lo siga pidiendo.</p>
+
+<h2>Cuando algo queda en el perfil equivocado</h2>
+<p>Pasa: presionas Reproducir sin mirar de quién es el perfil. Mantén presionado OK en el título y elige <b>Lo vio otra persona</b>. Sale de tu historial y de tus recomendaciones y pasa a las suyas, con el punto en que quedó. También funciona con un solo episodio.</p>
+
+<h2>¿Y los niños?</h2>
+<p>El perfil de un niño es de otro tipo, con una edad, apps elegidas y un límite de tiempo. Lo explica la guía sobre <a href="{root}guides/android-tv-kids-profile/">perfiles de niños</a>. Lo que ve un niño nunca aparece en el Seguir viendo ni en las recomendaciones de los demás.</p>
+""",
+    [("Guías", "guides/"), ("Perfiles", None)],
+    faq=[
+        ("¿Android TV puede tener varios perfiles?", "Google TV puede tener varias cuentas de Google, cada una con sus recomendaciones. Lumos, una pantalla de inicio gratis para Android TV y Google TV, suma hasta ocho perfiles con su propio historial, ajustes e idioma, sin una cuenta de Google para cada persona."),
+        ("¿Dos personas pueden compartir una cuenta de Stremio sin mezclar el historial?", "En Lumos, sí. Dos perfiles pueden usar la misma cuenta de Stremio, y lo que cada uno reproduce desde Lumos cuenta solo para él. Stremio por su lado sigue guardando todo en una sola biblioteca."),
+        ("¿Un perfil puede tener PIN?", "Sí. Cada persona puede ponerle un PIN a su perfil. El PIN del perfil principal los abre todos."),
+    ],
+)
+
+# --------------------------------------------------------------------------- subtitles
+page(
+    "guides/stremio-subtitles-out-of-sync/",
+    "Subtítulos desincronizados en Stremio en Android TV: por qué pasa y cómo arreglarlo",
+    "Subtítulos desincronizados en Stremio en tu TV",
+    "Por qué los subtítulos van adelantados o atrasados en Stremio en Android TV y Google TV, y cuatro formas de arreglarlo: otro subtítulo, el retraso, la sincronización de Stremio y Lumos.",
+    """
+<p class="lede">Los subtítulos empiezan bien y a mitad de la película están corridos un minuto. O están mal desde la primera línea. Cuál de las dos cosas te pasa dice qué está mal y qué arreglo va a funcionar.</p>
+
+<h2>Por qué pasa</h2>
+<p>Un subtítulo es una lista de líneas con un tiempo para cada una, hecha para una copia en particular de la película. Tú estás viendo otra copia. Pueden diferir de tres formas:</p>
+<ul>
+  <li><b>Empieza en otro momento.</b> Tu copia tiene un logo más largo al principio, por ejemplo. Todas las líneas están corridas lo mismo.</li>
+  <li><b>Va a otra velocidad.</b> El cine va a 24 imágenes por segundo y muchas copias europeas a 25. Los subtítulos empiezan bien y se van alejando, hasta varios minutos al final.</li>
+  <li><b>Tiene otros cortes.</b> Un resumen, una pausa o una escena extendida. Los subtítulos están bien hasta ahí y mal después.</li>
+</ul>
+
+<h2>Cuatro formas de arreglarlo</h2>
+
+<h3>1. Elige otro subtítulo</h3>
+<p>Mira primero los idiomas en la lista de subtítulos del reproductor. Si el video trae sus propios subtítulos en el tuyo, esos casi siempre van a tiempo. Si no, prueba los otros de la lista: alguno puede estar hecho para una copia como la tuya.</p>
+
+<h3>2. Cambia el retraso</h3>
+<p>Stremio te deja adelantar o atrasar los subtítulos en el reproductor. Eso arregla el primer problema, una diferencia constante. No puede arreglar otra velocidad ni otros cortes, porque la diferencia va cambiando.</p>
+
+<h3>3. La sincronización automática de Stremio</h3>
+<p>En diciembre de 2026 Stremio sumó su propia sincronización automática, para quienes pagan su plan Supporter. En Android TV necesita la versión 1.14.0 o posterior y funciona al elegir un subtítulo. <a href="https://www.avpasion.com/stremio-problemas-subtitulos-coinciden-audio/">AVPasión</a> dice que el plan anual cuesta US$39.99. Si ya apoyas a Stremio, prueba esto antes que nada.</p>
+
+<h3>4. Subtítulos sincronizados en Lumos</h3>
+<p>Lumos es la pantalla de inicio que hago yo, y esto es parte de Lumos Maxima, la versión paga: US$9.99 una sola vez, con siete días para probarla.</p>
+<p>Cuando presionas Reproducir, Instant Play elige un stream y Lumos busca subtítulos en tu idioma, en los addons de subtítulos que tienes en Stremio y en OpenSubtitles. Después compara los tiempos de sus líneas con los de los subtítulos que trae el video, en el idioma que sea, y corrige lo que no coincide: una diferencia constante, otra velocidad u otros cortes. El video no espera a que termine.</p>
+<ol>
+  <li>Instala Lumos y conecta Stremio.</li>
+  <li>En <b>Ajustes › Reproducción</b>, comprueba que <b>Instant Play</b> y <b>Subtítulos sincronizados</b> estén activados. Lo están desde el principio.</li>
+  <li>Elige ahí el idioma de tus subtítulos, y un segundo si lo quieres para cuando no haya nada en el primero.</li>
+  <li>Presiona Reproducir en una película o un episodio. Si el reproductor no muestra los subtítulos por sí solo, elige en su lista los que se llaman <b>Lumos · Sync</b>.</li>
+</ol>
+
+<h2>Cuándo Lumos no puede arreglarlo</h2>
+<ul>
+  <li><b>El video no trae subtítulos.</b> Entonces no hay con qué comparar. Revisé 20 archivos, y 18 tenían subtítulos que Lumos podía leer.</li>
+  <li><b>No está seguro.</b> Entonces deja el subtítulo como estaba. Una corrección equivocada es peor que ninguna.</li>
+  <li><b>Lo reproduces de otra forma.</b> Funciona en la app oficial de Stremio, con lo que inicias desde Lumos con Instant Play. No funciona en Stremio Origin ni en Nuvio.</li>
+</ul>
+
+<h2>Si lo que está atrasado es el sonido</h2>
+<p>Cuando las voces no coinciden con los labios, el problema no son los subtítulos. Primero reinicia la TV. Si tienes una barra de sonido o un receptor, busca el retraso de audio en sus ajustes o en los de la TV.</p>
+""",
+    [("Guías", "guides/"), ("Subtítulos en Stremio", None)],
+    faq=[
+        ("¿Por qué mis subtítulos de Stremio están desincronizados?", "El subtítulo se hizo para otra copia de la película. Puede empezar en otro momento, ir a otra velocidad (25 imágenes por segundo en lugar de 24) o tener otros cortes."),
+        ("¿Stremio puede sincronizar los subtítulos automáticamente?", "Desde diciembre de 2026, para quienes tienen su plan Supporter. En Android TV necesita la versión 1.14.0 o posterior. Lumos Maxima también lo hace, con lo que reproduces desde Lumos en la app oficial de Stremio."),
+        ("¿Por qué los subtítulos empeoran a medida que avanza la película?", "Se hicieron para una copia a otra velocidad. Cambiar el retraso solo arregla un momento. Necesitas otro subtítulo, o algo que corrija la velocidad."),
+    ],
+)
+
+# --------------------------------------------------------------------------- hdmi
+page(
+    "guides/hdmi-inputs-android-tv-home-screen/",
+    "Entradas HDMI en la pantalla de inicio de Android TV: abre la consola como una app",
+    "Las entradas HDMI en la pantalla de inicio de tu TV",
+    "Cómo cambiar de entrada HDMI en Android TV y Google TV, y cómo poner tu consola o decodificador en la pantalla de inicio como una app más, gratis, con Lumos o Projectivy.",
+    """
+<p class="lede">Tu consola está conectada a la TV, pero para llegar a ella sales de la pantalla de inicio, abres un menú de entradas y cuentas. Algunos launchers ponen las entradas HDMI junto a tus apps, así la consola es una cosa más que se abre.</p>
+
+<h2>La forma de siempre</h2>
+<p>Presiona el botón <b>Input</b> o <b>Source</b> del control y elige el puerto HDMI de la lista. Si no tienes ese botón, busca <b>Entradas</b> en la configuración rápida de la TV o en <b>Configuración</b>. Los nombres cambian según la marca.</p>
+<p>Muchos equipos también pueden cambiar la entrada por ti. Se llama HDMI-CEC, y cada marca le pone su propio nombre. Con eso activado, encender la consola la trae a la pantalla.</p>
+
+<h2>Junto a tus apps, con Lumos</h2>
+<p>Lumos es la pantalla de inicio que hago yo. Muestra cada puerto HDMI de la TV como una app más, en la versión gratis.</p>
+<ol>
+  <li>Abre <b>Apps</b> y ve a la pestaña <b>Entradas</b>. También están en <b>Todas las apps</b>.</li>
+  <li>Presiona OK en la que quieras. La TV cambia a ella.</li>
+  <li>Para tenerla en la pantalla de inicio, mantén presionado OK y elige <b>Fijar en Inicio</b>.</li>
+  <li>Para volver, presiona <b>Inicio</b> en el control de la TV. <b>El botón Inicio abre Lumos</b> tiene que estar activado en Ajustes › Pantalla de inicio.</li>
+</ol>
+<p>Cada una tiene el nombre que le pusiste en la TV. Si no le pusiste ninguno, toma el que el equipo dice tener, como PlayStation 5. Si el equipo no dice nada, queda como HDMI 1 o HDMI 2.</p>
+
+<h2>Qué puedes esperar</h2>
+<ul>
+  <li><b>Es para las TV.</b> Una caja o un stick, como un Chromecast o una Shield, no tiene entradas HDMI para mostrar. Está conectado a una.</li>
+  <li><b>Depende de la marca.</b> La TV tiene que dejar que otras apps abran sus entradas. Lumos muestra solo las que de verdad puede abrir. Lo probé en una TV TCL.</li>
+  <li><b>Atrás puede no funcionar.</b> En esa TV, Atrás no hace nada en una entrada HDMI. Inicio sí.</li>
+</ul>
+
+<h2>Con otro launcher</h2>
+<p><b>Projectivy</b> también tiene accesos a las entradas. Está en Play Store y casi todo es gratis. Si solo quieres entradas y apps, es una muy buena opción. La <a href="{root}compare/projectivy-launcher/">comparación con Lumos</a> tiene el resto de las diferencias.</p>
+""",
+    [("Guías", "guides/"), ("Entradas HDMI", None)],
+    faq=[
+        ("¿Cómo cambio de entrada HDMI en Google TV?", "Presiona el botón Input o Source del control y elige el puerto. Sin ese botón, busca Entradas en la configuración rápida de la TV o en Configuración. Un launcher como Lumos o Projectivy puede mostrarlas en la pantalla de inicio."),
+        ("¿Puedo poner mi consola en la pantalla de inicio de Android TV?", "Sí, en una TV que deje que las apps abran sus entradas. En Lumos, abre Apps, ve a Entradas, mantén presionado OK en la consola y elige Fijar en Inicio."),
+        ("¿Por qué no veo ninguna entrada HDMI en Lumos?", "O Lumos está en una caja o un stick, que no tiene ninguna, o la TV no deja que otras apps las abran."),
     ],
 )
 
@@ -500,11 +718,12 @@ page(
 <h2>Cómo elegir</h2>
 <ul>
   <li><b>Quieres controlar cada detalle.</b> Projectivy. Lleva un tiempo configurarlo.</li>
-  <li><b>Quieres widgets o varios perfiles.</b> Monet.</li>
+  <li><b>Quieres widgets.</b> Monet.</li>
+  <li><b>Varias personas comparten la TV.</b> Monet y Lumos tienen perfiles. En Lumos <a href="{root}guides/android-tv-profiles/">cada persona tiene su historial</a>, incluso con una sola cuenta de Stremio.</li>
   <li><b>Solo quieres tus apps, ordenadas.</b> AT4K, Arc o FLauncher. Antes de elegir FLauncher, revisa cuándo se actualizó por última vez.</li>
   <li><b>Tu TV es lenta o tiene poca memoria.</b> Plume. Aquí Lumos sería una mala elección, porque usa más memoria que una cuadrícula simple.</li>
   <li><b>Usas Stremio casi todos los días.</b> Lumos. Pone Seguir viendo en la pantalla de inicio y agrega Saltar intro al reproductor.</li>
-  <li><b>Tienes hijos que usan los perfiles de Google TV.</b> Quédate con la pantalla de inicio de Google. La mayoría de los launchers no reemplaza los perfiles infantiles.</li>
+  <li><b>Tienes hijos.</b> La pantalla de inicio de Google tiene un perfil para niños, y Lumos también. <a href="{root}guides/android-tv-kids-profile/">Esta guía</a> los compara.</li>
 </ul>
 
 <h2>Primero revisa el botón de inicio</h2>

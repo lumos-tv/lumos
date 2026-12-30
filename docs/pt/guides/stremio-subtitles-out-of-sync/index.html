@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Legendas fora de sincronia no Stremio no Android TV: por que acontece e como resolver</title>
+<meta name="description" content="Por que as legendas ficam adiantadas ou atrasadas no Stremio no Android TV e no Google TV, e quatro jeitos de resolver: outra legenda, o atraso, a sincronização do Stremio e o Lumos." />
+<link rel="canonical" href="https://lumostv.app/pt/guides/stremio-subtitles-out-of-sync/" />
+<link rel="alternate" hreflang="en" href="https://lumostv.app/guides/stremio-subtitles-out-of-sync/" />
+<link rel="alternate" hreflang="es" href="https://lumostv.app/es/guides/stremio-subtitles-out-of-sync/" />
+<link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/guides/stremio-subtitles-out-of-sync/" />
+<link rel="alternate" hreflang="x-default" href="https://lumostv.app/guides/stremio-subtitles-out-of-sync/" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0b0b0d" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Lumos" />
+<meta property="og:title" content="Legendas fora de sincronia no Stremio na sua TV" />
+<meta property="og:description" content="Por que as legendas ficam adiantadas ou atrasadas no Stremio no Android TV e no Google TV, e quatro jeitos de resolver: outra legenda, o atraso, a sincronização do Stremio e o Lumos." />
+<meta property="og:url" content="https://lumostv.app/pt/guides/stremio-subtitles-out-of-sync/" />
+<meta property="og:image" content="https://lumostv.app/assets/v3/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" sizes="512x512" href="../../../assets/lumos-mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../../assets/pages.css" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Legendas fora de sincronia no Stremio na sua TV", "description": "Por que as legendas ficam adiantadas ou atrasadas no Stremio no Android TV e no Google TV, e quatro jeitos de resolver: outra legenda, o atraso, a sincronização do Stremio e o Lumos.", "url": "https://lumostv.app/pt/guides/stremio-subtitles-out-of-sync/", "mainEntityOfPage": "https://lumostv.app/pt/guides/stremio-subtitles-out-of-sync/", "dateModified": "2026-12-30", "datePublished": "2026-12-30", "inLanguage": "pt-BR", "image": "https://lumostv.app/assets/v3/og-image.jpg", "author": {"@type": "Person", "name": "O desenvolvedor do Lumos", "url": "https://github.com/lumos-tv"}, "publisher": {"@type": "Organization", "name": "Lumos", "url": "https://lumostv.app/pt/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumos", "item": "https://lumostv.app/pt/"}, {"@type": "ListItem", "position": 2, "name": "Guias", "item": "https://lumostv.app/pt/guides/"}, {"@type": "ListItem", "position": 3, "name": "Legendas no Stremio", "item": "https://lumostv.app/pt/guides/stremio-subtitles-out-of-sync/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Por que minhas legendas do Stremio estão fora de sincronia?", "acceptedAnswer": {"@type": "Answer", "text": "A legenda foi feita para outra cópia do filme. Ela pode começar em outro momento, ir em outra velocidade (25 imagens por segundo em vez de 24) ou ter outros cortes."}}, {"@type": "Question", "name": "O Stremio consegue sincronizar as legendas automaticamente?", "acceptedAnswer": {"@type": "Answer", "text": "Desde dezembro de 2026, para quem tem o plano Supporter. No Android TV precisa da versão 1.14.0 ou mais nova. O Lumos Maxima também faz isso, com o que você reproduz pelo Lumos no app oficial do Stremio."}}, {"@type": "Question", "name": "Por que as legendas pioram conforme o filme avança?", "acceptedAnswer": {"@type": "Answer", "text": "Elas foram feitas para uma cópia em outra velocidade. Mudar o atraso só resolve um momento. Você precisa de outra legenda, ou de algo que corrija a velocidade."}}]}</script>
+</head>
+<body>
+<header class="bar">
+  <a class="wm" href="../../" aria-label="Página inicial do Lumos"><svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px"><defs><radialGradient id="ng" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFDF5" stop-opacity=".95"/><stop offset="30%" stop-color="#FFEAA6" stop-opacity=".55"/><stop offset="100%" stop-color="#F5CF76" stop-opacity="0"/></radialGradient></defs><circle cx="27" cy="20" r="36" fill="url(#ng)"/><path d="M23.5 24 L30.5 24 L32.2 102 L21.8 102 Z" fill="#fff"/><circle cx="27" cy="102" r="5.2" fill="#fff"/><circle cx="27" cy="20" r="5.6" fill="#FFFDF5"/></svg><span>umos</span></a>
+  <nav class="links" aria-label="Principal">
+    <a href="../../#why">Recursos</a>
+    <a href="../../compare/">Comparar</a>
+    <a href="../../guides/">Guias</a>
+    <a class="btn" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Baixar</a>
+  </nav>
+</header>
+<main>
+<p class="crumbs"><a href="../../">Lumos</a> / <a href="../../guides/">Guias</a> / Legendas no Stremio</p>
+<h1>Legendas fora de sincronia no Stremio na sua TV</h1>
+<p class="by">Pelo desenvolvedor do Lumos · Atualizado em dezembro de 2026</p>
+<p class="lede">As legendas começam bem e no meio do filme estão um minuto fora. Ou já estão erradas na primeira linha. Qual das duas coisas acontece com você mostra o que está errado e qual solução vai funcionar.</p>
+
+<h2>Por que acontece</h2>
+<p>Uma legenda é uma lista de linhas com um tempo para cada uma, feita para uma cópia específica do filme. Você está vendo outra cópia. Elas podem diferir de três jeitos:</p>
+<ul>
+  <li><b>Começa em outro momento.</b> A sua cópia tem um logo mais longo no início, por exemplo. Todas as linhas estão fora na mesma medida.</li>
+  <li><b>Vai em outra velocidade.</b> O cinema passa a 24 imagens por segundo e muitas cópias europeias a 25. As legendas começam bem e vão se afastando, até vários minutos no final.</li>
+  <li><b>Tem outros cortes.</b> Um resumo, um intervalo ou uma cena estendida. As legendas estão certas até ali e erradas depois.</li>
+</ul>
+
+<h2>Quatro jeitos de resolver</h2>
+
+<h3>1. Escolha outra legenda</h3>
+<p>Primeiro olhe os idiomas na lista de legendas do player. Se o vídeo traz legendas próprias no seu, essas quase sempre estão no tempo certo. Se não, experimente as outras da lista: alguma pode ter sido feita para uma cópia como a sua.</p>
+
+<h3>2. Mude o atraso</h3>
+<p>O Stremio deixa você adiantar ou atrasar as legendas no player. Isso resolve o primeiro problema, uma diferença constante. Não resolve outra velocidade nem outros cortes, porque a diferença vai mudando.</p>
+
+<h3>3. A sincronização automática do Stremio</h3>
+<p>Em dezembro de 2026 o Stremio ganhou uma sincronização automática própria, para quem paga o plano Supporter. No Android TV ela precisa da versão 1.14.0 ou mais nova e funciona ao escolher uma legenda. O <a href="https://www.avpasion.com/stremio-problemas-subtitulos-coinciden-audio/">AVPasión</a> diz que o plano anual custa US$ 39,99. Se você já apoia o Stremio, experimente isso antes de tudo.</p>
+
+<h3>4. Legendas sincronizadas no Lumos</h3>
+<p>O Lumos é a tela inicial que eu faço, e isso faz parte do Lumos Maxima, a versão paga: US$ 9,99 uma única vez, com sete dias para testar.</p>
+<p>Quando você aperta Assistir, o Instant Play escolhe um stream e o Lumos procura legendas no seu idioma, nos addons de legendas que você tem no Stremio e no OpenSubtitles. Depois compara os tempos das linhas com os das legendas que o vídeo traz, seja qual for o idioma, e corrige o que não bate: uma diferença constante, outra velocidade ou outros cortes. O vídeo não espera isso terminar.</p>
+<ol>
+  <li>Instale o Lumos e conecte o Stremio.</li>
+  <li>Em <b>Configurações › Reprodução</b>, confira se <b>Instant Play</b> e <b>Legendas sincronizadas</b> estão ativados. Eles já vêm assim.</li>
+  <li>Escolha ali o idioma das legendas, e um segundo se quiser, para quando não houver nada no primeiro.</li>
+  <li>Aperte Assistir em um filme ou episódio. Se o player não mostrar as legendas sozinho, escolha na lista dele as que se chamam <b>Lumos · Sync</b>.</li>
+</ol>
+
+<h2>Quando o Lumos não consegue resolver</h2>
+<ul>
+  <li><b>O vídeo não traz legendas.</b> Então não há com o que comparar. Conferi 20 arquivos, e 18 tinham legendas que o Lumos conseguia ler.</li>
+  <li><b>Ele não tem certeza.</b> Então deixa a legenda como estava. Uma correção errada é pior do que nenhuma.</li>
+  <li><b>Você reproduz de outro jeito.</b> Funciona no app oficial do Stremio, com o que você inicia pelo Lumos com o Instant Play. Não funciona no Stremio Origin nem no Nuvio.</li>
+</ul>
+
+<h2>Se o que está atrasado é o som</h2>
+<p>Quando as vozes não batem com os lábios, o problema não são as legendas. Primeiro reinicie a TV. Se você tem uma soundbar ou um receiver, procure o atraso de áudio nas configurações dele ou nas da TV.</p>
+<h2>Respostas rápidas</h2>
+<h3>Por que minhas legendas do Stremio estão fora de sincronia?</h3>
+<p>A legenda foi feita para outra cópia do filme. Ela pode começar em outro momento, ir em outra velocidade (25 imagens por segundo em vez de 24) ou ter outros cortes.</p>
+<h3>O Stremio consegue sincronizar as legendas automaticamente?</h3>
+<p>Desde dezembro de 2026, para quem tem o plano Supporter. No Android TV precisa da versão 1.14.0 ou mais nova. O Lumos Maxima também faz isso, com o que você reproduz pelo Lumos no app oficial do Stremio.</p>
+<h3>Por que as legendas pioram conforme o filme avança?</h3>
+<p>Elas foram feitas para uma cópia em outra velocidade. Mudar o atraso só resolve um momento. Você precisa de outra legenda, ou de algo que corrija a velocidade.</p>
+
+<section class="get">
+  <h2>Se quiser experimentar o Lumos</h2>
+  <p>Na sua TV, abra o app <b>Downloader</b> e digite <b class="code">5170614</b>. Isso baixa o Lumos Setup, que instala o Lumos. A tela inicial básica é grátis e toda instalação começa com sete dias de tudo liberado. Os <a href="../../#install">passos de instalação</a> estão na página inicial.</p>
+  <p><a class="btn" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Baixar o Lumos Setup</a></p>
+</section>
+
+</main>
+<footer>
+  <nav aria-label="Rodapé">
+    <a href="../../">Início</a>
+    <a href="../../compare/">Comparar</a>
+    <a href="../../guides/">Guias</a>
+    <a href="https://github.com/lumos-tv/lumos/releases">Versões</a>
+    <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">Privacidade</a>
+    <a href="https://github.com/lumos-tv/lumos">GitHub</a>
+  </nav>
+  <nav class="langs" aria-label="Idioma">
+    <a href="../../../guides/stremio-subtitles-out-of-sync/" lang="en" hreflang="en">English</a>
+    <a href="../../../es/guides/stremio-subtitles-out-of-sync/" lang="es" hreflang="es">Español</a>
+    <span aria-current="true">Português</span>
+  </nav>
+  <p class="owner">O Lumos foi criado por Lumos e é de sua propriedade.</p>
+  <p>O Lumos é um projeto independente. Projectivy Launcher, Plume Launcher, Stremio, Nuvio, Trakt e Simkl pertencem aos seus donos e não têm afiliação com o Lumos. Android TV e Google TV são marcas registradas da Google LLC.</p>
+</footer>
+</body>
+</html>

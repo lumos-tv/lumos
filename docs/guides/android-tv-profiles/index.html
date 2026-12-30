@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Separate profiles on Android TV: history and recommendations for each person</title>
+<meta name="description" content="How to keep each person's Continue watching and recommendations apart on one Android TV or Google TV, even when you all share a single Stremio account. Free in Lumos." />
+<link rel="canonical" href="https://lumostv.app/guides/android-tv-profiles/" />
+<link rel="alternate" hreflang="en" href="https://lumostv.app/guides/android-tv-profiles/" />
+<link rel="alternate" hreflang="es" href="https://lumostv.app/es/guides/android-tv-profiles/" />
+<link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/guides/android-tv-profiles/" />
+<link rel="alternate" hreflang="x-default" href="https://lumostv.app/guides/android-tv-profiles/" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0b0b0d" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Lumos" />
+<meta property="og:title" content="A profile for each person on the same TV" />
+<meta property="og:description" content="How to keep each person's Continue watching and recommendations apart on one Android TV or Google TV, even when you all share a single Stremio account. Free in Lumos." />
+<meta property="og:url" content="https://lumostv.app/guides/android-tv-profiles/" />
+<meta property="og:image" content="https://lumostv.app/assets/v3/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" sizes="512x512" href="../../assets/lumos-mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../assets/pages.css" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A profile for each person on the same TV", "description": "How to keep each person's Continue watching and recommendations apart on one Android TV or Google TV, even when you all share a single Stremio account. Free in Lumos.", "url": "https://lumostv.app/guides/android-tv-profiles/", "mainEntityOfPage": "https://lumostv.app/guides/android-tv-profiles/", "dateModified": "2026-12-30", "datePublished": "2026-12-30", "inLanguage": "en", "image": "https://lumostv.app/assets/v3/og-image.jpg", "author": {"@type": "Person", "name": "The Lumos developer", "url": "https://github.com/lumos-tv"}, "publisher": {"@type": "Organization", "name": "Lumos", "url": "https://lumostv.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumos", "item": "https://lumostv.app/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://lumostv.app/guides/"}, {"@type": "ListItem", "position": 3, "name": "Profiles", "item": "https://lumostv.app/guides/android-tv-profiles/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can Android TV have several profiles?", "acceptedAnswer": {"@type": "Answer", "text": "Google TV can hold several Google accounts, each with its own recommendations. Lumos, a free home screen for Android TV and Google TV, adds up to eight profiles with their own history, settings and language, without a Google account for each person."}}, {"@type": "Question", "name": "Can two people share a Stremio account without mixing their history?", "acceptedAnswer": {"@type": "Answer", "text": "In Lumos, yes. Two profiles can use the same Stremio account, and what each one plays from Lumos counts only for them. Stremio itself still keeps everything in one library."}}, {"@type": "Question", "name": "Can a profile have a PIN?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each person can put a PIN on their own profile. The PIN of the main profile opens all of them."}}]}</script>
+</head>
+<body>
+<header class="bar">
+  <a class="wm" href="../../" aria-label="Lumos home"><svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px"><defs><radialGradient id="ng" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFDF5" stop-opacity=".95"/><stop offset="30%" stop-color="#FFEAA6" stop-opacity=".55"/><stop offset="100%" stop-color="#F5CF76" stop-opacity="0"/></radialGradient></defs><circle cx="27" cy="20" r="36" fill="url(#ng)"/><path d="M23.5 24 L30.5 24 L32.2 102 L21.8 102 Z" fill="#fff"/><circle cx="27" cy="102" r="5.2" fill="#fff"/><circle cx="27" cy="20" r="5.6" fill="#FFFDF5"/></svg><span>umos</span></a>
+  <nav class="links" aria-label="Main">
+    <a href="../../#why">Features</a>
+    <a href="../../compare/">Compare</a>
+    <a href="../../guides/">Guides</a>
+    <a class="btn" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Download</a>
+  </nav>
+</header>
+<main>
+<p class="crumbs"><a href="../../">Lumos</a> / <a href="../../guides/">Guides</a> / Profiles</p>
+<h1>A profile for each person on the same TV</h1>
+<p class="by">By the developer of Lumos · Updated December 2026</p>
+<p class="lede">When two people share a TV, Continue watching belongs to whoever watched last and the recommendations end up being for nobody. Netflix solves it with profiles, but only inside Netflix. This is how to do it for the whole home screen.</p>
+
+<h2>With Google accounts</h2>
+<p>Google TV can hold several Google accounts, and each one gets its own recommendations and watchlist. It's built in, so try it first. It means adding everybody's Google account to the TV, and it doesn't separate what you watch in Stremio if you share that account.</p>
+
+<h2>With Lumos</h2>
+<p>Lumos, the home screen I make, has profiles in its free version. A TV can have up to eight.</p>
+
+<figure><img src="../../assets/v3/profiles-960.webp" alt="Lumos asking who's watching, with three profiles and their pictures" width="960" height="540" loading="lazy" /><figcaption>It can ask each time the TV turns on, or go on with the last profile.</figcaption></figure>
+
+<p>Each profile has its own:</p>
+<ul>
+  <li>Continue watching, history and recommendations</li>
+  <li>rows, tabs and settings, which start as a copy of yours and then go their own way</li>
+  <li>language, for the menus, the audio and the subtitles</li>
+  <li>accounts, if that person has a Stremio, Trakt or Simkl account</li>
+  <li>PIN, if they want one</li>
+</ul>
+<p>The city for the weather, the Home button and updates are the same for everyone.</p>
+
+<h3>Set it up</h3>
+<ol>
+  <li>Open <b>Settings › Profiles › Add a profile</b>.</li>
+  <li>Choose a name and a picture. What you've watched until now stays in the first profile, called Main.</li>
+  <li>In <b>When the TV turns on</b>, choose if Lumos should ask who's watching or go on with the last profile.</li>
+</ol>
+<p>To change profile later, use the picture at the top right of the home screen.</p>
+
+<h2>If you share one Stremio account</h2>
+<p>Stremio saves everything that account plays in one library, so on its own it mixes you up. In Lumos, two profiles can use the same account and stay apart. What each one plays, marks or loves in Lumos counts only for them.</p>
+<p>What was watched outside Lumos, on a phone for example, can't be told apart. It goes to the first profile that had the account. Another one can take it into account too, with <b>Count what was watched outside Lumos</b>.</p>
+<p>If you made profiles inside Stremio, you can link each Lumos profile to one of them. It's optional, and several can share one. If Stremio keeps asking who's watching, open <b>Settings › Profiles › Ask for PIN again after</b> in Stremio and choose <b>Never</b>. If somebody there has a PIN, choose a time instead, so Stremio still asks for it.</p>
+
+<h2>When something ends up in the wrong profile</h2>
+<p>It happens: you press Play without looking at whose profile it is. Hold OK on the title and choose <b>Someone else watched it</b>. It leaves your history and your recommendations and goes to theirs, with the point where it was left. It works for a single episode too.</p>
+
+<h2>And the children?</h2>
+<p>A child's profile is a different kind, with an age, chosen apps and a time limit. The guide on <a href="../../guides/android-tv-kids-profile/">kids' profiles</a> explains it. What a child watches never shows in anybody else's Continue watching or recommendations.</p>
+<h2>Short answers</h2>
+<h3>Can Android TV have several profiles?</h3>
+<p>Google TV can hold several Google accounts, each with its own recommendations. Lumos, a free home screen for Android TV and Google TV, adds up to eight profiles with their own history, settings and language, without a Google account for each person.</p>
+<h3>Can two people share a Stremio account without mixing their history?</h3>
+<p>In Lumos, yes. Two profiles can use the same Stremio account, and what each one plays from Lumos counts only for them. Stremio itself still keeps everything in one library.</p>
+<h3>Can a profile have a PIN?</h3>
+<p>Yes. Each person can put a PIN on their own profile. The PIN of the main profile opens all of them.</p>
+
+<section class="get">
+  <h2>If you want to try Lumos</h2>
+  <p>On your TV, open the <b>Downloader</b> app and enter <b class="code">5170614</b>. That downloads Lumos Setup, which installs Lumos. The basic home screen is free and every install starts with seven days of everything. The <a href="../../#install">install steps</a> are on the home page.</p>
+  <p><a class="btn" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Download Lumos Setup</a></p>
+</section>
+
+</main>
+<footer>
+  <nav aria-label="Footer">
+    <a href="../../">Home</a>
+    <a href="../../compare/">Compare</a>
+    <a href="../../guides/">Guides</a>
+    <a href="https://github.com/lumos-tv/lumos/releases">Releases</a>
+    <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">Privacy</a>
+    <a href="https://github.com/lumos-tv/lumos">GitHub</a>
+  </nav>
+  <nav class="langs" aria-label="Language">
+    <span aria-current="true">English</span>
+    <a href="../../es/guides/android-tv-profiles/" lang="es" hreflang="es">Español</a>
+    <a href="../../pt/guides/android-tv-profiles/" lang="pt-BR" hreflang="pt-BR">Português</a>
+  </nav>
+  <p class="owner">Lumos is made and owned by Lumos.</p>
+  <p>Lumos is an independent project. Projectivy Launcher, Plume Launcher, Stremio, Nuvio, Trakt and Simkl belong to their owners and are not affiliated with Lumos. Android TV and Google TV are trademarks of Google LLC.</p>
+</footer>
+</body>
+</html>

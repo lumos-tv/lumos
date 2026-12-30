@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Lumos: um launcher sem anúncios para Android TV e Google TV</title>
-  <meta name="description" content="O Lumos é uma tela inicial (launcher) para Android TV e Google TV sem anúncios nem fileiras patrocinadas. Ele recomenda com base no que você assiste, calcula tudo na própria TV e leva ao Stremio reprodução em um toque e pular abertura. Grátis, com um upgrade de pagamento único." />
+  <meta name="description" content="O Lumos é uma tela inicial (launcher) para Android TV e Google TV sem anúncios nem fileiras patrocinadas. Recomenda a partir do que você assiste, dá um perfil a cada pessoa, inclusive às crianças, e pula as aberturas no Stremio. Grátis, com um upgrade de pagamento único." />
   <link rel="canonical" href="https://lumostv.app/pt/" />
   <link rel="alternate" hreflang="en" href="https://lumostv.app/" />
   <link rel="alternate" hreflang="es" href="https://lumostv.app/es/" />
@@ -19,7 +19,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Lumos" />
   <meta property="og:title" content="Lumos: uma tela inicial sem anúncios para Android TV e Google TV" />
-  <meta property="og:description" content="Uma tela inicial para Android TV e Google TV sem anúncios. As recomendações são calculadas na TV, e o Stremio ganha reprodução em um toque e pular abertura." />
+  <meta property="og:description" content="Uma tela inicial para Android TV e Google TV sem anúncios. As recomendações são calculadas na TV, cada pessoa tem seu perfil, inclusive as crianças, e o Stremio ganha o botão de pular aberturas." />
   <meta property="og:url" content="https://lumostv.app/pt/" />
   <meta property="og:image" content="https://lumostv.app/assets/v3/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -27,7 +27,7 @@
   <meta property="og:image:alt" content="A tela inicial do Lumos em uma TV: arte em tela cheia, logo do título e uma fileira Escolhidos para você" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Lumos: uma tela inicial sem anúncios para Android TV e Google TV" />
-  <meta name="twitter:description" content="Uma tela inicial para Android TV e Google TV sem anúncios. As recomendações são calculadas na TV, e o Stremio ganha reprodução em um toque e pular abertura." />
+  <meta name="twitter:description" content="Uma tela inicial para Android TV e Google TV sem anúncios. As recomendações são calculadas na TV, cada pessoa tem seu perfil, inclusive as crianças, e o Stremio ganha o botão de pular aberturas." />
   <meta name="twitter:image" content="https://lumostv.app/assets/v3/og-image.jpg" />
 
   <link rel="icon" type="image/png" sizes="512x512" href="../assets/lumos-mark.png" />
@@ -46,8 +46,8 @@
     "applicationCategory": "EntertainmentApplication",
     "applicationSubCategory": "Launcher de tela inicial",
     "operatingSystem": "Android TV 9.0+, Google TV",
-    "description": "Uma tela inicial (launcher) para Android TV e Google TV sem anúncios nem fileiras patrocinadas. As recomendações são calculadas na TV. Leva ao Stremio reprodução em um toque, pular abertura e próximo episódio, e reúne o histórico do Stremio, do Trakt e do Simkl em uma só fileira Continuar assistindo. Abre o episódio exato na Netflix, no Disney+, no Prime Video, na Apple TV e no Hulu. Em português do Brasil, inglês e espanhol.",
-    "softwareVersion": "0.9.9",
+    "description": "Uma tela inicial (launcher) para Android TV e Google TV sem anúncios nem fileiras patrocinadas. As recomendações são calculadas na TV. Leva ao Stremio reprodução em um toque, pular abertura e próximo episódio, e reúne o histórico do Stremio, do Trakt e do Simkl em uma só fileira Continuar assistindo. Abre o episódio exato na Netflix, no Disney+, no Prime Video, na Apple TV e no Hulu. Tem um perfil para cada pessoa, e perfis infantis com uma idade, apps escolhidos, um limite por dia e uma hora de dormir. Em português do Brasil, inglês e espanhol.",
+    "softwareVersion": "0.9.10",
     "author": {
       "@type": "Person",
       "name": "O desenvolvedor do Lumos",
@@ -97,7 +97,7 @@
         "name": "O Lumos está em português e espanhol?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sim. O Lumos está em português do Brasil, inglês e espanhol. Ele segue o idioma da sua TV, ou você pode escolher um em Configurações, Aparência, Idioma. Os títulos, as sinopses e os logos dos títulos vêm do TMDB nesse idioma, e em inglês quando o TMDB não tem a tradução."
+          "text": "Sim. O Lumos está em português do Brasil, inglês e espanhol. Ele segue o idioma da sua TV, ou você pode escolher um em Configurações, Geral, Idioma. Os títulos, as sinopses e os logos dos títulos vêm do TMDB nesse idioma, e em inglês quando o TMDB não tem a tradução."
         }
       },
       {
@@ -113,7 +113,7 @@
         "name": "O Lumos rastreia o que eu assisto ou mostra anúncios?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Não. O Lumos não tem anúncios, nem analytics, nem servidor do Lumos. As recomendações são calculadas na sua TV, e seu histórico e suas contas ficam nela."
+          "text": "Não. O Lumos não tem anúncios, nem rastreamento, nem conta própria. As recomendações são calculadas na sua TV, e seu histórico e suas contas ficam nela. Só contamos quantas TVs usam o Lumos e em qual plano, de forma anônima."
         }
       },
       {
@@ -121,7 +121,15 @@
         "name": "O Lumos é grátis?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "O Lumos Básico é grátis para sempre: Início, Apps, Continuar assistindo, Buscar e pular aberturas e resumos. O Lumos Maxima desbloqueia todo o resto com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima."
+          "text": "O Lumos Básico é grátis para sempre: Início, Apps, Continuar assistindo, Buscar, os perfis e os perfis infantis, YouTube, letras de músicas e pular aberturas e resumos. O Lumos Maxima desbloqueia todo o resto com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O Lumos tem perfis e controle parental?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim, os dois na versão grátis. Cada pessoa pode ter um perfil com seu Continuar assistindo, suas recomendações, suas configurações e seu idioma, e um PIN. O perfil de uma criança mostra só o que é adequado para a idade que você escolher, abre só os apps que você permitir e pode ter um limite por dia e uma hora de dormir. O Lumos não consegue escolher o que há dentro de outro app, então deixe aberto um perfil infantil na Netflix ou no Disney+."
         }
       },
       {
@@ -161,7 +169,7 @@
         "name": "Como funcionam as atualizações?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Abra Configurações, Sobre, Buscar atualizações. O Lumos baixa a versão do GitHub e instala já otimizada para a sua TV."
+          "text": "Abra Configurações, Ajuda e backup, Buscar atualizações. O Lumos baixa a versão do GitHub e instala já otimizada para a sua TV."
         }
       }
     ]
@@ -684,7 +692,7 @@
           <a class="btn btn-glass" href="#why">Veja como funciona</a>
         </div>
         <p class="dl-code">Na sua TV: abra o <b>Downloader</b> e digite <b class="code">5170614</b></p>
-        <div class="chips"><span>Sem anúncios</span><span>Tudo fica na sua TV</span><span>Reproduz no Stremio, Nuvio, Netflix e mais</span><span>Em português, inglês e espanhol</span></div>
+        <div class="chips"><span>Sem anúncios</span><span>Perfis para todos, inclusive as crianças</span><span>Tudo fica na sua TV</span><span>Reproduz no Stremio, Nuvio, Netflix e mais</span><span>Em português, inglês e espanhol</span></div>
       </div>
       <div class="stage" id="stage" role="img" aria-label="A tela inicial do Lumos em uma TV, alternando entre títulos">
         <div class="rig" id="rig">
@@ -864,7 +872,7 @@
       <div class="wrap">
         <div class="head">
           <h2>Feito para quem assiste pelo Stremio.</h2>
-          <p>O Lumos acrescenta algumas coisas que o app do Stremio para TV não faz. Assistir escolhe um stream que combina com sua qualidade e seu idioma. Pular abertura e Pular resumo aparecem sobre o player do Stremio, e o próximo episódio fica pronto nos créditos. Também funciona com o Stremio Origin e o Nuvio.</p>
+          <p>Assistir escolhe um stream que combina com a sua qualidade e o seu idioma, e as legendas adiantadas ou atrasadas voltam a acompanhar o vídeo. Pular abertura e Pular resumo aparecem sobre o player, e o próximo episódio fica pronto nos créditos. Pular é grátis e também funciona no Stremio Origin e no Nuvio. O Instant Play e as legendas sincronizadas vêm com o Lumos Maxima.</p>
         </div>
         <div class="player-wrap" id="playerBox">
           <div class="steps-list" role="tablist" aria-label="Recursos de reprodução">
@@ -893,13 +901,14 @@
           <h2>Netflix, Disney+ e seus outros apps também.</h2>
           <p>Você não precisa do Stremio. Um título abre no app de streaming que o tem, e um episódio abre nesse mesmo episódio na Netflix, no Disney+, no Prime Video, na Apple TV e no Hulu, não no primeiro. O que você parou no meio no Disney+ ou na Netflix aparece em Continuar assistindo, com as imagens do Lumos, e continua nesse app.</p>
           <ul class="ticks">
-            <li>Segure OK em um card para escolher qual app abre</li>
+            <li>Na página de cada título você escolhe qual app abre</li>
             <li>Terminou algo que começou pelo Lumos? Conta como assistido</li>
             <li>Uma fileira mostra as novidades nos seus serviços</li>
+            <li>As entradas HDMI da TV também estão lá, junto dos seus apps, com o nome do que estiver conectado</li>
           </ul>
         </div>
         <div class="openin" aria-hidden="true">
-          <div class="lbl">Segure OK em um card</div>
+          <div class="lbl">Na página de um título</div>
           <div class="menu"><span class="on">Assistir na Netflix</span><span>Assistir no Disney+</span><span>Assistir no Prime Video</span></div>
           <div class="svcs"><span>Netflix</span><span>Disney+</span><span>Prime Video</span><span>Apple TV</span><span>Hulu</span><span>YouTube</span><span>e mais</span></div>
         </div>
@@ -932,19 +941,53 @@
       </div>
     </section>
 
-    <!-- 7. Fast & local -->
+    <!-- 6b. Profiles and kids -->
+    <section id="profiles" style="padding-top:20px">
+      <div class="wrap">
+        <div class="split">
+          <div class="copy">
+            <h2>Cada pessoa tem o seu próprio Lumos.</h2>
+            <p>Até oito pessoas, cada uma com seu Continuar assistindo, suas recomendações, suas fileiras, suas configurações e seu idioma. Várias podem dividir uma conta do Stremio e o Lumos ainda sabe quem assistiu o quê. Coloque um PIN em um perfil se quiser que ele seja só seu.</p>
+          </div>
+          <div class="tv">
+            <div class="tv-glow" style="background:radial-gradient(closest-side, rgba(90,120,220,.22), transparent)"></div>
+            <div class="tv-frame"><div class="tv-screen"><img src="../assets/v3/pt/profiles.webp" srcset="../assets/v3/pt/profiles-960.webp 960w, ../assets/v3/pt/profiles.webp 1600w" sizes="(max-width: 1080px) 100vw, 620px" alt="O Lumos perguntando quem está assistindo, com três perfis e suas imagens" width="1600" height="900" loading="lazy" /></div></div>
+            <div class="tv-stand"></div>
+          </div>
+        </div>
+        <div class="split rev" style="margin-top:88px">
+          <div class="copy">
+            <h2>As crianças têm um feito para a idade delas.</h2>
+            <p>Escolha a idade e elas só veem os filmes e séries adequados para ela. Os perfis e os perfis infantis estão na versão grátis.</p>
+            <ul class="ticks">
+              <li>Só abrem os apps que você escolher, e os novos ficam bloqueados</li>
+              <li>Um limite por dia e uma hora de dormir, com um aviso antes do fim</li>
+              <li>O que elas assistem não entra nas suas recomendações</li>
+            </ul>
+            <p style="margin-top:22px"><a class="btn btn-glass" href="guides/android-tv-kids-profile/">Como funcionam os perfis infantis</a></p>
+          </div>
+          <div class="tv">
+            <div class="tv-glow" style="background:radial-gradient(closest-side, rgba(80,170,130,.22), transparent)"></div>
+            <div class="tv-frame"><div class="tv-screen"><img src="../assets/v3/pt/kids.webp" srcset="../assets/v3/pt/kids-960.webp 960w, ../assets/v3/pt/kids.webp 1600w" sizes="(max-width: 1080px) 100vw, 620px" alt="A tela inicial de uma criança no Lumos, com imagens grandes, fileiras para a idade dela e o tempo que resta hoje" width="1600" height="900" loading="lazy" /></div></div>
+            <div class="tv-stand"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Tested & local -->
     <section style="padding-top:20px">
       <div class="wrap">
         <div class="duo-tiles">
           <article class="tile">
-            <h3>Rápido e leve</h3>
+            <h3>Testado em uma TV modesta</h3>
             <p>As fileiras carregam antes de você chegar nelas e as imagens vêm no tamanho da sua tela. Testo cada versão em um Google TV Streamer e em uma TV TCL com 2,4 GB de memória.</p>
             <div class="viz glide" aria-hidden="true"><div class="strip" id="glide"></div></div>
           </article>
           <article class="tile">
             <h3>Tudo fica na sua TV</h3>
-            <p>Sem conta do Lumos, sem servidores, sem analytics. Seu histórico, seu gosto e suas chaves ficam na sua TV, e ela só fala com os serviços que você conecta.</p>
-            <div class="viz lock"><span>0 anúncios</span><span>0 rastreadores</span><span>Sem servidor do Lumos</span><span>Recomendações feitas na sua TV</span></div>
+            <p>Sem conta do Lumos e sem rastreamento. Seu histórico, seu gosto e suas chaves ficam na sua TV. Só contamos quantas TVs usam o Lumos e em qual plano, de forma anônima.</p>
+            <div class="viz lock"><span>0 anúncios</span><span>Sem conta</span><span>Sem servidor do Lumos</span><span>Recomendações feitas na sua TV</span></div>
           </article>
         </div>
       </div>
@@ -965,10 +1008,11 @@
             <p class="note">Grátis para sempre</p>
             <ul class="ticks">
               <li><b>Início</b> com arte em tela cheia</li>
-              <li><b>Seus apps</b> e o botão Início do controle remoto</li>
-              <li><b>Continuar assistindo</b></li>
-              <li><b>Buscar</b></li>
+              <li><b>Seus apps</b>, as entradas HDMI e o botão Início do controle</li>
+              <li><b>Perfis</b>, e perfis infantis com limite de tempo</li>
+              <li><b>Continuar assistindo</b> e Buscar</li>
               <li><b>Pular aberturas e resumos</b>, Próximo episódio</li>
+              <li><b>YouTube</b> e letras de músicas</li>
             </ul>
             <a class="btn btn-glass" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Baixar</a>
           </div>
@@ -981,9 +1025,9 @@
               <li><b>Recomendações pessoais</b> e todas as fileiras, do seu jeito</li>
               <li><b>Descobrir</b>, Universos, Minha lista e Escolher juntos</li>
               <li><b>Stremio, Trakt e Simkl</b> em uma só fileira</li>
-              <li><b>Instant Play</b> com o melhor stream</li>
+              <li><b>Instant Play</b>, com legendas sincronizadas</li>
               <li><b>A seguir</b> quando um filme ou série termina</li>
-              <li><b>Trailers</b> passando atrás do Início</li>
+              <li><b>Trailers</b> atrás do Início, Lumos Ambient e Wrapped</li>
             </ul>
             <a class="btn btn-gold" href="https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk">Começar o teste grátis</a>
           </div>
@@ -1000,7 +1044,7 @@
           <div class="step"><h3>Baixe o Lumos Setup</h3><p>Na sua TV, abra o app <b>Downloader</b> e digite o código <b>5170614</b>. Ou digite <b>lumostv.app/LumosSetup.apk</b> em qualquer app de downloads, ou envie o arquivo pelo celular.</p></div>
           <div class="step"><h3>Instale o Lumos</h3><p>Abra o Lumos Setup e aperte Install Lumos. Ele instala a versão mais recente do jeito que uma loja de apps faz, então o botão Início funciona em qualquer TV.</p></div>
           <div class="step"><h3>Configure</h3><p>Abra o Lumos e escaneie o QR code de boas-vindas para configurar pelo celular. Conecte o Stremio, o Trakt ou o Simkl se você usa.</p></div>
-          <div class="step"><h3>Use como tela inicial</h3><p>Configurações › Início › Lumos como tela inicial. Seu launcher original continua instalado, intacto.</p></div>
+          <div class="step"><h3>Use como tela inicial</h3><p>Configurações › Tela inicial › O botão Início abre o Lumos. Seu launcher original continua instalado, intacto.</p></div>
         </div>
       </div>
     </section>
@@ -1012,16 +1056,17 @@
         </div>
         <div class="faq">
           <details open><summary>Preciso do Stremio?</summary><p>Não. O Lumos é feito para o Stremio na experiência completa, com Instant Play e pular trechos, mas funciona muito bem com os apps de streaming que você já tem. Ele abre o episódio exato na Netflix, no Disney+, no Prime Video, na Apple TV e no Hulu, e mostra o que você parou no meio na Netflix e no Disney+. O Trakt ou o Simkl podem trazer seu histórico de qualquer lugar.</p></details>
-          <details><summary>O Lumos está em português e espanhol?</summary><p>Sim. O Lumos está em português do Brasil, inglês e espanhol, assim como o Lumos Setup e as páginas que você abre no celular. Ele segue o idioma da sua TV, ou você pode escolher um em Configurações › Aparência › Idioma. Os títulos, as sinopses e os logos dos títulos vêm do TMDB nesse idioma, e em inglês quando o TMDB não tem a tradução.</p></details>
+          <details><summary>O Lumos está em português e espanhol?</summary><p>Sim. O Lumos está em português do Brasil, inglês e espanhol, assim como o Lumos Setup e as páginas que você abre no celular. Ele segue o idioma da sua TV, ou você pode escolher um em Configurações › Geral › Idioma. Os títulos, as sinopses e os logos dos títulos vêm do TMDB nesse idioma, e em inglês quando o TMDB não tem a tradução.</p></details>
           <details><summary>Quais TVs e aparelhos de streaming funcionam com o Lumos?</summary><p>Qualquer aparelho Android TV ou Google TV com Android 9.0 ou mais novo: TVs TCL, Sony, Hisense, Philips e Xiaomi, Nvidia Shield, Chromecast com Google TV e os boxes Onn 4K. O Lumos se adapta ao seu aparelho, então também roda liso em TVs modestas.</p></details>
-          <details><summary>O Lumos rastreia o que eu assisto ou mostra anúncios?</summary><p>Não. O Lumos não tem anúncios, nem analytics, nem servidor do Lumos. As recomendações são calculadas na sua TV, e seu histórico e suas contas ficam nela. Leia a <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">política de privacidade</a>.</p></details>
-          <details><summary>O Lumos é grátis?</summary><p>O Lumos Básico é grátis para sempre: Início, Apps, Continuar assistindo, Buscar e pular aberturas e resumos. O Lumos Maxima desbloqueia todo o resto com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima. A licença é verificada com a Polar.sh, o provedor de pagamentos.</p></details>
+          <details><summary>O Lumos rastreia o que eu assisto ou mostra anúncios?</summary><p>Não. O Lumos não tem anúncios, nem rastreamento, nem conta própria. As recomendações são calculadas na sua TV, e seu histórico e suas contas ficam nela. Só contamos quantas TVs usam o Lumos e em qual plano, de forma anônima. Leia a <a href="https://github.com/lumos-tv/lumos/blob/main/PRIVACY.md">política de privacidade</a>.</p></details>
+          <details><summary>O Lumos é grátis?</summary><p>O Lumos Básico é grátis para sempre: Início, Apps, Continuar assistindo, Buscar, os perfis e os perfis infantis, YouTube, letras de músicas e pular aberturas e resumos. O Lumos Maxima desbloqueia todo o resto com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima. A licença é verificada com a Polar.sh, o provedor de pagamentos.</p></details>
+          <details><summary>O Lumos tem perfis e controle parental?</summary><p>Sim, os dois na versão grátis. Cada pessoa pode ter um perfil com seu Continuar assistindo, suas recomendações, suas configurações e seu idioma, e um PIN. O perfil de uma criança mostra só o que é adequado para a idade que você escolher, abre só os apps que você permitir e pode ter um limite por dia e uma hora de dormir. O Lumos não consegue escolher o que há dentro de outro app, então deixe aberto um perfil infantil na Netflix ou no Disney+.</p></details>
           <details><summary>O Lumos substitui ou apaga o launcher da minha TV?</summary><p>Não. O Lumos nunca remove nem desativa o launcher original. Você pode voltar para ele ou desinstalar o Lumos como qualquer outro app.</p></details>
-          <details><summary>Por que instalar com o Lumos Setup?</summary><p>Nas Android TVs mais novas, apps instalados direto de um arquivo baixado não conseguem ativar o botão Início. O Lumos Setup instala o Lumos do jeito que uma loja de apps faz, então tudo funciona. Ele é minúsculo, não faz nada em segundo plano e você pode desinstalar depois. Já instalou o Lumos pelo arquivo? Abra Configurações › Início › Lumos como tela inicial: o Lumos guia você em uma reinstalação de um minuto que mantém suas configurações.</p></details>
+          <details><summary>Por que instalar com o Lumos Setup?</summary><p>Nas Android TVs mais novas, apps instalados direto de um arquivo baixado não conseguem ativar o botão Início. O Lumos Setup instala o Lumos do jeito que uma loja de apps faz, então tudo funciona. Ele é minúsculo, não faz nada em segundo plano e você pode desinstalar depois. Já instalou o Lumos pelo arquivo? Abra Configurações › Tela inicial › O botão Início abre o Lumos, e ele guia você em uma reinstalação de um minuto que mantém suas configurações.</p></details>
           <details><summary>Qual é a diferença entre o Lumos e o Projectivy ou o Plume?</summary><p>O Projectivy é o launcher mais personalizável e está na Play Store. O Plume é minúsculo, minimalista e de código aberto. O Lumos gira em torno do que você assiste: recomendações calculadas na TV, uma página para cada título e extras para o Stremio. O Lumos tem código fechado e a maior parte dele exige um upgrade de pagamento único. A <a href="compare/">página de comparação</a> tem os detalhes, inclusive onde os outros são melhores.</p></details>
           <details><summary>Quem faz o Lumos?</summary><p>Um desenvolvedor independente, com a ajuda de ferramentas de programação com IA. Testo cada versão em TVs de verdade antes de publicar. Se algo não funcionar na sua, <a href="https://github.com/lumos-tv/lumos/issues/new/choose">me avise</a>.</p></details>
-          <details><summary>Como funcionam as atualizações?</summary><p>Abra Configurações › Sobre › Buscar atualizações. O Lumos baixa a versão do GitHub e instala já otimizada para a sua TV.</p></details>
-          <details><summary>Achou um bug ou tem uma ideia?</summary><p>Abra <b>Configurações › Sobre › Relatar um problema</b> na sua TV e escaneie o QR: ele abre o formulário no seu celular com sua TV e sua versão do Lumos já preenchidas. Ou abra uma issue no <a href="https://github.com/lumos-tv/lumos/issues/new/choose">GitHub</a>: escolha <b>Bug report</b> ou <b>Feature request</b> e o formulário (em inglês) pede o que eu preciso. Inclua o modelo da sua TV e a versão do Lumos que aparece em Configurações › Sobre. Você também pode <a href="https://github.com/lumos-tv/lumos/issues">ver o que outras pessoas relataram</a> e deixar um 👍 no que quiser ver corrigido primeiro.</p></details>
+          <details><summary>Como funcionam as atualizações?</summary><p>Abra Configurações › Ajuda e backup › Buscar atualizações. O Lumos baixa a versão do GitHub e instala já otimizada para a sua TV.</p></details>
+          <details><summary>Achou um bug ou tem uma ideia?</summary><p>Abra <b>Configurações › Ajuda e backup › Relatar um problema</b> na sua TV e escaneie o código com o celular. Escreva o que aconteceu e envie como e-mail: sua TV, a versão do Lumos e o registro técnico já vão junto, e você não precisa de conta. Se preferir o GitHub, <a href="https://github.com/lumos-tv/lumos/issues/new/choose">abra um relato</a> lá: escolha <b>Bug report</b> ou <b>Feature request</b> e o formulário pede o que eu preciso. Você também pode <a href="https://github.com/lumos-tv/lumos/issues">ver o que outras pessoas relataram</a> e dar um 👍 no que quer ver resolvido primeiro.</p></details>
         </div>
       </div>
     </section>
@@ -1039,6 +1084,10 @@
           <a href="guides/remove-google-tv-ads/"><b>Como remover os anúncios da tela inicial do Google TV</b><span>O modo Somente apps, ou um launcher diferente</span></a>
           <a href="guides/android-tv-home-button-launcher/"><b>Por que o botão Início ignora seu novo launcher</b><span>As configurações restritas no Android 13 e nos mais novos</span></a>
           <a href="guides/stremio-android-tv-home-screen/"><b>Stremio na tela inicial da sua TV</b><span>Continuar assistindo, reprodução em um toque e pular abertura</span></a>
+          <a href="guides/android-tv-kids-profile/"><b>Um perfil infantil com limite de tempo no Android TV</b><span>O que vem no Google TV e o do Lumos</span></a>
+          <a href="guides/android-tv-profiles/"><b>Um perfil para cada pessoa na mesma TV</b><span>Histórico separado, mesmo com uma só conta do Stremio</span></a>
+          <a href="guides/stremio-subtitles-out-of-sync/"><b>Legendas fora de sincronia no Stremio</b><span>Por que acontece e quatro jeitos de resolver</span></a>
+          <a href="guides/hdmi-inputs-android-tv-home-screen/"><b>As entradas HDMI na tela inicial da TV</b><span>Abra o console como mais um app</span></a>
         </div>
       </div>
     </section>
