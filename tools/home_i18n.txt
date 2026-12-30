@@ -210,30 +210,6 @@ You can import your Letterboxd ratings
 Puedes importar tus calificaciones de Letterboxd
 Você pode importar suas avaliações do Letterboxd
 
-Finished <b>Voicemails for Isabelle</b>
-Terminaste <b>Voicemails for Isabelle</b>
-Terminou <b>Voicemails for Isabelle</b>
-
-Loved <b>Chappie</b>
-Me encanta <b>Chappie</b>
-Amei <b>Chappie</b>
-
-Left halfway <b>Alive</b>
-A medias <b>Alive</b>
-Pela metade <b>Alive</b>
-
-Your taste
-Tus gustos
-Seu gosto
-
-computed on this TV
-calculados en esta TV
-calculado nesta TV
-
-Because you watched <b>Voicemails for Isabelle</b>
-Porque viste <b>Voicemails for Isabelle</b>
-Porque você assistiu a <b>Voicemails for Isabelle</b>
-
 # ---- 3. discover + pick together
 For the nights you can't decide.
 Para las noches en que no te decides.
@@ -826,10 +802,6 @@ Up to eight people, each with their own Continue watching, rows, settings and la
 Hasta ocho personas, cada una con su Seguir viendo, sus filas, sus ajustes y su idioma, y con sus propias recomendaciones en Maxima. Varias pueden compartir una cuenta de Stremio, y Lumos separa lo que cada una reproduce en él. Ponle un PIN a un perfil si quieres que sea solo tuyo.
 Até oito pessoas, cada uma com seu Continuar assistindo, suas fileiras, suas configurações e seu idioma, e com as próprias recomendações no Maxima. Várias podem dividir uma conta do Stremio, e o Lumos separa o que cada uma assiste nele. Coloque um PIN em um perfil se quiser que ele seja só seu.
 
-Lumos asking who's watching, with three profiles and their pictures
-Lumos preguntando quién mira, con tres perfiles y sus imágenes
-O Lumos perguntando quem está assistindo, com três perfis e suas imagens
-
 The kids get one made for their age.
 Los niños tienen uno hecho para su edad.
 As crianças têm um feito para a idade delas.
@@ -909,3 +881,7 @@ As entradas HDMI na tela inicial da TV
 Open the console like any other app
 Abre la consola como una app más
 Abra o console como mais um app
+
+Three of the animated pictures a profile can have: a detective, an astronaut and a lion
+Tres de las imágenes animadas que puede tener un perfil: un detective, una astronauta y un león
+Três das imagens animadas que um perfil pode ter: um detetive, uma astronauta e um leão
