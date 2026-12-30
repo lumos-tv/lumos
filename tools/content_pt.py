@@ -172,7 +172,7 @@ page(
   <li>Você quer ler sobre um título antes de começar: avaliações, elenco, trailer, onde está disponível.</li>
 </ul>
 
-<figure><img src="{site}assets/v3/discover-960.webp" alt="A tela Descobrir do Lumos com climas e filmes para você" width="960" height="540" loading="lazy" /><figcaption>O Descobrir no Lumos. O Plume não tem nada parecido, de propósito.</figcaption></figure>
+<figure><img src="{site}assets/v3/discover-960.webp" alt="A tela Descobrir do Lumos com o clima Aconchegante escolhido e uma porcentagem de relevância" width="960" height="540" loading="lazy" /><figcaption>O Descobrir no Lumos. O Plume não tem nada parecido, de propósito.</figcaption></figure>
 
 <h2>Onde eles diferem</h2>
 <div class="tbl"><table>

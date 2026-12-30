@@ -249,7 +249,7 @@ Cada título mostra uma porcentagem de relevância com base no seu gosto
 
 Lumos Discover with moods, a match score and filters
 Descubrir de Lumos con estados de ánimo, un porcentaje de coincidencia y filtros
-O Descobrir do Lumos com climas, filtros e filmes para você
+O Descobrir do Lumos com o clima Aconchegante escolhido e uma porcentagem de relevância
 
 Can't agree? Pick together.
 ¿No hay acuerdo? Elegir juntos.
