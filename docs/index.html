@@ -597,10 +597,17 @@
     .trk b { font-size: 14px; font-weight: 500; color: var(--muted); }
     .ln { position: relative; height: 26px; border-radius: 6px; background: rgba(239,237,232,.05); overflow: hidden; }
     .ln i { position: absolute; top: 4px; bottom: 4px; border-radius: 4px; background: rgba(239,237,232,.34); }
-    .sub .ln i { background: var(--gold); animation: insync 7s var(--ease) infinite; }
-    @keyframes insync { 0%, 24% { transform: translateX(var(--d)); opacity: .55; } 44%, 92% { transform: none; opacity: 1; } 100% { transform: translateX(var(--d)); opacity: .55; } }
-    .tag { position: absolute; right: 24px; top: -15px; padding: 5px 12px; border-radius: 8px; font-size: 13.5px; font-weight: 600; color: #15130e; background: var(--gold); animation: tagin 7s ease infinite; }
-    @keyframes tagin { 0%, 32% { opacity: 0; transform: translateY(6px); } 44%, 92% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+    /* Made for a slower copy, the whole strip is stretched, its gaps too, so each line is further off than the last. First its speed, then its place. */
+    .cues { position: absolute; inset: 0; transform-origin: 0 50%; animation: insync 9s infinite; }
+    .cues i { background: var(--gold); }
+    @keyframes insync {
+      0%, 18% { transform: translateX(7%) scaleX(1.3); opacity: .55; animation-timing-function: cubic-bezier(.45,0,.2,1); }
+      38%, 44% { transform: translateX(7%) scaleX(1); opacity: .75; animation-timing-function: cubic-bezier(.45,0,.2,1); }
+      56%, 94% { transform: none; opacity: 1; }
+      100% { transform: translateX(7%) scaleX(1.3); opacity: .55; }
+    }
+    .tag { position: absolute; right: 24px; top: -15px; padding: 5px 12px; border-radius: 8px; font-size: 13.5px; font-weight: 600; color: #15130e; background: var(--gold); animation: tagin 9s ease infinite; }
+    @keyframes tagin { 0%, 48% { opacity: 0; transform: translateY(6px); } 58%, 94% { opacity: 1; transform: none; } 100% { opacity: 0; } }
 
     /* Rows that change how they look */
     #rows { padding-bottom: 110px; }
@@ -654,7 +661,7 @@
       .adds { grid-template-columns: 1fr; }
       .planes { height: 58vw; margin-inline: -6px; } .planes img { width: 74%; } .planes .b { left: 13%; top: 13vw; } .planes .a { left: -16%; } .planes .c { right: -16%; }
     }
-    @media (prefers-reduced-motion: reduce) { .sub .ln i, .tag { animation: none; } }
+    @media (prefers-reduced-motion: reduce) { .cues, .tag { animation: none; } }
   </style>
 </head>
 <body>
@@ -782,7 +789,7 @@
           <div class="still"><img src="assets/v3/subs-still.webp" alt="" width="1200" height="675" loading="lazy" /><p>I told you we'd make it.</p></div>
           <div class="tracks">
             <div class="trk"><b>What they say</b><div class="ln"><i style="left:3%;width:13%"></i><i style="left:21%;width:20%"></i><i style="left:47%;width:9%"></i><i style="left:61%;width:16%"></i><i style="left:83%;width:12%"></i></div></div>
-            <div class="trk sub"><b>Subtitles</b><div class="ln"><i style="left:3%;width:13%;--d:58%"></i><i style="left:21%;width:20%;--d:44%"></i><i style="left:47%;width:9%;--d:112%"></i><i style="left:61%;width:16%;--d:72%"></i><i style="left:83%;width:12%;--d:108%"></i></div></div>
+            <div class="trk sub"><b>Subtitles</b><div class="ln"><div class="cues"><i style="left:3%;width:13%"></i><i style="left:21%;width:20%"></i><i style="left:47%;width:9%"></i><i style="left:61%;width:16%"></i><i style="left:83%;width:12%"></i></div></div></div>
             <span class="tag">Lumos · Sync</span>
           </div>
         </div>
