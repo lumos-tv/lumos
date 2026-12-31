@@ -83,7 +83,8 @@ Stock TV launchers bury what you watch under ads and sponsored rows. **Lumos** g
 | Discover, Universes and Pick together | | ✓ |
 | Stremio, Trakt and Simkl in one row | | ✓ |
 | Instant Play, subtitles in sync and Up next | | ✓ |
-| Trailers behind Home, Lumos Ambient, song lyrics and Wrapped | | ✓ |
+| YouTube rows on Home, and trailers and YouTube videos behind it | | ✓ |
+| Lumos Ambient, song lyrics and Wrapped | | ✓ |
 
 No subscriptions. Every install starts with a 7-day Maxima trial, and a Maxima license covers up to two TVs. You unlock it from **Settings › Lumos Maxima** on the TV.
 

@@ -756,6 +756,10 @@ The TV's HDMI inputs appear next to your apps, by the name of what's plugged in
 Las entradas HDMI de la TV aparecen junto a tus apps, con el nombre de lo que tengas conectado
 As entradas HDMI da TV aparecem junto dos seus apps, com o nome do que estiver conectado
 
+YouTube has a tab of its own, with your account or the channels you choose
+YouTube tiene su propia pestaña, con tu cuenta o los canales que elijas
+O YouTube tem a própria aba, com a sua conta ou os canais que você escolher
+
 # ---- profiles and kids
 
 Everyone has their own Lumos.
@@ -959,9 +963,13 @@ Turn rows on or off and move them, on Home, Movies and Series. Your Stremio addo
 Enciende, apaga y mueve filas en Inicio, Películas y Series. Los catálogos de tus addons de Stremio también pueden ser filas.
 Ligue, desligue e mova fileiras em Início, Filmes e Séries. Os catálogos dos seus addons do Stremio também podem ser fileiras.
 
-Up to 4K if you choose it, with or without sound.
-Hasta en 4K si lo eliges, con o sin sonido.
-Até em 4K se você escolher, com ou sem som.
+Trailers and YouTube behind Home
+Tráileres y YouTube detrás de Inicio
+Trailers e YouTube atrás do Início
+
+Up to 4K if you choose it, with or without sound. YouTube can have rows on Home too.
+Hasta en 4K si lo eliges, con o sin sonido. YouTube también puede tener filas en Inicio.
+Até em 4K se você escolher, com ou sem som. O YouTube também pode ter fileiras no Início.
 
 Choosing
 Para elegir
