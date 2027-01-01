@@ -22,7 +22,7 @@ import content_en
 import content_es
 import content_pt
 import home_i18n
-from site_common import SETUP_DL, SITE, UPDATED
+from site_common import SETUP_DL, SITE, UPDATED, UPDATED_ON
 
 DOCS = pathlib.Path(__file__).resolve().parent.parent / "docs"
 LANGS = [content_en, content_es, content_pt]   # the first one is the default (x-default) and lives at docs/
@@ -82,7 +82,7 @@ def render(lang, p):
     ld = [
         {
             "@context": "https://schema.org", "@type": p["kind"], "headline": p["h1"], "description": p["desc"],
-            "url": url, "mainEntityOfPage": url, "dateModified": UPDATED, "datePublished": UPDATED, "inLanguage": lang.HTML_LANG,
+            "url": url, "mainEntityOfPage": url, "dateModified": UPDATED_ON.get(p["path"], UPDATED), "datePublished": UPDATED_ON.get(p["path"], UPDATED), "inLanguage": lang.HTML_LANG,
             "image": SITE + "assets/v3/og-image.jpg",
             "author": {"@type": "Person", "name": ui["author"], "url": "https://github.com/lumos-tv"},
             "publisher": {"@type": "Organization", "name": "Lumos", "url": home},
@@ -98,7 +98,7 @@ def render(lang, p):
         faq_html = "<h2>%s</h2>\n" % ui["short_answers"] + "\n".join("<h3>%s</h3>\n<p>%s</p>" % (q, a) for q, a in p["faq"])
     ld_html = "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False) for x in ld)
     is_hub = p["kind"] == "CollectionPage"
-    by = "" if is_hub else '<p class="by">%s</p>' % (ui["by"] % lang.UPDATED_TEXT)
+    by = "" if is_hub else '<p class="by">%s</p>' % (ui["by"] % lang.UPDATED_ON_TEXT.get(p["path"], lang.UPDATED_TEXT))
     body = p["body"].replace("{root}", root).replace("{site}", site)
     get = "" if is_hub else lang.GET.replace("{root}", root).replace("{site}", site)
     esc = lambda t: t.replace("&", "&amp;").replace('"', "&quot;")
@@ -276,7 +276,7 @@ def sitemap(paths):
     for lang in LANGS:
         for path in [""] + paths:
             sm.append("  <url><loc>%s</loc><lastmod>%s</lastmod><priority>%s</priority>"
-                      % (SITE + prefix(lang) + path, UPDATED, "0.7" if path else "1.0"))
+                      % (SITE + prefix(lang) + path, UPDATED_ON.get(path, UPDATED), "0.7" if path else "1.0"))
             sm.append(hreflang_links(path, "    ").replace('<link rel=', '<xhtml:link rel='))
             sm.append("  </url>")
     sm.append("</urlset>")

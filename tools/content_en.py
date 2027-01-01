@@ -10,6 +10,7 @@ LANG = "en"            # folder and hreflang
 HTML_LANG = "en"       # <html lang>, JSON-LD inLanguage
 NAME = "English"       # as shown in the language switcher
 UPDATED_TEXT = "December 2026"
+UPDATED_ON_TEXT = {"compare/monet-launcher/": "January 2027"}
 
 UI = {
     "home_aria": "Lumos home",
@@ -34,7 +35,7 @@ UI = {
 GET = """
 <section class="get">
   <h2>If you want to try Lumos</h2>
-  <p>On your TV, open the <b>Downloader</b> app and enter <b class="code">5170614</b>. That downloads Lumos Setup, which installs Lumos. The basic home screen is free and every install starts with seven days of everything. The <a href="{root}#install">install steps</a> are on the home page.</p>
+  <p>On your TV, open the <b>Downloader</b> app and enter <b class="code">5170614</b>. That downloads Lumos Setup, which installs Lumos. Lumos is free, and every install starts with seven days of everything. The <a href="{root}#install">install steps</a> are on the home page.</p>
   <p><a class="btn" href="{site}LumosSetup.apk">Download Lumos Setup</a></p>
 </section>
 """
@@ -55,7 +56,7 @@ page(
     'Everything Lumos does',
     "All the features of Lumos, the ad-free home screen for Android TV and Google TV: what's free and what comes with Lumos Maxima, explained one by one.",
     features.body('en', """
-<p class="lede">All of it in one place. What has no mark is in Lumos Basic, which is free forever. What says <span class="mx">Maxima</span> comes with the one-time upgrade: $9.99, for life, on up to two TVs. Every install starts with seven days of everything.</p>
+<p class="lede">All of it in one place. What has no mark is free in Lumos, forever. What says <span class="mx">Maxima</span> comes with the one-time upgrade: $9.99, for life, on up to two TVs. Every install starts with seven days of everything.</p>
 <p>Movies, Series, Discover, your picks and kids' profiles need a key from TMDB, the database the artwork and story lines come from. It's free, and the TV shows a code to add it from your phone. Playing in Stremio needs your own Stremio with your addons: Lumos doesn't provide any.</p>
 """),
     [('Features', None)],
@@ -75,7 +76,8 @@ page(
 <ul>
   <li><b>Projectivy Launcher</b> is the one to get if you want to customize everything: wallpapers, icons, categories, HDMI inputs. It is on the Play Store and most of it is free.</li>
   <li><b>Plume Launcher</b> is the one to get if you want something tiny and open source that shows your apps and your next episode, and nothing else.</li>
-  <li><b>Lumos</b> is for people who want the home screen to be about films and series: recommendations, a page for every title, and extras for Stremio. It is closed source, and most features need a one-time upgrade.</li>
+  <li><b>Monet Launcher</b> is for you if you want widgets, your own wallpaper and profiles. It is free, on the Play Store.</li>
+  <li><b>Lumos</b> is for people who want the home screen to be about films and series: recommendations, a page for every title, and extras for Stremio. It is closed source. It's free, with a one-time upgrade for the recommendations and other extras.</li>
   <li><b>The Google TV home screen</b> is still the simplest choice if you don't mind the ads, or if you already rely on its kids profile.</li>
 </ul>
 
@@ -83,7 +85,7 @@ page(
 <div class="tbl"><table>
 <thead><tr><th></th><th>Lumos</th><th>Projectivy</th><th>Plume</th><th>Google TV home</th></tr></thead>
 <tbody>
-<tr><th>Price</th><td>Free basic version. $9.99 once for everything.</td><td>Free. Optional one-time premium.</td><td>Free.</td><td>Included with the TV.</td></tr>
+<tr><th>Price</th><td>Free. Optional $9.99 one-time upgrade.</td><td>Free. Optional one-time premium.</td><td>Free.</td><td>Included with the TV.</td></tr>
 <tr><th>Ads on the home screen</th><td>None.</td><td>None.</td><td>None.</td><td>Yes: sponsored titles and promotions.</td></tr>
 <tr><th>Where you get it</th><td>A file you download to the TV.</td><td>Google Play Store.</td><td>A file you download. A Play Store version is in testing.</td><td>Already there.</td></tr>
 <tr><th>Open source</th><td>No.</td><td>No.</td><td>Yes (GPL).</td><td>No.</td></tr>
@@ -98,6 +100,7 @@ page(
 <h2>Read more</h2>
 <div class="list">
   <a href="projectivy-launcher/"><b>Lumos vs Projectivy Launcher</b><span>Customization against recommendations</span></a>
+  <a href="monet-launcher/"><b>Lumos vs Monet Launcher</b><span>Widgets and wallpapers against films and series</span></a>
   <a href="plume-launcher/"><b>Lumos vs Plume Launcher</b><span>A 0.5 MB launcher against a full one</span></a>
   <a href="google-tv-home/"><b>Lumos vs the Google TV home screen</b><span>What you gain and what you give up</span></a>
 </div>
@@ -120,7 +123,6 @@ page(
   <li>You want to control how everything looks: wallpapers, icon shapes, categories, spacing.</li>
   <li>You want the TV to turn on straight into an app or an HDMI input.</li>
   <li>You want it in a language other than English, Spanish or Portuguese: those are the three Lumos has for now.</li>
-  <li>You want to pay nothing. Most of Projectivy is free.</li>
 </ul>
 
 <h2>Choose Lumos if</h2>
@@ -137,7 +139,7 @@ page(
 <div class="tbl"><table>
 <thead><tr><th></th><th>Lumos</th><th>Projectivy Launcher</th></tr></thead>
 <tbody>
-<tr><th>Price</th><td>Free basic version. $9.99 once unlocks recommendations, Discover and Instant Play. Skipping intros and profiles are free.</td><td>Free. An optional one-time purchase unlocks extra options.</td></tr>
+<tr><th>Price</th><td>Free, with profiles and skipping intros. An optional $9.99 one-time purchase adds recommendations, Discover and Instant Play.</td><td>Free. An optional one-time purchase unlocks extra options.</td></tr>
 <tr><th>Install</th><td>Download Lumos Setup to the TV. It installs Lumos.</td><td>Google Play Store.</td></tr>
 <tr><th>What the home screen shows</th><td>A large view of the title in focus, then rows of films and series, then apps.</td><td>Your apps in categories, plus the rows that apps publish.</td></tr>
 <tr><th>Recommendations</th><td>Its own, computed on the TV.</td><td>Whatever your apps publish to Android TV.</td></tr>
@@ -157,8 +159,61 @@ page(
     [("Compare", "compare/"), ("Projectivy Launcher", None)],
     faq=[
         ("Is Lumos a Projectivy alternative?", "Yes, but with a different focus. Projectivy is built around apps and customization. Lumos is built around films and series: recommendations computed on the TV, title pages, and extras for Stremio."),
-        ("Is Projectivy free?", "Most of Projectivy Launcher is free. An optional one-time purchase unlocks extra options. Lumos has a free basic version and a $9.99 one-time upgrade."),
+        ("Is Projectivy free?", "Most of Projectivy Launcher is free. An optional one-time purchase unlocks extra options. Lumos works the same way: it's free, with an optional $9.99 one-time upgrade."),
         ("Can I install Lumos and Projectivy at the same time?", "Yes. Both are normal apps. Turn on the accessibility service only for the one that should open with the Home button."),
+    ],
+)
+
+# --------------------------------------------------------------------------- monet
+page(
+    "compare/monet-launcher/",
+    "Lumos vs Monet Launcher: two Android TV home screens with profiles",
+    "Lumos vs Monet Launcher",
+    "Monet and Lumos are both free Android TV launchers with profiles and a large, colorful home screen. Monet is about widgets and wallpapers; Lumos is about films, series and Stremio.",
+    """
+<p class="lede">Monet and Lumos look closer to each other than most launchers do: both are free, both have profiles, and both take their colors from what's on screen. The difference is what fills the screen. In Monet it's your wallpaper, your widgets and your apps. In Lumos it's what to watch.</p>
+<div class="note"><p>I make Lumos. What's said here about Monet comes from <a href="https://github.com/Klevico/Monet-Launcher">its project page</a> and from reviews by <a href="https://www.avpasion.com/monet-launcher-google-tv-widgets-fondos-anuncio/">AVPasión</a> and <a href="https://www.pcworld.com/article/3197435/cant-stand-google-tv-make-it-look-like-roku-instead.html">PCWorld</a>, read in January 2027.</p></div>
+
+<h2>Choose Monet if</h2>
+<ul>
+  <li>You want widgets on the home screen: clock, weather, what's playing, network.</li>
+  <li>You want your own wallpaper, a photo or a video, and the whole screen colored to match it.</li>
+  <li>You want to tidy your apps: folders, a dock, icon packs, a picture of your own for each app.</li>
+  <li>You want to install it from the Play Store.</li>
+</ul>
+
+<h2>Choose Lumos if</h2>
+<ul>
+  <li>You want the home screen to show films and series, with a full page for each one: trailer, cast, ratings and episodes.</li>
+  <li>You use Stremio. Lumos shows Skip intro and Next episode over its player, and keeps your Continue watching on the home screen.</li>
+  <li>You want each person to have their own history, not only their own layout.</li>
+  <li>There are children at home. Their profile shows only titles for their age, opens only the apps you allow, and has a daily limit and a bedtime.</li>
+</ul>
+
+<figure><img src="{site}assets/v3/home-recs-960.webp" alt="The Lumos home screen showing a Because you watched row" width="960" height="540" loading="lazy" /><figcaption>Lumos Home. The row comes from what was watched on this TV.</figcaption></figure>
+
+<h2>Where they differ</h2>
+<div class="tbl"><table>
+<thead><tr><th></th><th>Lumos</th><th>Monet Launcher</th></tr></thead>
+<tbody>
+<tr><th>Price</th><td>Free, with profiles and skipping intros. An optional $9.99 one-time purchase adds recommendations, Discover and Instant Play.</td><td>Free. An optional one-time purchase unlocks more customization.</td></tr>
+<tr><th>Install</th><td>Download Lumos Setup to the TV. It installs Lumos.</td><td>Google Play Store, or an APK from GitHub.</td></tr>
+<tr><th>What the home screen shows</th><td>A large view of the title in focus, then rows of films and series, then apps.</td><td>Your wallpaper, widgets, a dock, and rows of apps, Continue watching, live TV and inputs.</td></tr>
+<tr><th>Widgets</th><td>Clock, weather and what's playing, in the top bar.</td><td>Yes, several.</td></tr>
+<tr><th>Profiles</th><td>Up to eight, each with its own history, accounts, language and PIN. Kids' profiles go by age.</td><td>Up to four, each with its own layout and background. Apps can be locked with a PIN.</td></tr>
+<tr><th>Wallpapers</th><td>The artwork of the title you're on. You can't use your own.</td><td>Your photos and videos, built-in ones and aerial views.</td></tr>
+<tr><th>HDMI inputs</th><td>Yes, next to your apps.</td><td>Yes.</td></tr>
+<tr><th>Source code</th><td>Closed.</td><td>Closed.</td></tr>
+</tbody></table></div>
+
+<h2>The Home button</h2>
+<p>Both use an accessibility service to notice the Home key and open. With Monet from the Play Store, Android lets you turn that on right away. Lumos comes from a downloaded file, so on Android 13 and newer it needs Lumos Setup, which installs it the way a store does. There is a <a href="{root}guides/android-tv-home-button-launcher/">separate guide</a> about this.</p>
+""",
+    [("Compare", "compare/"), ("Monet Launcher", None)],
+    faq=[
+        ("Is Monet Launcher free?", "Yes, with an optional one-time purchase for more customization. Lumos is free too, with an optional $9.99 one-time upgrade."),
+        ("Which one has better profiles, Monet or Lumos?", "It depends on what you want to keep apart. In Monet each profile has its own layout and background. In Lumos each one also has its own history and accounts, and there are kids' profiles by age."),
+        ("Can I install Lumos and Monet at the same time?", "Yes. Both are normal apps. Turn on the accessibility service only for the one that should open with the Home button."),
     ],
 )
 
@@ -193,7 +248,7 @@ page(
 <div class="tbl"><table>
 <thead><tr><th></th><th>Lumos</th><th>Plume Launcher</th></tr></thead>
 <tbody>
-<tr><th>Price</th><td>Free basic version. $9.99 once for everything.</td><td>Free.</td></tr>
+<tr><th>Price</th><td>Free. Optional $9.99 one-time upgrade.</td><td>Free.</td></tr>
 <tr><th>Source code</th><td>Closed.</td><td>Open (GPL).</td></tr>
 <tr><th>Size</th><td>About 12 MB.</td><td>About 0.5 MB.</td></tr>
 <tr><th>Home screen</th><td>Artwork of the title in focus, rows of films and series, apps.</td><td>Your favorite apps and your next episode.</td></tr>
@@ -277,7 +332,7 @@ page(
   <a href="android-tv-kids-profile/"><b>A kids' profile with a time limit on Android TV</b><span>Google TV's own one, and the one in Lumos</span></a>
   <a href="android-tv-profiles/"><b>A profile for each person on the same TV</b><span>Separate history, even with one Stremio account</span></a>
   <a href="hdmi-inputs-android-tv-home-screen/"><b>HDMI inputs on your TV's home screen</b><span>Open the console like any other app</span></a>
-  <a href="best-android-tv-launchers/"><b>Android TV launchers in 2026</b><span>Seven of them, and who each one is for</span></a>
+  <a href="best-android-tv-launchers/"><b>Android TV launchers compared</b><span>Seven of them, and who each one is for</span></a>
 </div>
 <h2>Comparisons</h2>
 <div class="list">
@@ -291,9 +346,9 @@ page(
 # --------------------------------------------------------------------------- remove ads
 page(
     "guides/remove-google-tv-ads/",
-    "How to remove ads from the Google TV home screen (2026)",
     "How to remove ads from the Google TV home screen",
-    "Two ways to get rid of ads and sponsored rows on Google TV: apps-only mode in Settings, or a different launcher such as Projectivy, Plume or Lumos. What each one costs you.",
+    "How to remove ads from the Google TV home screen",
+    "Two ways to get rid of ads and sponsored rows on Google TV: apps-only mode in Settings, or another launcher. What you lose with each one.",
     """
 <p class="lede">You can't switch off the ads on the Google TV home screen with a single setting. There are two real options. One is built in and takes a minute. The other is to use a different home screen.</p>
 
@@ -321,7 +376,7 @@ page(
 <ul>
   <li><b>Projectivy Launcher.</b> On the Play Store, mostly free, and very customizable. A good default choice.</li>
   <li><b>Plume Launcher.</b> Open source and about half a megabyte. It shows your apps and your next episode.</li>
-  <li><b>Lumos.</b> The one I make. It shows recommendations computed on the TV and has extras for Stremio. The basic version is free.</li>
+  <li><b>Lumos.</b> The one I make. It shows recommendations computed on the TV and has extras for Stremio. It's free, with an optional one-time upgrade.</li>
 </ul>
 <p>The <a href="{root}compare/">comparison page</a> puts them side by side.</p>
 
@@ -345,7 +400,7 @@ page(
     "guides/android-tv-home-button-launcher/",
     "Why the Home button ignores your new Android TV launcher, and how to fix it",
     "Why the Home button ignores your new launcher",
-    "On Android 13 and newer TVs, the accessibility switch a launcher needs is blocked for sideloaded apps (restricted settings). Three fixes: allow restricted settings, one adb command, or a store-style installer.",
+    "Android 13 blocks the switch a launcher needs when you install it from a file (restricted settings). Three ways to fix it, with and without a computer.",
     """
 <p class="lede">You installed a launcher on your Google TV, opened it, liked it, and pressed Home. Google's home screen came back. This is the most common problem with launchers on newer TVs, and it has a specific cause.</p>
 
@@ -392,9 +447,9 @@ page(
 # --------------------------------------------------------------------------- stremio
 page(
     "guides/stremio-android-tv-home-screen/",
-    "Stremio on your TV's home screen: Continue watching, one-press play, skip intro",
+    "How to put Stremio on your Android TV home screen, with Continue watching",
     "Stremio on your TV's home screen",
-    "How to get Stremio's Continue watching on the Android TV or Google TV home screen, start the right stream in one press, and skip intros. What Lumos does, how it works and where it falls short.",
+    "Put Stremio's Continue watching on your Android TV or Google TV home screen, and skip intros. How it works with Lumos, and where it falls short.",
     """
 <p class="lede">Stremio on a TV is good at finding things and less good at the daily routine. To continue a series you open the app, find the show, pick the episode, pick a stream and wait. This page explains how to shorten that, and how Lumos does it.</p>
 
@@ -712,8 +767,8 @@ page(
 # --------------------------------------------------------------------------- best launchers
 page(
     "guides/best-android-tv-launchers/",
-    "Best Android TV and Google TV launchers in 2026, and who each one is for",
-    "Android TV launchers in 2026, and who each one is for",
+    "Best Android TV and Google TV launchers, and who each one is for",
+    "Android TV launchers, and who each one is for",
     "Projectivy, Monet, AT4K, Arc, FLauncher, Plume and Lumos: what each Android TV and Google TV launcher is good at, what it costs, and what happens with the Home button.",
     """
 <p class="lede">There is no best launcher, only one that fits how you use the TV. If you want a quick answer: get Projectivy if you like to customize, Plume if you want something tiny, and Lumos if you mostly watch through Stremio.</p>
@@ -724,12 +779,12 @@ page(
 <thead><tr><th></th><th>Good for</th><th>Price</th><th>Where to get it</th></tr></thead>
 <tbody>
 <tr><th>Projectivy</th><td>Customizing everything</td><td>Free, with an optional paid Premium</td><td>Play Store</td></tr>
-<tr><th>Monet</th><td>Widgets, profiles and moving backgrounds</td><td>Free, with an optional one-time Premium</td><td>Play Store</td></tr>
+<tr><th><a href="{root}compare/monet-launcher/">Monet</a></th><td>Widgets, profiles and moving backgrounds</td><td>Free, with an optional one-time Premium</td><td>Play Store</td></tr>
 <tr><th>AT4K</th><td>A clean grid of apps</td><td>Free, with paid extras</td><td>Play Store</td></tr>
 <tr><th>Arc</th><td>An Apple TV look</td><td>Free, open source</td><td>A file you download</td></tr>
 <tr><th>FLauncher</th><td>A simple, light grid</td><td>Free, open source</td><td>Play Store</td></tr>
 <tr><th>Plume</th><td>Your apps and your next episode, in half a megabyte</td><td>Free, open source</td><td>A file you download</td></tr>
-<tr><th>Lumos</th><td>Films, series and Stremio</td><td>Free, $9.99 once for everything</td><td>A file you download</td></tr>
+<tr><th>Lumos</th><td>Films, series and Stremio</td><td>Free, with an optional $9.99 one-time upgrade</td><td>A file you download</td></tr>
 </tbody></table></div>
 
 <h2>How to choose</h2>

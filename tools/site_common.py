@@ -5,6 +5,8 @@ SITE = "https://lumostv.app/"
 # for the Downloader code, typed addresses and older Lumos versions.
 SETUP_DL = "https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk"
 UPDATED = "2026-12-30"
+# Pages written or checked again after that date. Their text says which month ("UPDATED_ON" in each language).
+UPDATED_ON = {"compare/monet-launcher/": "2027-01-01"}
 ISSUES = "https://github.com/lumos-tv/lumos/issues/new/choose"
 
 

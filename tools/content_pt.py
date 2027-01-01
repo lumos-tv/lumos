@@ -11,6 +11,7 @@ LANG = "pt"            # folder: docs/pt/
 HTML_LANG = "pt-BR"    # <html lang>, hreflang, JSON-LD inLanguage
 NAME = "Português"
 UPDATED_TEXT = "dezembro de 2026"
+UPDATED_ON_TEXT = {"compare/monet-launcher/": "janeiro de 2027"}
 
 UI = {
     "home_aria": "Página inicial do Lumos",
@@ -35,7 +36,7 @@ UI = {
 GET = """
 <section class="get">
   <h2>Se quiser experimentar o Lumos</h2>
-  <p>Na sua TV, abra o app <b>Downloader</b> e digite <b class="code">5170614</b>. Isso baixa o Lumos Setup, que instala o Lumos. A tela inicial básica é grátis e toda instalação começa com sete dias de tudo liberado. Os <a href="{root}#install">passos de instalação</a> estão na página inicial.</p>
+  <p>Na sua TV, abra o app <b>Downloader</b> e digite <b class="code">5170614</b>. Isso baixa o Lumos Setup, que instala o Lumos. O Lumos é grátis, e toda instalação começa com sete dias de tudo liberado. Os <a href="{root}#install">passos de instalação</a> estão na página inicial.</p>
   <p><a class="btn" href="{site}LumosSetup.apk">Baixar o Lumos Setup</a></p>
 </section>
 """
@@ -56,7 +57,7 @@ page(
     'Tudo o que o Lumos faz',
     'Todos os recursos do Lumos, a tela inicial sem anúncios para Android TV e Google TV: o que é grátis e o que vem com o Lumos Maxima, explicado ponto por ponto.',
     features.body('pt', """
-<p class="lede">Tudo em um só lugar. O que não tem marca está no Lumos Básico, que é grátis para sempre. O que diz <span class="mx">Maxima</span> vem com o upgrade de pagamento único: US$9,99, para sempre, em até duas TVs. Toda instalação começa com sete dias de tudo.</p>
+<p class="lede">Tudo em um só lugar. O que não tem marca é grátis no Lumos, para sempre. O que diz <span class="mx">Maxima</span> vem com o upgrade de pagamento único: US$9,99, para sempre, em até duas TVs. Toda instalação começa com sete dias de tudo.</p>
 <p>Filmes, Séries, Descobrir, as suas recomendações e os perfis infantis precisam de uma chave do TMDB, o banco de dados de onde vêm as imagens e as sinopses. É grátis, e a TV mostra um código para adicioná-la pelo celular. Para assistir no Stremio você precisa do seu próprio Stremio com os seus addons: o Lumos não traz nenhum.</p>
 """),
     [('Recursos', None)],
@@ -76,7 +77,8 @@ page(
 <ul>
   <li><b>Projectivy Launcher</b> é a escolha se você quer personalizar tudo: papéis de parede, ícones, categorias, entradas HDMI. Está na Play Store e quase tudo é grátis.</li>
   <li><b>Plume Launcher</b> é a escolha se você quer algo minúsculo e de código aberto que mostre seus apps e seu próximo episódio, e mais nada.</li>
-  <li><b>Lumos</b> é para quem quer que a tela inicial gire em torno de filmes e séries: recomendações, uma página para cada título e extras para o Stremio. Tem código fechado, e a maioria dos recursos exige um upgrade de pagamento único.</li>
+  <li><b>Monet Launcher</b> é para você se quer widgets, seu próprio papel de parede e perfis. É grátis e está na Play Store.</li>
+  <li><b>Lumos</b> é para quem quer que a tela inicial gire em torno de filmes e séries: recomendações, uma página para cada título e extras para o Stremio. Tem código fechado. É grátis, com um upgrade de pagamento único para as recomendações e outros extras.</li>
   <li><b>A tela inicial do Google TV</b> continua sendo a opção mais simples se os anúncios não incomodam você ou se você já usa o perfil infantil dele.</li>
 </ul>
 
@@ -84,7 +86,7 @@ page(
 <div class="tbl"><table>
 <thead><tr><th></th><th>Lumos</th><th>Projectivy</th><th>Plume</th><th>Início do Google TV</th></tr></thead>
 <tbody>
-<tr><th>Preço</th><td>Versão básica grátis. US$ 9,99 uma única vez por tudo.</td><td>Grátis. Premium opcional de pagamento único.</td><td>Grátis.</td><td>Incluída na TV.</td></tr>
+<tr><th>Preço</th><td>Grátis. Upgrade opcional de US$ 9,99, pagamento único.</td><td>Grátis. Premium opcional de pagamento único.</td><td>Grátis.</td><td>Incluída na TV.</td></tr>
 <tr><th>Anúncios na tela inicial</th><td>Nenhum.</td><td>Nenhum.</td><td>Nenhum.</td><td>Sim: títulos patrocinados e promoções.</td></tr>
 <tr><th>Onde conseguir</th><td>Um arquivo que você baixa na TV.</td><td>Google Play Store.</td><td>Um arquivo que você baixa. Há uma versão para a Play Store em testes.</td><td>Já vem instalada.</td></tr>
 <tr><th>Código aberto</th><td>Não.</td><td>Não.</td><td>Sim (GPL).</td><td>Não.</td></tr>
@@ -99,6 +101,7 @@ page(
 <h2>Saiba mais</h2>
 <div class="list">
   <a href="projectivy-launcher/"><b>Lumos vs. Projectivy Launcher</b><span>Personalização contra recomendações</span></a>
+  <a href="monet-launcher/"><b>Lumos vs. Monet Launcher</b><span>Widgets e papéis de parede frente a filmes e séries</span></a>
   <a href="plume-launcher/"><b>Lumos vs. Plume Launcher</b><span>Um launcher de 0,5 MB contra um completo</span></a>
   <a href="google-tv-home/"><b>Lumos vs. a tela inicial do Google TV</b><span>O que você ganha e do que abre mão</span></a>
 </div>
@@ -121,7 +124,6 @@ page(
   <li>Você quer controlar a aparência de tudo: papéis de parede, formato dos ícones, categorias, espaçamento.</li>
   <li>Você quer que a TV ligue direto em um app ou em uma entrada HDMI.</li>
   <li>Você quer usar em um idioma que não seja inglês, espanhol ou português: por enquanto o Lumos tem esses três.</li>
-  <li>Você não quer pagar nada. Quase todo o Projectivy é grátis.</li>
 </ul>
 
 <h2>Escolha o Lumos se</h2>
@@ -138,7 +140,7 @@ page(
 <div class="tbl"><table>
 <thead><tr><th></th><th>Lumos</th><th>Projectivy Launcher</th></tr></thead>
 <tbody>
-<tr><th>Preço</th><td>Versão básica grátis. US$ 9,99 uma única vez desbloqueia as recomendações, o Descobrir e o Instant Play. Pular aberturas e os perfis são grátis.</td><td>Grátis. Uma compra única opcional desbloqueia opções extras.</td></tr>
+<tr><th>Preço</th><td>Grátis, com perfis e pular aberturas. Uma compra única opcional de US$ 9,99 traz as recomendações, o Descobrir e o Instant Play.</td><td>Grátis. Uma compra única opcional desbloqueia opções extras.</td></tr>
 <tr><th>Instalação</th><td>Você baixa o Lumos Setup na TV. Ele instala o Lumos.</td><td>Google Play Store.</td></tr>
 <tr><th>O que a tela inicial mostra</th><td>Uma visão grande do título em foco, depois fileiras de filmes e séries, depois os apps.</td><td>Seus apps em categorias, mais as fileiras que os apps publicam.</td></tr>
 <tr><th>Recomendações</th><td>Próprias, calculadas na TV.</td><td>O que seus apps publicarem no Android TV.</td></tr>
@@ -158,8 +160,61 @@ page(
     [("Comparar", "compare/"), ("Projectivy Launcher", None)],
     faq=[
         ("O Lumos é uma alternativa ao Projectivy?", "Sim, mas com outro foco. O Projectivy é feito em torno de apps e personalização. O Lumos é feito em torno de filmes e séries: recomendações calculadas na TV, páginas de títulos e extras para o Stremio."),
-        ("O Projectivy é grátis?", "Quase todo o Projectivy Launcher é grátis. Uma compra única opcional desbloqueia opções extras. O Lumos tem uma versão básica grátis e um upgrade de pagamento único de US$ 9,99."),
+        ("O Projectivy é grátis?", "Quase todo o Projectivy Launcher é grátis. Uma compra única opcional desbloqueia opções extras. O Lumos funciona do mesmo jeito: é grátis, com um upgrade opcional de pagamento único de US$ 9,99."),
         ("Posso instalar o Lumos e o Projectivy ao mesmo tempo?", "Sim. Os dois são apps comuns. Ative o serviço de acessibilidade só para o que deve abrir com o botão Início."),
+    ],
+)
+
+# --------------------------------------------------------------------------- monet
+page(
+    "compare/monet-launcher/",
+    "Lumos vs. Monet Launcher: duas telas iniciais com perfis para Android TV",
+    "Lumos vs. Monet Launcher",
+    "Monet e Lumos são launchers grátis para Android TV, com perfis e uma tela inicial cheia de cor. O Monet gira em torno de widgets e papéis de parede; o Lumos, de filmes, séries e Stremio.",
+    """
+<p class="lede">O Monet e o Lumos se parecem mais entre si do que a maioria dos launchers: os dois são grátis, têm perfis e tiram as cores do que está na tela. A diferença é o que a preenche. No Monet, seu papel de parede, seus widgets e seus apps. No Lumos, o que assistir.</p>
+<div class="note"><p>Quem faz o Lumos sou eu. O que se diz aqui do Monet vem da <a href="https://github.com/Klevico/Monet-Launcher">página do projeto</a> e das análises do <a href="https://www.avpasion.com/monet-launcher-google-tv-widgets-fondos-anuncio/">AVPasión</a> e da <a href="https://www.pcworld.com/article/3197435/cant-stand-google-tv-make-it-look-like-roku-instead.html">PCWorld</a>, lidas em janeiro de 2027.</p></div>
+
+<h2>Escolha o Monet se</h2>
+<ul>
+  <li>Você quer widgets na tela inicial: relógio, clima, o que está tocando, a rede.</li>
+  <li>Você quer seu próprio papel de parede, uma foto ou um vídeo, e a tela toda nas cores dele.</li>
+  <li>Você quer organizar seus apps: pastas, uma barra de favoritos, pacotes de ícones, uma imagem sua para cada um.</li>
+  <li>Você quer instalar pela Play Store.</li>
+</ul>
+
+<h2>Escolha o Lumos se</h2>
+<ul>
+  <li>Você quer que a tela inicial mostre filmes e séries, com uma página completa para cada um: trailer, elenco, avaliações e episódios.</li>
+  <li>Você usa o Stremio. O Lumos mostra Pular abertura e Próximo episódio sobre o player dele, e mantém seu Continuar assistindo na tela inicial.</li>
+  <li>Você quer que cada pessoa tenha o próprio histórico, não só o próprio layout.</li>
+  <li>Há crianças em casa. O perfil delas mostra só títulos para a idade, abre só os apps que você permite, e tem limite diário e hora de dormir.</li>
+</ul>
+
+<figure><img src="{site}assets/v3/home-recs-960.webp" alt="A tela inicial do Lumos com uma fileira Porque você assistiu" width="960" height="540" loading="lazy" /><figcaption>Início do Lumos. A fileira vem do que foi assistido nesta TV.</figcaption></figure>
+
+<h2>Onde eles diferem</h2>
+<div class="tbl"><table>
+<thead><tr><th></th><th>Lumos</th><th>Monet Launcher</th></tr></thead>
+<tbody>
+<tr><th>Preço</th><td>Grátis, com perfis e pular aberturas. Uma compra única opcional de US$ 9,99 traz as recomendações, o Descobrir e o Instant Play.</td><td>Grátis. Uma compra única opcional desbloqueia mais personalização.</td></tr>
+<tr><th>Instalação</th><td>Você baixa o Lumos Setup na TV. Ele instala o Lumos.</td><td>Google Play Store, ou um APK pelo GitHub.</td></tr>
+<tr><th>O que a tela inicial mostra</th><td>Uma visão grande do título em foco, depois fileiras de filmes e séries, depois os apps.</td><td>Seu papel de parede, widgets, uma barra de favoritos, e fileiras de apps, Continuar assistindo, TV ao vivo e entradas.</td></tr>
+<tr><th>Widgets</th><td>Relógio, clima e o que está tocando, na barra de cima.</td><td>Sim, vários.</td></tr>
+<tr><th>Perfis</th><td>Até oito, cada um com seu histórico, suas contas, seu idioma e seu PIN. Os infantis vão por idade.</td><td>Até quatro, cada um com seu layout e seu fundo. Dá para bloquear apps com um PIN.</td></tr>
+<tr><th>Papéis de parede</th><td>A imagem do título em que você está. Não dá para usar um seu.</td><td>Suas fotos e vídeos, os que já vêm nele e vistas aéreas.</td></tr>
+<tr><th>Entradas HDMI</th><td>Sim, junto dos seus apps.</td><td>Sim.</td></tr>
+<tr><th>Código</th><td>Fechado.</td><td>Fechado.</td></tr>
+</tbody></table></div>
+
+<h2>O botão Início</h2>
+<p>Os dois usam um serviço de acessibilidade para perceber a tecla Início e abrir. Com o Monet pela Play Store, o Android deixa você ativar isso na hora. O Lumos vem de um arquivo baixado, então no Android 13 e nos mais novos precisa do Lumos Setup, que o instala do jeito que uma loja faz. Há um <a href="{root}guides/android-tv-home-button-launcher/">guia separado</a> sobre isso.</p>
+""",
+    [("Comparar", "compare/"), ("Monet Launcher", None)],
+    faq=[
+        ("O Monet Launcher é grátis?", "Sim, com uma compra única opcional para ter mais personalização. O Lumos também é grátis, com um upgrade opcional de pagamento único de US$ 9,99."),
+        ("Qual tem perfis melhores, o Monet ou o Lumos?", "Depende do que você quer separar. No Monet cada perfil tem seu layout e seu fundo. No Lumos cada um tem também seu histórico e suas contas, e há perfis infantis por idade."),
+        ("Posso instalar o Lumos e o Monet ao mesmo tempo?", "Sim. Os dois são apps comuns. Ative o serviço de acessibilidade só para o que deve abrir com o botão Início."),
     ],
 )
 
@@ -194,7 +249,7 @@ page(
 <div class="tbl"><table>
 <thead><tr><th></th><th>Lumos</th><th>Plume Launcher</th></tr></thead>
 <tbody>
-<tr><th>Preço</th><td>Versão básica grátis. US$ 9,99 uma única vez por tudo.</td><td>Grátis.</td></tr>
+<tr><th>Preço</th><td>Grátis. Upgrade opcional de US$ 9,99, pagamento único.</td><td>Grátis.</td></tr>
 <tr><th>Código-fonte</th><td>Fechado.</td><td>Aberto (GPL).</td></tr>
 <tr><th>Tamanho</th><td>Cerca de 12 MB.</td><td>Cerca de 0,5 MB.</td></tr>
 <tr><th>Tela inicial</th><td>A arte do título em foco, fileiras de filmes e séries, apps.</td><td>Seus apps favoritos e seu próximo episódio.</td></tr>
@@ -278,7 +333,7 @@ page(
   <a href="android-tv-kids-profile/"><b>Um perfil infantil com limite de tempo no Android TV</b><span>O que vem no Google TV e o do Lumos</span></a>
   <a href="android-tv-profiles/"><b>Um perfil para cada pessoa na mesma TV</b><span>Histórico separado, mesmo com uma só conta do Stremio</span></a>
   <a href="hdmi-inputs-android-tv-home-screen/"><b>As entradas HDMI na tela inicial da TV</b><span>Abra o console como mais um app</span></a>
-  <a href="best-android-tv-launchers/"><b>Launchers para Android TV em 2026</b><span>Sete, e para quem é cada um</span></a>
+  <a href="best-android-tv-launchers/"><b>Launchers para Android TV comparados</b><span>Sete, e para quem é cada um</span></a>
 </div>
 <h2>Comparações</h2>
 <div class="list">
@@ -292,9 +347,9 @@ page(
 # --------------------------------------------------------------------------- remove ads
 page(
     "guides/remove-google-tv-ads/",
-    "Como remover os anúncios da tela inicial do Google TV (2026)",
     "Como remover os anúncios da tela inicial do Google TV",
-    "Dois jeitos de se livrar dos anúncios e das fileiras patrocinadas no Google TV: o modo Somente apps nas Configurações, ou um launcher diferente como Projectivy, Plume ou Lumos. O que você perde com cada um.",
+    "Como remover os anúncios da tela inicial do Google TV",
+    "Dois jeitos de tirar os anúncios e as fileiras patrocinadas do Google TV: o modo Somente apps, ou outro launcher. O que você perde com cada um.",
     """
 <p class="lede">Não dá para desligar os anúncios da tela inicial do Google TV com uma única configuração. Existem duas opções de verdade. Uma já vem na TV e leva um minuto. A outra é usar uma tela inicial diferente.</p>
 
@@ -322,7 +377,7 @@ page(
 <ul>
   <li><b>Projectivy Launcher.</b> Está na Play Store, é quase todo grátis e muito personalizável. Uma boa escolha para começar.</li>
   <li><b>Plume Launcher.</b> De código aberto e com cerca de meio megabyte. Mostra seus apps e seu próximo episódio.</li>
-  <li><b>Lumos.</b> O que eu faço. Mostra recomendações calculadas na TV e tem extras para o Stremio. A versão básica é grátis.</li>
+  <li><b>Lumos.</b> O que eu faço. Mostra recomendações calculadas na TV e tem extras para o Stremio. É grátis, com um upgrade opcional de pagamento único.</li>
 </ul>
 <p>A <a href="{root}compare/">página de comparação</a> coloca os três lado a lado.</p>
 
@@ -344,9 +399,9 @@ page(
 # --------------------------------------------------------------------------- home button
 page(
     "guides/android-tv-home-button-launcher/",
-    "Por que o botão Início ignora seu novo launcher de Android TV, e como resolver",
+    "O botão Início não abre seu launcher no Android TV: como resolver",
     "Por que o botão Início ignora seu novo launcher",
-    "Nas TVs com Android 13 e mais novos, a chave de acessibilidade de que um launcher precisa fica bloqueada para apps instalados por um arquivo (configurações restritas). Três soluções: permitir configurações restritas, um comando adb ou um instalador no estilo de loja.",
+    "O Android 13 bloqueia a chave de que um launcher instalado por um arquivo precisa (configurações restritas). Três soluções, com e sem computador.",
     """
 <p class="lede">Você instalou um launcher no seu Google TV, abriu, gostou e apertou Início. A tela inicial do Google voltou. Esse é o problema mais comum com launchers nas TVs mais novas, e ele tem uma causa específica.</p>
 
@@ -393,9 +448,9 @@ page(
 # --------------------------------------------------------------------------- stremio
 page(
     "guides/stremio-android-tv-home-screen/",
-    "Stremio na tela inicial da sua TV: Continuar assistindo, um toque, pular abertura",
+    "Como ter o Stremio na tela inicial da sua TV, com Continuar assistindo",
     "Stremio na tela inicial da sua TV",
-    "Como ter o Continuar assistindo do Stremio na tela inicial do Android TV ou do Google TV, iniciar o stream certo em um toque e pular aberturas. O que o Lumos faz, como funciona e onde ele deixa a desejar.",
+    "Coloque o Continuar assistindo do Stremio na tela inicial do Android TV ou Google TV e pule aberturas. Como funciona com o Lumos e onde ele deixa a desejar.",
     """
 <p class="lede">O Stremio na TV é bom para encontrar coisas e nem tanto para a rotina do dia a dia. Para continuar uma série você abre o app, procura a série, escolhe o episódio, escolhe um stream e espera. Esta página explica como encurtar isso, e como o Lumos faz.</p>
 
@@ -713,8 +768,8 @@ page(
 # --------------------------------------------------------------------------- best launchers
 page(
     "guides/best-android-tv-launchers/",
-    "Os melhores launchers para Android TV e Google TV em 2026, e para quem é cada um",
-    "Launchers para Android TV em 2026, e para quem é cada um",
+    "Os melhores launchers para Android TV e Google TV: qual escolher",
+    "Launchers para Android TV, e para quem é cada um",
     "Projectivy, Monet, AT4K, Arc, FLauncher, Plume e Lumos: em que cada launcher para Android TV e Google TV é bom, quanto custa e o que acontece com o botão Início.",
     """
 <p class="lede">Não existe um melhor launcher, e sim um que combina com o seu jeito de usar a TV. Se quer uma resposta rápida: Projectivy se você gosta de personalizar, Plume se quer algo mínimo, e Lumos se assiste a quase tudo pelo Stremio.</p>
@@ -725,12 +780,12 @@ page(
 <thead><tr><th></th><th>Bom para</th><th>Preço</th><th>Onde conseguir</th></tr></thead>
 <tbody>
 <tr><th>Projectivy</th><td>Personalizar tudo</td><td>Grátis, com um Premium pago opcional</td><td>Play Store</td></tr>
-<tr><th>Monet</th><td>Widgets, perfis e fundos dinâmicos</td><td>Grátis, com um Premium opcional de pagamento único</td><td>Play Store</td></tr>
+<tr><th><a href="{root}compare/monet-launcher/">Monet</a></th><td>Widgets, perfis e fundos dinâmicos</td><td>Grátis, com um Premium opcional de pagamento único</td><td>Play Store</td></tr>
 <tr><th>AT4K</th><td>Uma grade de apps organizada</td><td>Grátis, com extras pagos</td><td>Play Store</td></tr>
 <tr><th>Arc</th><td>Um visual como o da Apple TV</td><td>Grátis, de código aberto</td><td>Um arquivo que você baixa</td></tr>
 <tr><th>FLauncher</th><td>Uma grade simples e leve</td><td>Grátis, de código aberto</td><td>Play Store</td></tr>
 <tr><th>Plume</th><td>Seus apps e seu próximo episódio, em meio megabyte</td><td>Grátis, de código aberto</td><td>Um arquivo que você baixa</td></tr>
-<tr><th>Lumos</th><td>Filmes, séries e Stremio</td><td>Grátis, US$ 9,99 uma vez por tudo</td><td>Um arquivo que você baixa</td></tr>
+<tr><th>Lumos</th><td>Filmes, séries e Stremio</td><td>Grátis, com um upgrade opcional de US$ 9,99, pagamento único</td><td>Um arquivo que você baixa</td></tr>
 </tbody></table></div>
 
 <h2>Como escolher</h2>

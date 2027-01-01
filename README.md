@@ -69,21 +69,22 @@ Stock TV launchers bury what you watch under ads and sponsored rows. **Lumos** g
 - **Without Stremio too.** Titles open in the streaming apps you already have, and New on your services shows what just arrived.
 - **HDMI inputs as apps.** The console or the decoder is next to Netflix, on TVs that let other apps open their inputs.
 
-## Basic and Maxima
+## Free, and Lumos Maxima
 
-| | **Lumos Basic** | **Lumos Maxima** |
+| | **Lumos** | **Lumos Maxima** |
 |---|---|---|
 | Price | Free forever | **$9.99 once** at launch (normally $17.99) |
 | Home, Apps, HDMI inputs, Continue watching, Search | ✓ | ✓ |
 | Profiles, kids' profiles, daily limit and bedtime | ✓ | ✓ |
-| YouTube, with your account or the channels you choose | ✓ | ✓ |
+| YouTube: the videos you left halfway, and a channel or interest you choose | ✓ | ✓ |
 | Wide cards, posters or posters that open, row by row | ✓ | ✓ |
 | Skip intro and recap, Next episode at the credits | ✓ | ✓ |
 | Personal picks and every row your way | | ✓ |
 | Discover, Universes and Pick together | | ✓ |
 | Stremio, Trakt and Simkl in one row | | ✓ |
 | Instant Play, subtitles in sync and Up next | | ✓ |
-| YouTube rows on Home, and trailers and YouTube videos behind it | | ✓ |
+| All of YouTube: recommendations, subscriptions, Shorts and every channel you choose, in its tab and on Home | | ✓ |
+| Trailers and YouTube videos behind Home | | ✓ |
 | Lumos Ambient, song lyrics and Wrapped | | ✓ |
 
 No subscriptions. Every install starts with a 7-day Maxima trial, and a Maxima license covers up to two TVs. You unlock it from **Settings › Lumos Maxima** on the TV.

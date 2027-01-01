@@ -24,6 +24,12 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/compare/projectivy-launcher/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumostv.app/compare/projectivy-launcher/" />
   </url>
+  <url><loc>https://lumostv.app/compare/monet-launcher/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumostv.app/compare/monet-launcher/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://lumostv.app/es/compare/monet-launcher/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/compare/monet-launcher/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lumostv.app/compare/monet-launcher/" />
+  </url>
   <url><loc>https://lumostv.app/compare/plume-launcher/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumostv.app/compare/plume-launcher/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumostv.app/es/compare/plume-launcher/" />
@@ -120,6 +126,12 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/compare/projectivy-launcher/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumostv.app/compare/projectivy-launcher/" />
   </url>
+  <url><loc>https://lumostv.app/es/compare/monet-launcher/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumostv.app/compare/monet-launcher/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://lumostv.app/es/compare/monet-launcher/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/compare/monet-launcher/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lumostv.app/compare/monet-launcher/" />
+  </url>
   <url><loc>https://lumostv.app/es/compare/plume-launcher/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumostv.app/compare/plume-launcher/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://lumostv.app/es/compare/plume-launcher/" />
@@ -215,6 +227,12 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://lumostv.app/es/compare/projectivy-launcher/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/compare/projectivy-launcher/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumostv.app/compare/projectivy-launcher/" />
+  </url>
+  <url><loc>https://lumostv.app/pt/compare/monet-launcher/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumostv.app/compare/monet-launcher/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://lumostv.app/es/compare/monet-launcher/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lumostv.app/pt/compare/monet-launcher/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lumostv.app/compare/monet-launcher/" />
   </url>
   <url><loc>https://lumostv.app/pt/compare/plume-launcher/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumostv.app/compare/plume-launcher/" />

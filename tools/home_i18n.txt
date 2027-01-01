@@ -34,10 +34,6 @@ The Lumos developer
 El desarrollador de Lumos
 O desenvolvedor do Lumos
 
-Lumos Basic
-Lumos Básico
-Lumos Básico
-
 Lumos Maxima (lifetime)
 Lumos Maxima (de por vida)
 Lumos Maxima (para sempre)
@@ -404,9 +400,9 @@ Grátis para sempre
 <b>Tus apps</b>, las entradas HDMI y el botón de inicio del control
 <b>Seus apps</b>, as entradas HDMI e o botão Início do controle
 
-Everything in Lumos Basic and all of this, with one payment.
-Todo lo de Lumos Básico y todo esto, con un solo pago.
-Tudo do Lumos Básico e tudo isto, com um único pagamento.
+Everything in Lumos and all of this, with one payment.
+Todo lo de Lumos y todo esto, con un solo pago.
+Tudo do Lumos e tudo isto, com um único pagamento.
 
 $9.99
 US$9.99
@@ -690,13 +686,13 @@ Sí. Lumos está en español, inglés y portugués de Brasil, igual que Lumos Se
 Sim. O Lumos está em português do Brasil, inglês e espanhol, assim como o Lumos Setup e as páginas que você abre no celular. Ele segue o idioma da sua TV, ou você pode escolher um em Configurações › Geral › Idioma. Os títulos, as sinopses e os logos dos títulos vêm do TMDB nesse idioma, e em inglês quando o TMDB não tem a tradução.
 
 # ---- changed in 0.9.9
-Lumos Basic is free forever: Home, Apps, Continue watching, Search, profiles and kids' profiles, YouTube, and skipping intros and recaps. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial.
-Lumos Básico es gratis para siempre: Inicio, Apps, Seguir viendo, Buscar, los perfiles y los perfiles de niños, YouTube y saltar intros y resúmenes. Lumos Maxima desbloquea todo lo demás con un solo pago, de por vida, en hasta dos TV. Cada instalación empieza con una prueba de 7 días de Maxima.
-O Lumos Básico é grátis para sempre: Início, Apps, Continuar assistindo, Buscar, os perfis e os perfis infantis, YouTube e pular aberturas e resumos. O Lumos Maxima desbloqueia todo o resto com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima.
+Yes, forever: Home, Apps, Continue watching, Search, profiles and kids' profiles, and skipping intros and recaps. Lumos Maxima adds recommendations, Discover, Instant Play and the other extras with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial.
+Sí, para siempre: Inicio, Apps, Seguir viendo, Buscar, los perfiles y los perfiles de niños, y saltar intros y resúmenes. Lumos Maxima suma las recomendaciones, Descubrir, Instant Play y los demás extras con un solo pago, de por vida, en hasta dos TV. Cada instalación empieza con una prueba de 7 días de Maxima.
+Sim, para sempre: Início, Apps, Continuar assistindo, Buscar, os perfis e os perfis infantis, e pular aberturas e resumos. O Lumos Maxima traz as recomendações, o Descobrir, o Instant Play e os outros extras com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima.
 
-Lumos Basic is free forever: Home, Apps, Continue watching, Search, profiles and kids' profiles, YouTube, and skipping intros and recaps. Lumos Maxima unlocks everything else with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial. The license is checked with Polar.sh, the payment provider.
-Lumos Básico es gratis para siempre: Inicio, Apps, Seguir viendo, Buscar, los perfiles y los perfiles de niños, YouTube y saltar intros y resúmenes. Lumos Maxima desbloquea todo lo demás con un solo pago, de por vida, en hasta dos TV. Cada instalación empieza con una prueba de 7 días de Maxima. La licencia se verifica con Polar.sh, el proveedor de pagos.
-O Lumos Básico é grátis para sempre: Início, Apps, Continuar assistindo, Buscar, os perfis e os perfis infantis, YouTube e pular aberturas e resumos. O Lumos Maxima desbloqueia todo o resto com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima. A licença é verificada com a Polar.sh, o provedor de pagamentos.
+Yes, forever: Home, Apps, Continue watching, Search, profiles and kids' profiles, and skipping intros and recaps. Lumos Maxima adds recommendations, Discover, Instant Play and the other extras with a single payment, for life, on up to two TVs. Every install starts with a 7-day Maxima trial. The license is checked with Polar.sh, the payment provider.
+Sí, para siempre: Inicio, Apps, Seguir viendo, Buscar, los perfiles y los perfiles de niños, y saltar intros y resúmenes. Lumos Maxima suma las recomendaciones, Descubrir, Instant Play y los demás extras con un solo pago, de por vida, en hasta dos TV. Cada instalación empieza con una prueba de 7 días de Maxima. La licencia se verifica con Polar.sh, el proveedor de pagos.
+Sim, para sempre: Início, Apps, Continuar assistindo, Buscar, os perfis e os perfis infantis, e pular aberturas e resumos. O Lumos Maxima traz as recomendações, o Descobrir, o Instant Play e os outros extras com um único pagamento, para sempre, em até duas TVs. Toda instalação começa com um teste de 7 dias do Maxima. A licença é verificada com a Polar.sh, o provedor de pagamentos.
 
 Open <b>Settings › Help and backup › Report a problem</b> on your TV and scan the code with your phone. Write what happened and send it as an email: your TV, its Lumos version and the technical log are already in it, and you need no account. If you prefer GitHub, <a href="https://github.com/lumos-tv/lumos/issues/new/choose">open an issue</a> there: pick <b>Bug report</b> or <b>Feature request</b> and the form asks for what I need. You can also <a href="https://github.com/lumos-tv/lumos/issues">browse what others reported</a> and add a 👍 to the ones you want fixed first.
 Abre <b>Ajustes › Ayuda y copias › Reportar un problema</b> en tu TV y escanea el código con tu teléfono. Escribe qué pasó y envíalo como un correo: tu TV, su versión de Lumos y el registro técnico ya van incluidos, y no necesitas ninguna cuenta. Si prefieres GitHub, <a href="https://github.com/lumos-tv/lumos/issues/new/choose">abre un reporte</a> ahí: elige <b>Bug report</b> o <b>Feature request</b> y el formulario te pide lo que necesito. También puedes <a href="https://github.com/lumos-tv/lumos/issues">ver lo que reportaron otros</a> y sumar un 👍 a lo que quieres que se arregle primero.
@@ -756,9 +752,9 @@ The TV's HDMI inputs appear next to your apps, by the name of what's plugged in
 Las entradas HDMI de la TV aparecen junto a tus apps, con el nombre de lo que tengas conectado
 As entradas HDMI da TV aparecem junto dos seus apps, com o nome do que estiver conectado
 
-YouTube has a tab of its own, with your account or the channels you choose
-YouTube tiene su propia pestaña, con tu cuenta o los canales que elijas
-O YouTube tem a própria aba, com a sua conta ou os canais que você escolher
+YouTube has a tab of its own, with the videos you left halfway and a channel you choose
+YouTube tiene su propia pestaña, con los videos que dejaste a la mitad y un canal que elijas
+O YouTube tem a própria aba, com os vídeos que ficaram pela metade e um canal que você escolher
 
 # ---- profiles and kids
 
@@ -806,9 +802,13 @@ A tela inicial de uma criança no Lumos, com imagens grandes, fileiras para a id
 <b>Seguir viendo</b> y Buscar
 <b>Continuar assistindo</b> e Buscar
 
-<b>YouTube</b>, with your account or the channels you choose
-<b>YouTube</b>, con tu cuenta o los canales que elijas
-<b>YouTube</b>, com a sua conta ou os canais que escolher
+<b>YouTube</b>: the videos you left halfway, and a channel you choose
+<b>YouTube</b>: los videos que dejaste a la mitad, y un canal que elijas
+<b>YouTube</b>: os vídeos que ficaram pela metade, e um canal que você escolher
+
+<b>All of YouTube</b>: your recommendations, subscriptions, Shorts and channels
+<b>Todo YouTube</b>: tus recomendaciones, suscripciones, Shorts y canales
+<b>Todo o YouTube</b>: suas recomendações, inscrições, Shorts e canais
 
 Does Lumos have profiles and parental controls?
 ¿Lumos tiene perfiles y control parental?
