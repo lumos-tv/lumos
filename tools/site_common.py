@@ -6,7 +6,18 @@ SITE = "https://lumostv.app/"
 SETUP_DL = "https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk"
 UPDATED = "2026-12-30"
 # Pages written or checked again after that date. Their text says which month ("UPDATED_ON" in each language).
-UPDATED_ON = {"compare/monet-launcher/": "2027-01-01"}
+UPDATED_ON = {p: "2027-01-01" for p in (
+    "", "compare/", "compare/projectivy-launcher/", "compare/monet-launcher/", "compare/plume-launcher/", "guides/",
+    "guides/stremio-android-tv-home-screen/", "guides/skip-intro-stremio-android-tv/", "guides/best-android-tv-launchers/",
+)}
+# The day each page first went online. Pages not listed here: PUBLISHED_FIRST.
+PUBLISHED_FIRST = "2026-12-16"
+PUBLISHED_ON = {
+    "guides/best-android-tv-launchers/": "2026-12-24", "guides/skip-intro-stremio-android-tv/": "2026-12-24",
+    "features/": "2026-12-30", "guides/android-tv-kids-profile/": "2026-12-30", "guides/android-tv-profiles/": "2026-12-30",
+    "guides/hdmi-inputs-android-tv-home-screen/": "2026-12-30", "guides/stremio-subtitles-out-of-sync/": "2026-12-30",
+    "compare/monet-launcher/": "2027-01-01",
+}
 ISSUES = "https://github.com/lumos-tv/lumos/issues/new/choose"
 
 

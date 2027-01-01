@@ -5,9 +5,9 @@ Lumos: an ad-free launcher for Android TV and Google TV
 Lumos: un launcher sin anuncios para Android TV y Google TV
 Lumos: um launcher sem anúncios para Android TV e Google TV
 
-Lumos is a home screen (launcher) for Android TV and Google TV with no ads or sponsored rows. It recommends from what you watch, gives everyone a profile, the kids too, and skips intros in Stremio. Free, with a one-time upgrade.
-Lumos es una pantalla de inicio (launcher) para Android TV y Google TV sin anuncios ni filas patrocinadas. Recomienda a partir de lo que ves, le da un perfil a cada persona, también a los niños, y salta las intros en Stremio. Gratis, con una mejora de pago único.
-O Lumos é uma tela inicial (launcher) para Android TV e Google TV sem anúncios nem fileiras patrocinadas. Recomenda a partir do que você assiste, dá um perfil a cada pessoa, inclusive às crianças, e pula as aberturas no Stremio. Grátis, com um upgrade de pagamento único.
+Lumos is an ad-free home screen (launcher) for Android TV and Google TV, with a profile for each person and Skip intro in Stremio. Free, with a one-time upgrade.
+Lumos es una pantalla de inicio (launcher) sin anuncios para Android TV y Google TV, con un perfil para cada persona y Saltar intro en Stremio. Gratis, con una mejora de pago único.
+O Lumos é uma tela inicial (launcher) sem anúncios para Android TV e Google TV, com um perfil para cada pessoa e Pular abertura no Stremio. Grátis, com um upgrade de pagamento único.
 
 Lumos: an ad-free home screen for Android TV and Google TV
 Lumos: una pantalla de inicio sin anuncios para Android TV y Google TV
@@ -29,10 +29,6 @@ Launcher de tela inicial
 A home screen (launcher) for Android TV and Google TV with no ads or sponsored rows. Recommendations are computed on the TV. Adds one-press play, skip intro and next episode to Stremio, and merges Stremio, Trakt and Simkl history into one Continue watching row. Opens the exact episode in Netflix, Disney+, Prime Video, Apple TV and Hulu. Has a profile for each person, and kids' profiles with an age, chosen apps, a daily limit and a bedtime. In English, Spanish and Brazilian Portuguese.
 Una pantalla de inicio (launcher) para Android TV y Google TV sin anuncios ni filas patrocinadas. Las recomendaciones se calculan en la TV. Le suma a Stremio reproducción con un solo botón, saltar intro y siguiente episodio, y combina el historial de Stremio, Trakt y Simkl en una sola fila Seguir viendo. Abre el episodio exacto en Netflix, Disney+, Prime Video, Apple TV y Hulu. Tiene un perfil para cada persona, y perfiles de niños con una edad, apps elegidas, un límite por día y una hora de dormir. En español, inglés y portugués de Brasil.
 Uma tela inicial (launcher) para Android TV e Google TV sem anúncios nem fileiras patrocinadas. As recomendações são calculadas na TV. Leva ao Stremio reprodução em um toque, pular abertura e próximo episódio, e reúne o histórico do Stremio, do Trakt e do Simkl em uma só fileira Continuar assistindo. Abre o episódio exato na Netflix, no Disney+, no Prime Video, na Apple TV e no Hulu. Tem um perfil para cada pessoa, e perfis infantis com uma idade, apps escolhidos, um limite por dia e uma hora de dormir. Em português do Brasil, inglês e espanhol.
-
-The Lumos developer
-El desarrollador de Lumos
-O desenvolvedor do Lumos
 
 Lumos Maxima (lifetime)
 Lumos Maxima (de por vida)
@@ -62,9 +58,9 @@ How is Lumos different from Projectivy Launcher or Plume?
 ¿En qué se diferencia Lumos de Projectivy Launcher o Plume?
 Qual é a diferença entre o Lumos e o Projectivy Launcher ou o Plume?
 
-Projectivy is the most customizable launcher and is on the Play Store. Plume is tiny, minimal and open source. Lumos is built around what you watch: recommendations computed on the TV, a page for every title, and extras for Stremio. Lumos is closed source and most of it sits behind a one-time upgrade.
-Projectivy es el launcher más personalizable y está en Play Store. Plume es diminuto, minimalista y de código abierto. Lumos gira en torno a lo que ves: recomendaciones calculadas en la TV, una página para cada título y extras para Stremio. Lumos es de código cerrado y la mayor parte requiere una mejora de pago único.
-O Projectivy é o launcher mais personalizável e está na Play Store. O Plume é minúsculo, minimalista e de código aberto. O Lumos gira em torno do que você assiste: recomendações calculadas na TV, uma página para cada título e extras para o Stremio. O Lumos tem código fechado e a maior parte dele exige um upgrade de pagamento único.
+Projectivy is the most customizable launcher and is on the Play Store. Plume is tiny, minimal and open source. Lumos is built around what you watch: recommendations computed on the TV, a page for every title, and extras for Stremio. Lumos is closed source and free, with a one-time upgrade for the recommendations and other extras.
+Projectivy es el launcher más personalizable y está en Play Store. Plume es diminuto, minimalista y de código abierto. Lumos gira en torno a lo que ves: recomendaciones calculadas en la TV, una página para cada título y extras para Stremio. Lumos es de código cerrado y gratis, con una mejora de pago único para las recomendaciones y otros extras.
+O Projectivy é o launcher mais personalizável e está na Play Store. O Plume é minúsculo, minimalista e de código aberto. O Lumos gira em torno do que você assiste: recomendações calculadas na TV, uma página para cada título e extras para o Stremio. O Lumos tem código fechado e é grátis, com um upgrade de pagamento único para as recomendações e outros extras.
 
 One independent developer, with the help of AI coding tools. Every release is tested on a Google TV Streamer and a TCL TV before it ships.
 Un desarrollador independiente, con la ayuda de herramientas de programación con IA. Cada versión se prueba en un Google TV Streamer y en una TV TCL antes de publicarse.
@@ -526,9 +522,9 @@ How is Lumos different from Projectivy or Plume?
 ¿En qué se diferencia Lumos de Projectivy o Plume?
 Qual é a diferença entre o Lumos e o Projectivy ou o Plume?
 
-Projectivy is the most customizable launcher and it's on the Play Store. Plume is tiny, minimal and open source. Lumos is built around what you watch: recommendations computed on the TV, a page for every title, and extras for Stremio. Lumos is closed source and most of it sits behind a one-time upgrade. The <a href="compare/">comparison page</a> has the details, including where the others are better.
-Projectivy es el launcher más personalizable y está en Play Store. Plume es diminuto, minimalista y de código abierto. Lumos gira en torno a lo que ves: recomendaciones calculadas en la TV, una página para cada título y extras para Stremio. Lumos es de código cerrado y la mayor parte requiere una mejora de pago único. La <a href="compare/">página de comparación</a> tiene los detalles, incluso en qué son mejores los otros.
-O Projectivy é o launcher mais personalizável e está na Play Store. O Plume é minúsculo, minimalista e de código aberto. O Lumos gira em torno do que você assiste: recomendações calculadas na TV, uma página para cada título e extras para o Stremio. O Lumos tem código fechado e a maior parte dele exige um upgrade de pagamento único. A <a href="compare/">página de comparação</a> tem os detalhes, inclusive onde os outros são melhores.
+Projectivy is the most customizable launcher and it's on the Play Store. Plume is tiny, minimal and open source. Lumos is built around what you watch: recommendations computed on the TV, a page for every title, and extras for Stremio. Lumos is closed source and free, with a one-time upgrade for the recommendations and other extras. The <a href="compare/">comparison page</a> has the details, including where the others are better.
+Projectivy es el launcher más personalizable y está en Play Store. Plume es diminuto, minimalista y de código abierto. Lumos gira en torno a lo que ves: recomendaciones calculadas en la TV, una página para cada título y extras para Stremio. Lumos es de código cerrado y gratis, con una mejora de pago único para las recomendaciones y otros extras. La <a href="compare/">página de comparación</a> tiene los detalles, incluso en qué son mejores los otros.
+O Projectivy é o launcher mais personalizável e está na Play Store. O Plume é minúsculo, minimalista e de código aberto. O Lumos gira em torno do que você assiste: recomendações calculadas na TV, uma página para cada título e extras para o Stremio. O Lumos tem código fechado e é grátis, com um upgrade de pagamento único para as recomendações e outros extras. A <a href="compare/">página de comparação</a> tem os detalhes, inclusive onde os outros são melhores.
 
 Who makes Lumos?
 ¿Quién hace Lumos?
@@ -571,9 +567,9 @@ Lumos vs Plume Launcher
 Lumos vs. Plume Launcher
 Lumos vs. Plume Launcher
 
-A 0.5 MB launcher against a full one
-Un launcher de 0.5 MB frente a uno completo
-Um launcher de 0,5 MB contra um completo
+A 0.6 MB launcher against a full one
+Un launcher de 0.6 MB frente a uno completo
+Um launcher de 0,6 MB contra um completo
 
 Lumos vs the Google TV home screen
 Lumos vs. la pantalla de inicio de Google TV
@@ -1070,3 +1066,28 @@ Todos os recursos, explicados
 A row of titles like one you watched
 Una fila de títulos parecidos a uno que viste
 Uma fileira de títulos parecidos com um que você viu
+
+# ---- guides and comparisons added to the list (1 January 2027)
+Lumos vs Monet Launcher
+Lumos vs. Monet Launcher
+Lumos vs. Monet Launcher
+
+Widgets and wallpapers against films and series
+Widgets y fondos frente a películas y series
+Widgets e papéis de parede frente a filmes e séries
+
+The best Android TV launchers compared
+Los mejores launchers para Android TV
+Os melhores launchers para Android TV
+
+Nine of them, and who each one is for
+Nueve comparados, y para quién es cada uno
+Nove comparados, e para quem é cada um
+
+How to skip intros in Stremio on your TV
+Cómo saltar intros en Stremio en tu TV
+Como pular aberturas no Stremio na sua TV
+
+Stremio's own button, or a free one in four steps
+El botón de Stremio, o uno gratis en cuatro pasos
+O botão do Stremio, ou um grátis em quatro passos

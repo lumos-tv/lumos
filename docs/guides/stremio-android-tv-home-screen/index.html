@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>How to put Stremio on your Android TV home screen, with Continue watching</title>
+<title>Stremio on your Android TV home screen, with Continue watching</title>
 <meta name="description" content="Put Stremio's Continue watching on your Android TV or Google TV home screen, and skip intros. How it works with Lumos, and where it falls short." />
 <link rel="canonical" href="https://lumostv.app/guides/stremio-android-tv-home-screen/" />
 <link rel="alternate" hreflang="en" href="https://lumostv.app/guides/stremio-android-tv-home-screen/" />
@@ -18,16 +18,16 @@
 <meta property="og:title" content="Stremio on your TV's home screen" />
 <meta property="og:description" content="Put Stremio's Continue watching on your Android TV or Google TV home screen, and skip intros. How it works with Lumos, and where it falls short." />
 <meta property="og:url" content="https://lumostv.app/guides/stremio-android-tv-home-screen/" />
-<meta property="og:image" content="https://lumostv.app/assets/v3/og-image.jpg" />
+<meta property="og:image" content="https://lumostv.app/assets/v3/home-continue.webp" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" type="image/png" sizes="512x512" href="../../assets/lumos-mark.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="../../assets/pages.css" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Stremio on your TV's home screen", "description": "Put Stremio's Continue watching on your Android TV or Google TV home screen, and skip intros. How it works with Lumos, and where it falls short.", "url": "https://lumostv.app/guides/stremio-android-tv-home-screen/", "mainEntityOfPage": "https://lumostv.app/guides/stremio-android-tv-home-screen/", "dateModified": "2026-12-30", "datePublished": "2026-12-30", "inLanguage": "en", "image": "https://lumostv.app/assets/v3/og-image.jpg", "author": {"@type": "Person", "name": "The Lumos developer", "url": "https://github.com/lumos-tv"}, "publisher": {"@type": "Organization", "name": "Lumos", "url": "https://lumostv.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Stremio on your TV's home screen", "description": "Put Stremio's Continue watching on your Android TV or Google TV home screen, and skip intros. How it works with Lumos, and where it falls short.", "url": "https://lumostv.app/guides/stremio-android-tv-home-screen/", "mainEntityOfPage": "https://lumostv.app/guides/stremio-android-tv-home-screen/", "dateModified": "2027-01-01", "datePublished": "2026-12-16", "inLanguage": "en", "image": "https://lumostv.app/assets/v3/home-continue.webp", "author": {"@type": "Person", "name": "Lumos", "url": "https://github.com/lumos-tv"}, "publisher": {"@type": "Organization", "name": "Lumos", "url": "https://lumostv.app/", "logo": "https://lumostv.app/assets/lumos-mark.png", "sameAs": ["https://github.com/lumos-tv/lumos"]}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lumos", "item": "https://lumostv.app/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://lumostv.app/guides/"}, {"@type": "ListItem", "position": 3, "name": "Stremio on the home screen", "item": "https://lumostv.app/guides/stremio-android-tv-home-screen/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I get Stremio's Continue watching on the Google TV home screen?", "acceptedAnswer": {"@type": "Answer", "text": "Use a launcher that shows it. Launchers such as Plume read Android TV's Watch Next list. Lumos signs in to your Stremio account and shows your library's Continue watching directly, merged with Trakt and Simkl if you use them."}}, {"@type": "Question", "name": "Can you skip intros in Stremio on Android TV?", "acceptedAnswer": {"@type": "Answer", "text": "With Lumos, yes for episodes covered by community intro databases. Lumos shows a Skip button over Stremio's player and seeks past the intro. It is free, and it works over Stremio Origin and Nuvio too."}}, {"@type": "Question", "name": "Does Lumos provide streams or addons?", "acceptedAnswer": {"@type": "Answer", "text": "No. Lumos uses the addons already installed in your Stremio account and plays through Stremio, Stremio Origin or Nuvio."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I get Stremio's Continue watching on the Google TV home screen?", "acceptedAnswer": {"@type": "Answer", "text": "Use a launcher that shows it. Launchers such as Plume read Android TV's Watch Next list. Lumos signs in to your Stremio account and shows your library's Continue watching directly, merged with Trakt and Simkl if you use them."}}, {"@type": "Question", "name": "Can you skip intros in Stremio on Android TV?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Stremio has its own Skip intro for people on its Supporter plan. Lumos adds a free one for episodes covered by community intro databases: it shows a Skip button over Stremio's player and seeks past the intro. It works over Stremio Origin and Nuvio too."}}, {"@type": "Question", "name": "Does Lumos provide streams or addons?", "acceptedAnswer": {"@type": "Answer", "text": "No. Lumos uses the addons already installed in your Stremio account and plays through Stremio, Stremio Origin or Nuvio."}}]}</script>
 </head>
 <body>
 <header class="bar">
@@ -44,11 +44,11 @@
 <main>
 <p class="crumbs"><a href="../../">Lumos</a> / <a href="../../guides/">Guides</a> / Stremio on the home screen</p>
 <h1>Stremio on your TV's home screen</h1>
-<p class="by">By the developer of Lumos · Updated December 2026</p>
-<p class="lede">Stremio on a TV is good at finding things and less good at the daily routine. To continue a series you open the app, find the show, pick the episode, pick a stream and wait. This page explains how to shorten that, and how Lumos does it.</p>
+<p class="by">By the developer of Lumos · Updated January 2027</p>
+<p class="lede">There are two ways to see Stremio's Continue watching on your TV's home screen: with a launcher that reads the list Android TV keeps for every app, or with one that reads your Stremio account. Lumos, the one I make, does the second. Here is how both work, and how to reach your episode with fewer presses.</p>
 
 <h2>Continue watching on the home screen</h2>
-<p>There are two ways to get it there.</p>
+<p>The difference is where the list comes from.</p>
 <ul>
   <li><b>Through Android TV.</b> Apps can publish what you were watching to a system list called Watch Next. A launcher that reads that list, such as Plume or the Google TV home screen, shows whatever the app published.</li>
   <li><b>Through your Stremio account.</b> Lumos signs in to Stremio with a code from your phone and reads your library directly. It then shows the same Continue watching you see inside Stremio, with progress, on any TV where you are signed in.</li>
@@ -69,9 +69,9 @@
   <li>Lumos reads the playback position through Android's media controls. That is why it asks for notification access.</li>
   <li>When you press Skip, it seeks Stremio's player to the end of the intro.</li>
 </ul>
-<p>The limit is coverage. Popular series are well covered and obscure ones often are not. When no timestamp exists, no button appears.</p>
+<p>The limit is coverage. In January 2027 I looked up 86 episodes of popular series, and 75 had intro times. When no timestamp exists, no button appears.</p>
 
-<p>This part is free. The guide on <a href="../../guides/skip-intro-stremio-android-tv/">skipping intros in Stremio</a> has the setup steps.</p>
+<p>This part is free. Stremio also has a skip button of its own, for people on its Supporter plan. The guide on <a href="../../guides/skip-intro-stremio-android-tv/">skipping intros in Stremio</a> has the setup steps.</p>
 
 <h2>Stremio Origin and Nuvio</h2>
 <p>Lumos also works with the two alternative clients, with differences.</p>
@@ -90,7 +90,7 @@
 <h3>How do I get Stremio's Continue watching on the Google TV home screen?</h3>
 <p>Use a launcher that shows it. Launchers such as Plume read Android TV's Watch Next list. Lumos signs in to your Stremio account and shows your library's Continue watching directly, merged with Trakt and Simkl if you use them.</p>
 <h3>Can you skip intros in Stremio on Android TV?</h3>
-<p>With Lumos, yes for episodes covered by community intro databases. Lumos shows a Skip button over Stremio's player and seeks past the intro. It is free, and it works over Stremio Origin and Nuvio too.</p>
+<p>Yes. Stremio has its own Skip intro for people on its Supporter plan. Lumos adds a free one for episodes covered by community intro databases: it shows a Skip button over Stremio's player and seeks past the intro. It works over Stremio Origin and Nuvio too.</p>
 <h3>Does Lumos provide streams or addons?</h3>
 <p>No. Lumos uses the addons already installed in your Stremio account and plays through Stremio, Stremio Origin or Nuvio.</p>
 

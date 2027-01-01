@@ -1,6 +1,6 @@
 # Lumos
 
-> Lumos is a home screen (launcher) for Android TV and Google TV. It has no ads or sponsored rows, computes recommendations on the TV itself, gives each person a profile (kids' profiles included), and adds skip intro, next episode and, in the paid version, one-press play to Stremio. It is made by one independent developer.
+> Lumos is a free home screen (launcher) for Android TV and Google TV with no ads or sponsored rows. It gives each person a profile, kids' profiles included, and adds a free Skip intro and Next episode over Stremio's own player. A one-time upgrade, Lumos Maxima, adds recommendations computed on the TV, one-press play, and one Continue watching row that merges Stremio, Trakt and Simkl without duplicates. It is made by one independent developer.
 
 Key facts:
 - Works on Android TV and Google TV devices with Android 9.0 or newer.
@@ -12,6 +12,7 @@ Key facts:
 - Not on the Play Store. Install with Lumos Setup: in the Downloader app on the TV, enter code 5170614.
 - Lumos Setup makes the Home button work on Android 13+ without adb.
 - No Lumos account and no tracking. The only thing counted is how many TVs use Lumos and on which plan, anonymously. Closed source. In English, Spanish and Brazilian Portuguese.
+- Skip intro coverage: on 1 January 2027, 75 of 86 episodes (87%) from 50 of the most popular series in Stremio's catalog had intro times in at least one of the databases Lumos uses. Stremio has a Skip intro of its own for people on its paid Supporter plan; the one in Lumos is free.
 - Works with the official Stremio app, Stremio Origin and Nuvio. It does not provide streams or addons.
 - Works without Stremio too: opens the exact episode in Netflix, Disney+, Prime Video, Apple TV and Hulu, and shows Continue watching from apps that share it with the TV (Netflix and Disney+ so far). Not affiliated with any of these services.
 - Titles and story lines come from TMDB in the app's language (English, Spanish or Brazilian Portuguese).
@@ -28,12 +29,12 @@ Key facts:
 - [How to remove ads from the Google TV home screen](https://lumostv.app/guides/remove-google-tv-ads/)
 - [Why the Home button ignores your new launcher](https://lumostv.app/guides/android-tv-home-button-launcher/): restricted settings on Android 13+
 - [Stremio on your TV's home screen](https://lumostv.app/guides/stremio-android-tv-home-screen/)
-- [How to skip intros in Stremio on your TV](https://lumostv.app/guides/skip-intro-stremio-android-tv/): free in Lumos
+- [How to skip intros in Stremio on your TV](https://lumostv.app/guides/skip-intro-stremio-android-tv/): Stremio's own button or the free one in Lumos, and how many episodes are covered
 - [Subtitles out of sync in Stremio on your TV](https://lumostv.app/guides/stremio-subtitles-out-of-sync/): why it happens and four ways to fix it
 - [A kids' profile with a time limit on Android TV](https://lumostv.app/guides/android-tv-kids-profile/): Google TV's own one and the one in Lumos
 - [A profile for each person on the same TV](https://lumostv.app/guides/android-tv-profiles/): also with a shared Stremio account
 - [HDMI inputs on your TV's home screen](https://lumostv.app/guides/hdmi-inputs-android-tv-home-screen/)
-- [Android TV launchers in 2026](https://lumostv.app/guides/best-android-tv-launchers/): seven launchers and who each one is for
+- [The best Android TV launchers in 2027](https://lumostv.app/guides/best-android-tv-launchers/): nine launchers, who each one is for, price and last release
 
 ## Other languages
 - [Español](https://lumostv.app/es/): the same pages in Latin American Spanish, under /es/

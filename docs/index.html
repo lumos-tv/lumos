@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Lumos: an ad-free launcher for Android TV and Google TV</title>
-  <meta name="description" content="Lumos is a home screen (launcher) for Android TV and Google TV with no ads or sponsored rows. It recommends from what you watch, gives everyone a profile, the kids too, and skips intros in Stremio. Free, with a one-time upgrade." />
+  <meta name="description" content="Lumos is an ad-free home screen (launcher) for Android TV and Google TV, with a profile for each person and Skip intro in Stremio. Free, with a one-time upgrade." />
   <link rel="canonical" href="https://lumostv.app/" />
   <link rel="alternate" hreflang="en" href="https://lumostv.app/" />
   <link rel="alternate" hreflang="es" href="https://lumostv.app/es/" />
@@ -47,8 +47,8 @@
     "applicationSubCategory": "Home screen launcher",
     "operatingSystem": "Android TV 9.0+, Google TV",
     "description": "A home screen (launcher) for Android TV and Google TV with no ads or sponsored rows. Recommendations are computed on the TV. Adds one-press play, skip intro and next episode to Stremio, and merges Stremio, Trakt and Simkl history into one Continue watching row. Opens the exact episode in Netflix, Disney+, Prime Video, Apple TV and Hulu. Has a profile for each person, and kids' profiles with an age, chosen apps, a daily limit and a bedtime. In English, Spanish and Brazilian Portuguese.",
-    "softwareVersion": "0.9.10",
-    "author": { "@type": "Person", "name": "The Lumos developer", "url": "https://github.com/lumos-tv" },
+    "author": { "@type": "Person", "name": "Lumos", "url": "https://github.com/lumos-tv" },
+    "sameAs": ["https://github.com/lumos-tv/lumos"],
     "url": "https://lumostv.app/",
     "downloadUrl": "https://github.com/lumos-tv/lumos/releases/download/setup/LumosSetup.apk",
     "image": "https://lumostv.app/assets/v3/og-image.jpg",
@@ -67,6 +67,15 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Lumos",
+    "alternateName": ["Lumos TV", "Lumos Launcher", "lumostv.app"],
+    "url": "https://lumostv.app/"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
       { "@type": "Question", "name": "Do I need Stremio?", "acceptedAnswer": { "@type": "Answer", "text": "No. Lumos is built for Stremio for the full experience, with Instant Play and skipping, but it works great with the streaming apps you already have. It opens the exact episode in Netflix, Disney+, Prime Video, Apple TV and Hulu, and shows what you left halfway in Netflix and Disney+. Trakt or Simkl can bring in your history from anywhere." } },
@@ -77,7 +86,7 @@
       { "@type": "Question", "name": "Does Lumos have profiles and parental controls?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, both in the free version. Each person can have a profile with their own Continue watching, settings, language and PIN. Personal recommendations are part of Maxima. A child's profile shows only what suits the age you choose, opens only the apps you allow, and can have a daily limit and a bedtime. It needs a free TMDB key. Lumos doesn't control what's inside other apps: in Netflix or Disney+, choose their kids' profile yourself." } },
       { "@type": "Question", "name": "Does Lumos replace or delete my TV's launcher?", "acceptedAnswer": { "@type": "Answer", "text": "No. Lumos never removes or disables the stock launcher. You can switch back or uninstall Lumos like any other app." } },
       { "@type": "Question", "name": "Why install with Lumos Setup?", "acceptedAnswer": { "@type": "Answer", "text": "On newer Android TVs, apps installed straight from a downloaded file can't turn on the Home button. Lumos Setup installs Lumos the way an app store does, so everything works." } },
-      { "@type": "Question", "name": "How is Lumos different from Projectivy Launcher or Plume?", "acceptedAnswer": { "@type": "Answer", "text": "Projectivy is the most customizable launcher and is on the Play Store. Plume is tiny, minimal and open source. Lumos is built around what you watch: recommendations computed on the TV, a page for every title, and extras for Stremio. Lumos is closed source and most of it sits behind a one-time upgrade." } },
+      { "@type": "Question", "name": "How is Lumos different from Projectivy Launcher or Plume?", "acceptedAnswer": { "@type": "Answer", "text": "Projectivy is the most customizable launcher and is on the Play Store. Plume is tiny, minimal and open source. Lumos is built around what you watch: recommendations computed on the TV, a page for every title, and extras for Stremio. Lumos is closed source and free, with a one-time upgrade for the recommendations and other extras." } },
       { "@type": "Question", "name": "Who makes Lumos?", "acceptedAnswer": { "@type": "Answer", "text": "One independent developer, with the help of AI coding tools. Every release is tested on a Google TV Streamer and a TCL TV before it ships." } },
       { "@type": "Question", "name": "How do updates work?", "acceptedAnswer": { "@type": "Answer", "text": "Open Settings, Help and backup, Check for updates. Lumos downloads the release from GitHub and installs it already optimized for your TV." } }
     ]
@@ -1151,7 +1160,7 @@
           <details><summary>Does Lumos have profiles and parental controls?</summary><p>Yes, both in the free version. Each person can have a profile with their own Continue watching, settings, language and PIN. Personal recommendations are part of Maxima. A child's profile shows only what suits the age you choose, opens only the apps you allow, and can have a daily limit and a bedtime. It needs a free TMDB key. Lumos doesn't control what's inside other apps: in Netflix or Disney+, choose their kids' profile yourself.</p></details>
           <details><summary>Does Lumos replace or delete my TV's launcher?</summary><p>No. Lumos never removes or disables the stock launcher. You can switch back or uninstall Lumos like any other app.</p></details>
           <details><summary>Why install with Lumos Setup?</summary><p>On newer Android TVs, apps installed straight from a downloaded file can't turn on the Home button. Lumos Setup installs Lumos the way an app store does, so everything works. It's tiny, does nothing in the background, and you can uninstall it afterwards. Installed Lumos from the file already? Open Settings › Home screen › Home button opens Lumos, and it walks you through a one-minute reinstall that keeps your settings.</p></details>
-          <details><summary>How is Lumos different from Projectivy or Plume?</summary><p>Projectivy is the most customizable launcher and it's on the Play Store. Plume is tiny, minimal and open source. Lumos is built around what you watch: recommendations computed on the TV, a page for every title, and extras for Stremio. Lumos is closed source and most of it sits behind a one-time upgrade. The <a href="compare/">comparison page</a> has the details, including where the others are better.</p></details>
+          <details><summary>How is Lumos different from Projectivy or Plume?</summary><p>Projectivy is the most customizable launcher and it's on the Play Store. Plume is tiny, minimal and open source. Lumos is built around what you watch: recommendations computed on the TV, a page for every title, and extras for Stremio. Lumos is closed source and free, with a one-time upgrade for the recommendations and other extras. The <a href="compare/">comparison page</a> has the details, including where the others are better.</p></details>
           <details><summary>Who makes Lumos?</summary><p>One independent developer, with the help of AI coding tools. I test every release on real TVs before it ships. If something is broken on yours, <a href="https://github.com/lumos-tv/lumos/issues/new/choose">tell me</a>.</p></details>
           <details><summary>How do updates work?</summary><p>Open Settings › Help and backup › Check for updates. Lumos downloads the release from GitHub and installs it already optimized for your TV.</p></details>
           <details><summary>Found a bug or have an idea?</summary><p>Open <b>Settings › Help and backup › Report a problem</b> on your TV and scan the code with your phone. Write what happened and send it as an email: your TV, its Lumos version and the technical log are already in it, and you need no account. If you prefer GitHub, <a href="https://github.com/lumos-tv/lumos/issues/new/choose">open an issue</a> there: pick <b>Bug report</b> or <b>Feature request</b> and the form asks for what I need. You can also <a href="https://github.com/lumos-tv/lumos/issues">browse what others reported</a> and add a 👍 to the ones you want fixed first.</p></details>
@@ -1167,11 +1176,14 @@
         </div>
         <div class="reads">
           <a href="compare/projectivy-launcher/"><b>Lumos vs Projectivy Launcher</b><span>Customization against recommendations</span></a>
-          <a href="compare/plume-launcher/"><b>Lumos vs Plume Launcher</b><span>A 0.5 MB launcher against a full one</span></a>
+          <a href="compare/plume-launcher/"><b>Lumos vs Plume Launcher</b><span>A 0.6 MB launcher against a full one</span></a>
+          <a href="compare/monet-launcher/"><b>Lumos vs Monet Launcher</b><span>Widgets and wallpapers against films and series</span></a>
           <a href="compare/google-tv-home/"><b>Lumos vs the Google TV home screen</b><span>What you gain and what you give up</span></a>
+          <a href="guides/best-android-tv-launchers/"><b>The best Android TV launchers compared</b><span>Nine of them, and who each one is for</span></a>
           <a href="guides/remove-google-tv-ads/"><b>How to remove ads from the Google TV home screen</b><span>Apps-only mode, or a different launcher</span></a>
           <a href="guides/android-tv-home-button-launcher/"><b>Why the Home button ignores your new launcher</b><span>Restricted settings on Android 13 and newer</span></a>
           <a href="guides/stremio-android-tv-home-screen/"><b>Stremio on your TV's home screen</b><span>Continue watching, skip intro, and one-press play with the upgrade</span></a>
+          <a href="guides/skip-intro-stremio-android-tv/"><b>How to skip intros in Stremio on your TV</b><span>Stremio's own button, or a free one in four steps</span></a>
           <a href="guides/android-tv-kids-profile/"><b>A kids' profile with a time limit on Android TV</b><span>Google TV's own one, and the one in Lumos</span></a>
           <a href="guides/android-tv-profiles/"><b>A profile for each person on the same TV</b><span>Separate history, even with one Stremio account</span></a>
           <a href="guides/stremio-subtitles-out-of-sync/"><b>Subtitles out of sync in Stremio</b><span>Why it happens and four ways to fix it</span></a>

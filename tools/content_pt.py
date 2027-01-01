@@ -5,13 +5,13 @@ Names the app shows (Continuar assistindo, Pular abertura, Escolher juntos…) f
 app's own translation table. {root} is the Portuguese home page, {site} the top of the site.
 """
 import features
-from site_common import ISSUES, collector
+from site_common import ISSUES, UPDATED_ON, collector
 
 LANG = "pt"            # folder: docs/pt/
 HTML_LANG = "pt-BR"    # <html lang>, hreflang, JSON-LD inLanguage
 NAME = "Português"
 UPDATED_TEXT = "dezembro de 2026"
-UPDATED_ON_TEXT = {"compare/monet-launcher/": "janeiro de 2027"}
+UPDATED_ON_TEXT = {k: "janeiro de 2027" for k in UPDATED_ON}
 
 UI = {
     "home_aria": "Página inicial do Lumos",
@@ -28,7 +28,6 @@ UI = {
     "releases": "Versões",
     "privacy": "Privacidade",
     "lang_aria": "Idioma",
-    "author": "O desenvolvedor do Lumos",
     "owner": "O Lumos foi criado por Lumos e é de sua propriedade.",
     "legal": "O Lumos é um projeto independente. Projectivy Launcher, Plume Launcher, Stremio, Nuvio, Trakt e Simkl pertencem aos seus donos e não têm afiliação com o Lumos. Android TV e Google TV são marcas registradas da Google LLC.",
 }
@@ -43,7 +42,7 @@ GET = """
 
 CORRECTIONS = (
     '<div class="note"><p>Eu faço o Lumos, então leia com isso em mente. Conferi as informações sobre os outros '
-    'launchers em ' + UPDATED_TEXT + '. Se algo aqui estiver errado ou desatualizado, '
+    'launchers em ' + UPDATED_ON_TEXT["compare/"] + '. Se algo aqui estiver errado ou desatualizado, '
     '<a href="' + ISSUES + '">me avise</a> e eu corrijo.</p></div>'
 )
 
@@ -76,7 +75,7 @@ page(
 <h2>Em resumo</h2>
 <ul>
   <li><b>Projectivy Launcher</b> é a escolha se você quer personalizar tudo: papéis de parede, ícones, categorias, entradas HDMI. Está na Play Store e quase tudo é grátis.</li>
-  <li><b>Plume Launcher</b> é a escolha se você quer algo minúsculo e de código aberto que mostre seus apps e seu próximo episódio, e mais nada.</li>
+  <li><b>Plume Launcher</b> é a escolha se você quer algo minúsculo e de código aberto, com seus apps, o que você estava assistindo e bons papéis de parede. Está na Play Store.</li>
   <li><b>Monet Launcher</b> é para você se quer widgets, seu próprio papel de parede e perfis. É grátis e está na Play Store.</li>
   <li><b>Lumos</b> é para quem quer que a tela inicial gire em torno de filmes e séries: recomendações, uma página para cada título e extras para o Stremio. Tem código fechado. É grátis, com um upgrade de pagamento único para as recomendações e outros extras.</li>
   <li><b>A tela inicial do Google TV</b> continua sendo a opção mais simples se os anúncios não incomodam você ou se você já usa o perfil infantil dele.</li>
@@ -88,13 +87,13 @@ page(
 <tbody>
 <tr><th>Preço</th><td>Grátis. Upgrade opcional de US$ 9,99, pagamento único.</td><td>Grátis. Premium opcional de pagamento único.</td><td>Grátis.</td><td>Incluída na TV.</td></tr>
 <tr><th>Anúncios na tela inicial</th><td>Nenhum.</td><td>Nenhum.</td><td>Nenhum.</td><td>Sim: títulos patrocinados e promoções.</td></tr>
-<tr><th>Onde conseguir</th><td>Um arquivo que você baixa na TV.</td><td>Google Play Store.</td><td>Um arquivo que você baixa. Há uma versão para a Play Store em testes.</td><td>Já vem instalada.</td></tr>
+<tr><th>Onde conseguir</th><td>Um arquivo que você baixa na TV.</td><td>Google Play Store.</td><td>Google Play Store, ou um arquivo que você baixa.</td><td>Já vem instalada.</td></tr>
 <tr><th>Código aberto</th><td>Não.</td><td>Não.</td><td>Sim (GPL).</td><td>Não.</td></tr>
 <tr><th>Ideia principal</th><td>Filmes e séries primeiro, apps depois.</td><td>Apps primeiro, com muita personalização.</td><td>Seus apps e seu próximo episódio, o mais leve possível.</td><td>As recomendações do Google entre os seus serviços.</td></tr>
 <tr><th>Recomendações</th><td>Calculadas na TV a partir do que você assiste.</td><td>Mostra as fileiras que seus apps publicam.</td><td>Nenhuma.</td><td>Da sua conta do Google.</td></tr>
 <tr><th>Continuar assistindo</th><td>Do Stremio, do Trakt e do Simkl, além dos apps que compartilham, como Netflix e Disney+, reunidos em uma só fileira.</td><td>Dos apps que publicam no Android TV.</td><td>Dos apps que publicam no Android TV.</td><td>Dos apps que publicam no Android TV.</td></tr>
 <tr><th>Stremio</th><td>Pular abertura e resumo, próximo episódio. Reprodução em um toque e legendas sincronizadas com o upgrade.</td><td>Abre como um app.</td><td>Abre como um app e mostra o Continuar assistindo dele.</td><td>Abre como um app.</td></tr>
-<tr><th>Personalização</th><td>As fileiras e a ordem delas, apps fixados.</td><td>A maior entre todos os launchers.</td><td>Muito pouca, de propósito.</td><td>Muito pouca.</td></tr>
+<tr><th>Personalização</th><td>As fileiras e a ordem delas, apps fixados.</td><td>A maior entre todos os launchers.</td><td>Papéis de parede, ícones e tamanho dos blocos.</td><td>Muito pouca.</td></tr>
 <tr><th>Idiomas</th><td>Inglês, espanhol e português do Brasil.</td><td>Muitos.</td><td>Vários.</td><td>Muitos.</td></tr>
 </tbody></table></div>
 
@@ -102,7 +101,7 @@ page(
 <div class="list">
   <a href="projectivy-launcher/"><b>Lumos vs. Projectivy Launcher</b><span>Personalização contra recomendações</span></a>
   <a href="monet-launcher/"><b>Lumos vs. Monet Launcher</b><span>Widgets e papéis de parede frente a filmes e séries</span></a>
-  <a href="plume-launcher/"><b>Lumos vs. Plume Launcher</b><span>Um launcher de 0,5 MB contra um completo</span></a>
+  <a href="plume-launcher/"><b>Lumos vs. Plume Launcher</b><span>Um launcher de 0,6 MB contra um completo</span></a>
   <a href="google-tv-home/"><b>Lumos vs. a tela inicial do Google TV</b><span>O que você ganha e do que abre mão</span></a>
 </div>
 """,
@@ -112,7 +111,7 @@ page(
 # --------------------------------------------------------------------------- projectivy
 page(
     "compare/projectivy-launcher/",
-    "Lumos vs. Projectivy Launcher: qual launcher de Android TV combina com você",
+    "Lumos vs. Projectivy Launcher: uma alternativa para filmes e séries",
     "Lumos vs. Projectivy Launcher",
     "O Projectivy Launcher é o launcher mais personalizável para Android TV. O Lumos é feito em torno de recomendações e do Stremio. Veja como eles se diferenciam e quando o Projectivy é a melhor escolha.",
     """
@@ -168,7 +167,7 @@ page(
 # --------------------------------------------------------------------------- monet
 page(
     "compare/monet-launcher/",
-    "Lumos vs. Monet Launcher: duas telas iniciais com perfis para Android TV",
+    "Lumos vs. Monet Launcher: dois launchers com perfis para Android TV",
     "Lumos vs. Monet Launcher",
     "Monet e Lumos são launchers grátis para Android TV, com perfis e uma tela inicial cheia de cor. O Monet gira em torno de widgets e papéis de parede; o Lumos, de filmes, séries e Stremio.",
     """
@@ -223,13 +222,14 @@ page(
     "compare/plume-launcher/",
     "Lumos vs. Plume Launcher: um launcher pequeno ou um completo",
     "Lumos vs. Plume Launcher",
-    "O Plume Launcher é um launcher de código aberto de 0,5 MB que mostra seus apps e seu próximo episódio. O Lumos acrescenta recomendações, páginas de títulos e reprodução pelo Stremio. Veja quando cada um faz sentido.",
+    "O Plume é um launcher de código aberto de 0,6 MB com seus apps e o Continuar assistindo. O Lumos acrescenta recomendações, páginas de títulos e extras para o Stremio.",
     """
 <p class="lede">O Plume e o Lumos partem da mesma reclamação: a tela inicial do Google TV está cheia de coisas que você não pediu. Eles respondem de jeitos opostos. O Plume tira quase tudo. O Lumos troca por um catálogo próprio.</p>
 """ + CORRECTIONS + """
 <h2>Escolha o Plume se</h2>
 <ul>
-  <li>Você quer o launcher mais leve que existe. O Plume tem cerca de meio megabyte.</li>
+  <li>Você quer o launcher mais leve que existe. O Plume tem cerca de 0,6 MB.</li>
+  <li>Você quer instalar pela Play Store.</li>
   <li>Você faz questão de código aberto. O Plume é GPL e está no GitHub. O Lumos tem código fechado.</li>
   <li>Você só quer seus apps e uma fileira Continuar assistindo, e já sabe o que vai assistir.</li>
   <li>Você quer tudo grátis, sem nada para desbloquear.</li>
@@ -251,12 +251,14 @@ page(
 <tbody>
 <tr><th>Preço</th><td>Grátis. Upgrade opcional de US$ 9,99, pagamento único.</td><td>Grátis.</td></tr>
 <tr><th>Código-fonte</th><td>Fechado.</td><td>Aberto (GPL).</td></tr>
-<tr><th>Tamanho</th><td>Cerca de 12 MB.</td><td>Cerca de 0,5 MB.</td></tr>
-<tr><th>Tela inicial</th><td>A arte do título em foco, fileiras de filmes e séries, apps.</td><td>Seus apps favoritos e seu próximo episódio.</td></tr>
-<tr><th>Continuar assistindo</th><td>Lido das suas contas do Stremio, do Trakt e do Simkl, e dos apps que compartilham com a TV, como Netflix e Disney+.</td><td>Lido da lista Watch Next do próprio Android TV, que inclui Stremio e Nuvio.</td></tr>
+<tr><th>Tamanho</th><td>Cerca de 12 MB.</td><td>Cerca de 0,6 MB.</td></tr>
+<tr><th>Onde conseguir</th><td>Um arquivo que você baixa na TV.</td><td>Google Play Store, ou um arquivo que você baixa.</td></tr>
+<tr><th>Tela inicial</th><td>A arte do título em foco, fileiras de filmes e séries, apps.</td><td>Seus apps e o Continuar assistindo, sobre um papel de parede.</td></tr>
+<tr><th>Continuar assistindo</th><td>Lido das suas contas do Stremio, do Trakt e do Simkl, e dos apps que compartilham com a TV, como Netflix e Disney+.</td><td>Lido da lista Watch Next do próprio Android TV e das fileiras de apps como Stremio e Nuvio.</td></tr>
+<tr><th>Entradas HDMI</th><td>Sim, ao lado dos seus apps.</td><td>Sim, pela barra de cima.</td></tr>
 <tr><th>Recomendações e busca</th><td>Sim, as duas próprias.</td><td>Não.</td></tr>
-<tr><th>Uso de rede</th><td>Baixa imagens e avaliações, e fala com os serviços que você conecta.</td><td>Muito pouco.</td></tr>
-<tr><th>Botão Início no Android 13+</th><td>O Lumos Setup resolve. Não precisa de computador.</td><td>Precisa de uma permissão concedida via adb, ou da opção de permitir nas Configurações onde a TV tiver.</td></tr>
+<tr><th>Uso de rede</th><td>Baixa imagens e avaliações, e fala com os serviços que você conecta.</td><td>Só para o que você ativa, como os papéis de parede online.</td></tr>
+<tr><th>Botão Início no Android 13+</th><td>O Lumos Setup resolve. Não precisa de computador.</td><td>Pela Play Store, você ativa e funciona. O arquivo baixado precisa de mais uma permissão.</td></tr>
 <tr><th>Idiomas</th><td>Inglês, espanhol e português do Brasil.</td><td>Vários, incluindo espanhol.</td></tr>
 </tbody></table></div>
 
@@ -267,8 +269,8 @@ page(
     [("Comparar", "compare/"), ("Plume Launcher", None)],
     faq=[
         ("O Plume Launcher é de código aberto?", "Sim. O Plume Launcher é distribuído sob a GPL e o código está no GitHub. O Lumos tem código fechado."),
-        ("Qual é mais leve, o Plume ou o Lumos?", "O Plume. Ele tem cerca de 0,5 MB e desenha muito pouco. O Lumos tem cerca de 12 MB e mostra imagens, trailers e recomendações."),
-        ("O Plume mostra o Continuar assistindo do Stremio?", "Sim, pela lista Watch Next do Android TV. O Lumos lê da sua conta do Stremio e também pode iniciar o stream e mostrar Pular abertura."),
+        ("Qual é mais leve, o Plume ou o Lumos?", "O Plume. Ele tem cerca de 0,6 MB e desenha muito pouco. O Lumos tem cerca de 12 MB e mostra imagens, trailers e recomendações."),
+        ("O Plume mostra o Continuar assistindo do Stremio?", "Sim, pela lista Watch Next do Android TV e pelas fileiras que o Stremio publica. O Lumos lê da sua conta do Stremio e também pode iniciar o stream e mostrar Pular abertura."),
     ],
 )
 
@@ -328,12 +330,12 @@ page(
   <a href="remove-google-tv-ads/"><b>Como remover os anúncios da tela inicial do Google TV</b><span>O modo Somente apps, ou um launcher diferente</span></a>
   <a href="android-tv-home-button-launcher/"><b>Por que o botão Início ignora seu novo launcher</b><span>As configurações restritas no Android 13 e nos mais novos, e três jeitos de contornar</span></a>
   <a href="stremio-android-tv-home-screen/"><b>Stremio na tela inicial da sua TV</b><span>Continuar assistindo, pular abertura e, com a versão paga, reprodução em um toque</span></a>
-  <a href="skip-intro-stremio-android-tv/"><b>Como pular aberturas no Stremio na sua TV</b><span>Grátis, em quatro passos, e por que o botão às vezes não aparece</span></a>
+  <a href="skip-intro-stremio-android-tv/"><b>Como pular aberturas no Stremio na sua TV</b><span>O botão do Stremio, ou um grátis em quatro passos</span></a>
   <a href="stremio-subtitles-out-of-sync/"><b>Legendas fora de sincronia no Stremio</b><span>Por que acontece e quatro jeitos de resolver</span></a>
   <a href="android-tv-kids-profile/"><b>Um perfil infantil com limite de tempo no Android TV</b><span>O que vem no Google TV e o do Lumos</span></a>
   <a href="android-tv-profiles/"><b>Um perfil para cada pessoa na mesma TV</b><span>Histórico separado, mesmo com uma só conta do Stremio</span></a>
   <a href="hdmi-inputs-android-tv-home-screen/"><b>As entradas HDMI na tela inicial da TV</b><span>Abra o console como mais um app</span></a>
-  <a href="best-android-tv-launchers/"><b>Launchers para Android TV comparados</b><span>Sete, e para quem é cada um</span></a>
+  <a href="best-android-tv-launchers/"><b>Os melhores launchers para Android TV</b><span>Nove comparados, e para quem é cada um</span></a>
 </div>
 <h2>Comparações</h2>
 <div class="list">
@@ -376,7 +378,7 @@ page(
 <p>Três que valem uma olhada:</p>
 <ul>
   <li><b>Projectivy Launcher.</b> Está na Play Store, é quase todo grátis e muito personalizável. Uma boa escolha para começar.</li>
-  <li><b>Plume Launcher.</b> De código aberto e com cerca de meio megabyte. Mostra seus apps e seu próximo episódio.</li>
+  <li><b>Plume Launcher.</b> Na Play Store, de código aberto e com cerca de 0,6 MB. Mostra seus apps e o que você estava assistindo.</li>
   <li><b>Lumos.</b> O que eu faço. Mostra recomendações calculadas na TV e tem extras para o Stremio. É grátis, com um upgrade opcional de pagamento único.</li>
 </ul>
 <p>A <a href="{root}compare/">página de comparação</a> coloca os três lado a lado.</p>
@@ -448,14 +450,14 @@ page(
 # --------------------------------------------------------------------------- stremio
 page(
     "guides/stremio-android-tv-home-screen/",
-    "Como ter o Stremio na tela inicial da sua TV, com Continuar assistindo",
+    "Stremio na tela inicial da sua TV, com Continuar assistindo",
     "Stremio na tela inicial da sua TV",
     "Coloque o Continuar assistindo do Stremio na tela inicial do Android TV ou Google TV e pule aberturas. Como funciona com o Lumos e onde ele deixa a desejar.",
     """
-<p class="lede">O Stremio na TV é bom para encontrar coisas e nem tanto para a rotina do dia a dia. Para continuar uma série você abre o app, procura a série, escolhe o episódio, escolhe um stream e espera. Esta página explica como encurtar isso, e como o Lumos faz.</p>
+<p class="lede">Há dois jeitos de ver o Continuar assistindo do Stremio na tela inicial da TV: com um launcher que lê a lista que o Android TV guarda para todos os apps, ou com um que lê sua conta do Stremio. O Lumos, que eu faço, usa o segundo. Aqui você vê como os dois funcionam, e como chegar ao seu episódio em menos passos.</p>
 
 <h2>Continuar assistindo na tela inicial</h2>
-<p>Há dois jeitos de levar isso para lá.</p>
+<p>A diferença é de onde vem a lista.</p>
 <ul>
   <li><b>Pelo Android TV.</b> Os apps podem publicar o que você estava assistindo em uma lista do sistema chamada Watch Next. Um launcher que lê essa lista, como o Plume ou a tela inicial do Google TV, mostra o que o app tiver publicado.</li>
   <li><b>Pela sua conta do Stremio.</b> O Lumos entra no Stremio com um código pelo celular e lê sua biblioteca diretamente. Aí ele mostra o mesmo Continuar assistindo que você vê dentro do Stremio, com o progresso, em qualquer TV em que você tenha entrado.</li>
@@ -476,9 +478,9 @@ page(
   <li>O Lumos lê a posição da reprodução pelos controles de mídia do Android. É por isso que ele pede acesso a notificações.</li>
   <li>Quando você aperta Pular, ele avança o player do Stremio até o fim da abertura.</li>
 </ul>
-<p>O limite é a cobertura. Séries populares estão bem cobertas e as menos conhecidas muitas vezes não. Quando não há marcação de tempo, nenhum botão aparece.</p>
+<p>O limite é a cobertura. Em janeiro de 2027 procurei 86 episódios de séries populares, e 75 tinham os tempos da abertura. Quando não há marcação de tempo, nenhum botão aparece.</p>
 
-<p>Esta parte é grátis. O guia para <a href="{root}guides/skip-intro-stremio-android-tv/">pular aberturas no Stremio</a> tem os passos.</p>
+<p>Esta parte é grátis. O Stremio também tem um botão próprio de pular, para quem paga o plano Supporter. O guia para <a href="{root}guides/skip-intro-stremio-android-tv/">pular aberturas no Stremio</a> tem os passos.</p>
 
 <h2>Stremio Origin e Nuvio</h2>
 <p>O Lumos também funciona com os dois clientes alternativos, com diferenças.</p>
@@ -497,7 +499,7 @@ page(
     [("Guias", "guides/"), ("Stremio na tela inicial", None)],
     faq=[
         ("Como coloco o Continuar assistindo do Stremio na tela inicial do Google TV?", "Use um launcher que mostre. Launchers como o Plume leem a lista Watch Next do Android TV. O Lumos entra na sua conta do Stremio e mostra diretamente o Continuar assistindo da sua biblioteca, reunido com o Trakt e o Simkl se você usa esses serviços."),
-        ("Dá para pular aberturas no Stremio no Android TV?", "Com o Lumos, sim, nos episódios cobertos pelos bancos de dados de aberturas da comunidade. O Lumos mostra um botão Pular sobre o player do Stremio e avança até depois da abertura. É grátis e funciona também sobre o Stremio Origin e o Nuvio."),
+        ("Dá para pular aberturas no Stremio no Android TV?", "Sim. O Stremio tem o seu próprio Pular abertura para quem paga o plano Supporter. O Lumos adiciona um grátis nos episódios cobertos por bancos de dados da comunidade: mostra um botão Pular sobre o player do Stremio e avança até depois da abertura. Funciona também sobre o Stremio Origin e o Nuvio."),
         ("O Lumos fornece streams ou addons?", "Não. O Lumos usa os addons já instalados na sua conta do Stremio e reproduz pelo Stremio, pelo Stremio Origin ou pelo Nuvio."),
     ],
 )
@@ -505,20 +507,25 @@ page(
 # --------------------------------------------------------------------------- skip intro
 page(
     "guides/skip-intro-stremio-android-tv/",
-    "Como pular aberturas no Stremio no Android TV e Google TV (grátis)",
+    "Como pular aberturas no Stremio no Android TV e Google TV",
     "Como pular aberturas no Stremio na sua TV",
-    "Adicione Pular abertura, Pular resumo e Próximo episódio ao Stremio no Android TV ou Google TV, de graça. Como configurar, com quais players funciona e por que o botão às vezes não aparece.",
+    "Dois jeitos de ter o botão Pular abertura no Stremio na TV: o do Stremio, para quem paga o plano, ou o Lumos, grátis. Como configurar e quantos episódios ele cobre.",
     """
-<p class="lede">A Netflix tem um botão para pular a abertura. No app do Stremio na TV, você fica apertando Direita até a música acabar. O Lumos, a tela inicial que eu faço, adiciona esse botão sobre o player do Stremio. Essa parte do Lumos é grátis, sem um teste que acaba.</p>
+<p class="lede">Há dois jeitos de pular as aberturas no Stremio na TV. O Stremio tem um botão próprio para quem paga o plano Supporter. O Lumos, a tela inicial que eu faço, adiciona um grátis sobre o player do Stremio, sem um teste que acaba.</p>
 
-<h2>Como configurar</h2>
+<h2>O botão do Stremio</h2>
+<p>O Stremio lançou o <a href="https://blog.stremio.com/stremio-supporters-a-way-to-sustain-our-development/">plano Supporter</a> em junho de 2026, e Pular abertura é um dos recursos dele. O Stremio os chama de experimentais e diz que este funciona em todos os seus apps. Se você já apoia o Stremio, teste esse primeiro. Sem o plano, você fica apertando Direita até a música acabar.</p>
+
+<h2>O botão grátis do Lumos</h2>
 <ol>
   <li>Instale o Lumos na TV: abra o app <b>Downloader</b>, digite <b class="code">5170614</b> e aperte <b>Instalar o Lumos</b> no Lumos Setup.</li>
   <li>Ative o <b>botão Início</b> quando o Lumos pedir. A mesma permissão do Android deixa ele desenhar o botão de pular sobre o player.</li>
   <li>Permita o <b>Acesso a notificações</b>. O Android só informa a posição da reprodução a apps com essa permissão. O Lumos a usa para saber em que segundo do episódio você está, não para ler suas notificações.</li>
   <li>Assista a um episódio no Stremio. Quando a abertura começa, o botão <b>Pular abertura</b> aparece sobre o vídeo. Aperte OK para pular na hora, ou espere cinco segundos e o Lumos pula por você. Aperte Voltar para ver a abertura.</li>
 </ol>
-<p>Pulou sem querer? Desfazer fica alguns segundos na tela. Se só quer pular quando apertar OK, escolha <b>Mostrar um botão</b> para a abertura nas Configurações do Lumos.</p>
+<figure><img src="{site}assets/v3/skip-intro-960.webp" alt="O botão Pular abertura sobre um episódio, com um anel que conta cinco segundos" width="960" height="540" loading="lazy" /><figcaption>O botão sobre o vídeo fica assim. O anel conta os cinco segundos. É uma recriação, não uma foto de uma TV.</figcaption></figure>
+
+<p>Pulou sem querer? <b>Desfazer</b> fica alguns segundos na tela. Se só quer pular quando apertar OK, escolha <b>Mostrar um botão</b> para a abertura nas Configurações do Lumos.</p>
 
 <h2>Com quais players funciona</h2>
 <ul>
@@ -526,12 +533,15 @@ page(
   <li><b>Stremio Origin</b>, no que você inicia pelo Lumos, depois de usar <b>Conectar o Stremio Origin</b> nas Configurações do Lumos.</li>
   <li><b>Nuvio</b>.</li>
 </ul>
-<p>O Origin e o Nuvio podem mostrar um botão de pular próprio. Se aparecerem dois, desative um.</p>
+<p>O Stremio com o plano Supporter, o Origin e o Nuvio podem mostrar um botão de pular próprio. Se aparecerem dois, desative um.</p>
+
+<h2>Quantos episódios estão cobertos</h2>
+<p>Em 1º de janeiro de 2027 procurei 86 episódios de 50 das séries mais populares do catálogo do Stremio: o segundo da primeira temporada e o segundo da última. <b>75 dos 86 tinham os tempos da abertura</b>, ou 87%, e 66 tinham em mais de um banco de dados. Alguns dos outros 11 talvez nem tenham abertura.</p>
 
 <h2>Por que o botão não aparece</h2>
 <p>O Lumos precisa saber onde a abertura começa e termina. Os tempos vêm do TheIntroDB, do IntroDB e do SkipDB, que as pessoas preenchem à mão. Se o botão não aparece, quase sempre é por um destes motivos:</p>
 <ul>
-  <li><b>Ninguém adicionou esse episódio ainda.</b> Séries populares estão bem cobertas e as menos conhecidas muitas vezes não.</li>
+  <li><b>Ninguém adicionou esse episódio ainda.</b> Acontece mais com as séries menos conhecidas.</li>
   <li><b>O Stremio está reproduzindo em outro app.</b> O botão não aparece sobre um player externo como VLC, MX Player ou Just Player. Escolha o player do próprio Stremio nas configurações dele.</li>
   <li><b>Alguma permissão está desativada.</b> Algumas TVs as desativam depois de uma atualização. Confira no Lumos se o botão Início e o acesso a notificações estão ativados.</li>
 </ul>
@@ -545,7 +555,7 @@ page(
 """,
     [("Guias", "guides/"), ("Pular aberturas no Stremio", None)],
     faq=[
-        ("Dá para pular aberturas no Stremio no Android TV?", "Sim. O Lumos, um app grátis para Android TV e Google TV, mostra um botão Pular abertura sobre o player do Stremio nos episódios cobertos por bancos de dados da comunidade."),
+        ("Dá para pular aberturas no Stremio no Android TV?", "Sim, de dois jeitos. O Stremio tem o seu próprio Pular abertura para quem paga o plano Supporter. O Lumos, um app grátis para Android TV e Google TV, mostra um botão Pular abertura sobre o player do Stremio nos episódios cobertos por bancos de dados da comunidade."),
         ("Pular abertura é grátis no Lumos?", "Sim. Pular aberturas, resumos e créditos faz parte da versão grátis. O upgrade de US$ 9,99, pago uma única vez, é para as recomendações, o Descobrir e o Instant Play."),
         ("Funciona com VLC ou MX Player?", "Não. O botão aparece sobre os players próprios do Stremio, do Stremio Origin e do Nuvio, não sobre um player externo."),
     ],
@@ -617,7 +627,7 @@ page(
 # --------------------------------------------------------------------------- profiles
 page(
     "guides/android-tv-profiles/",
-    "Perfis separados no Android TV: histórico e recomendações para cada pessoa",
+    "Perfis no Android TV: histórico separado para cada pessoa",
     "Um perfil para cada pessoa na mesma TV",
     "Como separar o Continuar assistindo e as recomendações de cada pessoa em um só Android TV ou Google TV, mesmo quando todos dividem uma conta do Stremio. Grátis no Lumos.",
     """
@@ -671,7 +681,7 @@ page(
 # --------------------------------------------------------------------------- subtitles
 page(
     "guides/stremio-subtitles-out-of-sync/",
-    "Legendas fora de sincronia no Stremio no Android TV: por que acontece e como resolver",
+    "Legendas fora de sincronia no Stremio no Android TV: como resolver",
     "Legendas fora de sincronia no Stremio na sua TV",
     "Por que as legendas ficam adiantadas ou atrasadas no Stremio no Android TV e no Google TV, e quatro jeitos de resolver: outra legenda, o atraso, a sincronização do Stremio e o Lumos.",
     """
@@ -727,7 +737,7 @@ page(
 # --------------------------------------------------------------------------- hdmi
 page(
     "guides/hdmi-inputs-android-tv-home-screen/",
-    "Entradas HDMI na tela inicial do Android TV: abra o console como um app",
+    "Entradas HDMI na tela inicial do Android TV: abra como apps",
     "As entradas HDMI na tela inicial da sua TV",
     "Como trocar de entrada HDMI no Android TV e no Google TV, e como colocar seu console ou decodificador na tela inicial como mais um app, de graça, com o Lumos ou o Projectivy.",
     """
@@ -768,24 +778,26 @@ page(
 # --------------------------------------------------------------------------- best launchers
 page(
     "guides/best-android-tv-launchers/",
-    "Os melhores launchers para Android TV e Google TV: qual escolher",
-    "Launchers para Android TV, e para quem é cada um",
-    "Projectivy, Monet, AT4K, Arc, FLauncher, Plume e Lumos: em que cada launcher para Android TV e Google TV é bom, quanto custa e o que acontece com o botão Início.",
+    "Os melhores launchers para Android TV em 2027: nove comparados",
+    "Os melhores launchers para Android TV, e para quem é cada um",
+    "Nove launchers para Android TV e Google TV: em que cada um é bom, quanto custa, onde conseguir e quando foi atualizado. Escrito por quem faz um deles.",
     """
 <p class="lede">Não existe um melhor launcher, e sim um que combina com o seu jeito de usar a TV. Se quer uma resposta rápida: Projectivy se você gosta de personalizar, Plume se quer algo mínimo, e Lumos se assiste a quase tudo pelo Stremio.</p>
-<div class="note"><p>Eu faço o Lumos, o último da lista, então leia o que digo sobre ele com isso em mente. Este não é um teste prático dos sete. As informações vêm das páginas e análises indicadas no final, conferidas em dezembro de 2026.</p></div>
+<div class="note"><p>Eu faço o Lumos, o último da lista, então leia o que digo sobre ele com isso em mente. Não testei todos. As informações vêm das páginas e análises indicadas no final, conferidas em 1º de janeiro de 2027.</p></div>
 
 <h2>Lado a lado</h2>
-<div class="tbl"><table>
-<thead><tr><th></th><th>Bom para</th><th>Preço</th><th>Onde conseguir</th></tr></thead>
+<div class="tbl stack"><table>
+<thead><tr><th></th><th>Bom para</th><th>Preço</th><th>Onde conseguir</th><th>Última versão</th></tr></thead>
 <tbody>
-<tr><th>Projectivy</th><td>Personalizar tudo</td><td>Grátis, com um Premium pago opcional</td><td>Play Store</td></tr>
-<tr><th><a href="{root}compare/monet-launcher/">Monet</a></th><td>Widgets, perfis e fundos dinâmicos</td><td>Grátis, com um Premium opcional de pagamento único</td><td>Play Store</td></tr>
-<tr><th>AT4K</th><td>Uma grade de apps organizada</td><td>Grátis, com extras pagos</td><td>Play Store</td></tr>
-<tr><th>Arc</th><td>Um visual como o da Apple TV</td><td>Grátis, de código aberto</td><td>Um arquivo que você baixa</td></tr>
-<tr><th>FLauncher</th><td>Uma grade simples e leve</td><td>Grátis, de código aberto</td><td>Play Store</td></tr>
-<tr><th>Plume</th><td>Seus apps e seu próximo episódio, em meio megabyte</td><td>Grátis, de código aberto</td><td>Um arquivo que você baixa</td></tr>
-<tr><th>Lumos</th><td>Filmes, séries e Stremio</td><td>Grátis, com um upgrade opcional de US$ 9,99, pagamento único</td><td>Um arquivo que você baixa</td></tr>
+<tr><th><a href="{root}compare/projectivy-launcher/">Projectivy</a></th><td>Personalizar tudo</td><td data-l="Preço: ">grátis, com um Premium pago opcional</td><td data-l="Onde: ">Play Store</td><td data-l="Última versão: ">novembro de 2026</td></tr>
+<tr><th><a href="{root}compare/monet-launcher/">Monet</a></th><td>Widgets, perfis e fundos dinâmicos</td><td data-l="Preço: ">grátis, com um Premium opcional de pagamento único</td><td data-l="Onde: ">Play Store</td><td data-l="Última versão: ">dezembro de 2026</td></tr>
+<tr><th><a href="https://at4klauncher.com/">AT4K</a></th><td>Uma grade de apps organizada, como a de uma Apple TV</td><td data-l="Preço: ">grátis, com extras pagos</td><td data-l="Onde: ">Play Store</td><td data-l="Última versão: ">dezembro de 2026</td></tr>
+<tr><th><a href="https://github.com/meddouribadis/arclauncher">Arc</a></th><td>Papéis de parede e fotos que passam atrás dos apps</td><td data-l="Preço: ">grátis, de código aberto</td><td data-l="Onde: ">Play Store, ou um arquivo</td><td data-l="Última versão: ">novembro de 2026</td></tr>
+<tr><th><a href="https://github.com/LeanBitLab/LtvLauncher">LTvLauncher</a></th><td>Uma grade de apps com a previsão do tempo, que abre com o botão Início</td><td data-l="Preço: ">grátis, de código aberto</td><td data-l="Onde: ">um arquivo que você baixa</td><td data-l="Última versão: ">dezembro de 2026</td></tr>
+<tr><th><a href="https://kyulauncher.com/">Kyu</a></th><td>Um visual como o do Roku, fácil para quem não é de tecnologia</td><td data-l="Preço: ">grátis, com US$ 4 opcionais para temas</td><td data-l="Onde: ">Play Store</td><td data-l="Última versão: ">novembro de 2026</td></tr>
+<tr><th><a href="https://gitlab.com/flauncher/flauncher">FLauncher</a></th><td>A grade simples que deu origem ao LTvLauncher e ao Arc</td><td data-l="Preço: ">grátis, de código aberto</td><td data-l="Onde: ">Play Store</td><td data-l="Última versão: ">abril de 2023</td></tr>
+<tr><th><a href="{root}compare/plume-launcher/">Plume</a></th><td>Seus apps e o Continuar assistindo, em 0,6 MB</td><td data-l="Preço: ">grátis, de código aberto</td><td data-l="Onde: ">Play Store, ou um arquivo</td><td data-l="Última versão: ">novembro de 2026</td></tr>
+<tr><th><a href="{root}">Lumos</a></th><td>Filmes, séries e Stremio</td><td data-l="Preço: ">grátis, com um upgrade opcional de US$ 9,99, pagamento único</td><td data-l="Onde: ">um arquivo que você baixa</td><td data-l="Última versão: ">janeiro de 2027</td></tr>
 </tbody></table></div>
 
 <h2>Como escolher</h2>
@@ -793,8 +805,9 @@ page(
   <li><b>Você quer controlar cada detalhe.</b> Projectivy. Leva um tempo para configurar.</li>
   <li><b>Você quer widgets.</b> Monet.</li>
   <li><b>Várias pessoas dividem a TV.</b> O Monet e o Lumos têm perfis. No Lumos <a href="{root}guides/android-tv-profiles/">cada pessoa tem o seu histórico</a>, mesmo com uma só conta do Stremio.</li>
-  <li><b>Você só quer seus apps, organizados.</b> AT4K, Arc ou FLauncher. Antes de escolher o FLauncher, veja quando foi atualizado pela última vez.</li>
-  <li><b>Sua TV é lenta ou tem pouca memória.</b> Plume. Aqui o Lumos seria uma escolha ruim, porque usa mais memória que uma grade simples.</li>
+  <li><b>Você só quer seus apps, organizados.</b> AT4K, Arc ou LTvLauncher. O FLauncher continua em muitas listas, mas a última versão é de abril de 2023.</li>
+  <li><b>É para os seus pais.</b> Kyu. Nove apps grandes de cada vez e um menu simples.</li>
+  <li><b>Sua TV é lenta ou tem pouca memória.</b> Plume, ou a versão pequena do LTvLauncher. Aqui o Lumos seria uma escolha ruim, porque usa mais memória que uma grade simples.</li>
   <li><b>Você usa o Stremio quase todo dia.</b> Lumos. Ele coloca Continuar assistindo na tela inicial e adiciona Pular abertura ao player.</li>
   <li><b>Você tem filhos.</b> A tela inicial do Google tem um perfil infantil, e o Lumos também. <a href="{root}guides/android-tv-kids-profile/">Este guia</a> compara os dois.</li>
 </ul>
@@ -811,12 +824,12 @@ page(
 </ul>
 
 <h2>Fontes</h2>
-<p>Android Authority sobre o <a href="https://www.androidauthority.com/projectivy-launcher-android-tv-3684205/">Projectivy</a>, AVPasión sobre o <a href="https://www.avpasion.com/monet-launcher-google-tv-widgets-fondos-anuncio/">Monet</a>, o <a href="https://www.avpasion.com/at4k-launcher-cambia-tu-google-tv-menos-anuncios/">AT4K</a> e o <a href="https://www.avpasion.com/launcher-android-tv-mejor-google-tv-limpio-rapido/">Arc</a>, e a página do projeto <a href="https://gitlab.com/flauncher/flauncher">FLauncher</a>. Para ver o Plume e o Projectivy ao lado do Lumos, veja a <a href="{root}compare/">comparação</a>.</p>
+<p>Android Authority sobre o <a href="https://www.androidauthority.com/projectivy-launcher-android-tv-3684205/">Projectivy</a>, AVPasión sobre o <a href="https://www.avpasion.com/monet-launcher-google-tv-widgets-fondos-anuncio/">Monet</a>, o <a href="https://www.avpasion.com/at4k-launcher-cambia-tu-google-tv-menos-anuncios/">AT4K</a> e o <a href="https://www.avpasion.com/launcher-android-tv-mejor-google-tv-limpio-rapido/">Arc</a>, PCWorld sobre o <a href="https://www.pcworld.com/article/3197435/cant-stand-google-tv-make-it-look-like-roku-instead.html">Kyu</a>, e as páginas dos projetos <a href="https://github.com/spocky/miproja1">Projectivy</a>, <a href="https://github.com/Klevico/Monet-Launcher">Monet</a>, <a href="https://github.com/avadhesh18/at4k">AT4K</a>, <a href="https://github.com/meddouribadis/arclauncher">Arc</a>, <a href="https://github.com/LeanBitLab/LtvLauncher">LTvLauncher</a>, <a href="https://gitlab.com/flauncher/flauncher">FLauncher</a>, <a href="https://github.com/avadhesh18/Kyu-Launcher">Kyu</a> e <a href="https://github.com/aradhyas8/Plume_Launcher">Plume</a>. Para ver o Plume e o Projectivy ao lado do Lumos, veja a <a href="{root}compare/">comparação</a>.</p>
 """,
     [("Guias", "guides/"), ("Launchers para Android TV", None)],
     faq=[
         ("Qual é o melhor launcher para Android TV?", "Depende do que você quer. O Projectivy é o mais personalizável, o Plume é o menor e o Lumos é feito para quem assiste pelo Stremio."),
         ("Existe um launcher para Google TV sem anúncios?", "Sim. Os anúncios são da tela inicial do Google, então outro launcher, como Projectivy, Plume ou Lumos, não os mostra."),
-        ("Um launcher deixa a TV mais lenta?", "Um simples, como o Plume ou o FLauncher, usa muito pouco. Os que têm imagens grandes, o Lumos incluído, usam mais memória."),
+        ("Um launcher deixa a TV mais lenta?", "Um simples, como o Plume ou o LTvLauncher, usa muito pouco. Os que têm imagens grandes, o Lumos incluído, usam mais memória."),
     ],
 )

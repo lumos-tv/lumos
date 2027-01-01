@@ -22,11 +22,12 @@ import content_en
 import content_es
 import content_pt
 import home_i18n
-from site_common import SETUP_DL, SITE, UPDATED, UPDATED_ON
+from site_common import PUBLISHED_FIRST, PUBLISHED_ON, SETUP_DL, SITE, UPDATED, UPDATED_ON
 
 DOCS = pathlib.Path(__file__).resolve().parent.parent / "docs"
 LANGS = [content_en, content_es, content_pt]   # the first one is the default (x-default) and lives at docs/
 DEFAULT = LANGS[0]
+OWNER = "Lumos"   # the same name every page shows in its footer
 
 WORDMARK = (
     '<svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px;overflow:visible">'
@@ -63,6 +64,15 @@ def switcher(lang, path, site_root, indent="  "):
 
 
 # --------------------------------------------------------------------------- comparison and guide pages
+def page_picture(body):
+    """The picture a page is shared with: its first one, in full size, or Lumos's own when it has none."""
+    m = re.search(r'src="\{site\}(assets/v3/[\w-]+?)(-960)?\.webp"', body)
+    for name in ([m.group(1) + ".webp", m.group(1) + "-960.webp"] if m else []):
+        if (DOCS / name).exists():
+            return name
+    return "assets/v3/og-image.jpg"
+
+
 def render(lang, p):
     ui = lang.UI
     depth = p["path"].count("/")
@@ -70,6 +80,7 @@ def render(lang, p):
     site = root + ("" if lang is DEFAULT else "../")        # top of the site: assets and the APK
     home = SITE + prefix(lang)
     url = home + p["path"]
+    picture = SITE + page_picture(p["body"])
     crumbs_html = '<a href="%s">Lumos</a>' % root
     ld_items = [{"@type": "ListItem", "position": 1, "name": "Lumos", "item": home}]
     for i, (name, href) in enumerate(p["crumbs"], start=2):
@@ -82,10 +93,10 @@ def render(lang, p):
     ld = [
         {
             "@context": "https://schema.org", "@type": p["kind"], "headline": p["h1"], "description": p["desc"],
-            "url": url, "mainEntityOfPage": url, "dateModified": UPDATED_ON.get(p["path"], UPDATED), "datePublished": UPDATED_ON.get(p["path"], UPDATED), "inLanguage": lang.HTML_LANG,
-            "image": SITE + "assets/v3/og-image.jpg",
-            "author": {"@type": "Person", "name": ui["author"], "url": "https://github.com/lumos-tv"},
-            "publisher": {"@type": "Organization", "name": "Lumos", "url": home},
+            "url": url, "mainEntityOfPage": url, "dateModified": UPDATED_ON.get(p["path"], UPDATED), "datePublished": PUBLISHED_ON.get(p["path"], PUBLISHED_FIRST), "inLanguage": lang.HTML_LANG,
+            "image": picture,
+            "author": {"@type": "Person", "name": OWNER, "url": "https://github.com/lumos-tv"},
+            "publisher": {"@type": "Organization", "name": "Lumos", "url": SITE, "logo": SITE + "assets/lumos-mark.png", "sameAs": ["https://github.com/lumos-tv/lumos"]},
         },
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": ld_items},
     ]
@@ -119,7 +130,7 @@ def render(lang, p):
 <meta property="og:title" content="{esc(p['h1'])}" />
 <meta property="og:description" content="{esc(p['desc'])}" />
 <meta property="og:url" content="{url}" />
-<meta property="og:image" content="{SITE}assets/v3/og-image.jpg" />
+<meta property="og:image" content="{picture}" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" type="image/png" sizes="512x512" href="{site}assets/lumos-mark.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />

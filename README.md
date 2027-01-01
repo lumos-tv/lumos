@@ -24,7 +24,7 @@
 
 ## Why Lumos?
 
-Stock TV launchers bury what you watch under ads and sponsored rows. **Lumos** gives your TV a cinematic home screen that is only about you: full-bleed artwork, rows built around your taste, and everything you're watching in one place.
+**Lumos is a free, ad-free launcher (home screen) for Android TV and Google TV, built for people who watch films and series, with extras for Stremio.** Stock TV launchers bury what you watch under ads and sponsored rows. Lumos gives your TV a cinematic home screen that is only about you: full-bleed artwork, rows built around your taste, and everything you're watching in one place.
 
 - **No ads, ever.** No sponsored rows, no promos.
 - **No account, no tracking.** Your history and taste stay on your TV. The only thing counted is how many TVs use Lumos and on which plan, anonymously.
@@ -89,6 +89,16 @@ Stock TV launchers bury what you watch under ads and sponsored rows. **Lumos** g
 | And much more: your Watchlist tab, your addons' catalogs as rows, the quality before you play | | ✓ |
 
 No subscriptions. Every install starts with a 7-day Maxima trial, and a Maxima license covers up to two TVs. You unlock it from **Settings › Lumos Maxima** on the TV.
+
+## Guides
+
+- [How to skip intros in Stremio on Android TV](https://lumostv.app/guides/skip-intro-stremio-android-tv/)
+- [Stremio's Continue watching on your TV's home screen](https://lumostv.app/guides/stremio-android-tv-home-screen/)
+- [How to remove ads from the Google TV home screen](https://lumostv.app/guides/remove-google-tv-ads/)
+- [Why the Home button ignores your new launcher](https://lumostv.app/guides/android-tv-home-button-launcher/)
+- [The best Android TV launchers compared](https://lumostv.app/guides/best-android-tv-launchers/), and [Lumos next to Projectivy, Plume and Monet](https://lumostv.app/compare/)
+
+In Spanish: [lumostv.app/es](https://lumostv.app/es/). In Portuguese: [lumostv.app/pt](https://lumostv.app/pt/).
 
 ## Getting started
 
