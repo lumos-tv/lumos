@@ -86,6 +86,7 @@ Stock TV launchers bury what you watch under ads and sponsored rows. **Lumos** g
 | All of YouTube: recommendations, subscriptions, Shorts and every channel you choose, in its tab and on Home | | ✓ |
 | Trailers and YouTube videos behind Home | | ✓ |
 | Lumos Ambient, song lyrics and Wrapped | | ✓ |
+| And much more: your Watchlist tab, your addons' catalogs as rows, the quality before you play | | ✓ |
 
 No subscriptions. Every install starts with a 7-day Maxima trial, and a Maxima license covers up to two TVs. You unlock it from **Settings › Lumos Maxima** on the TV.
 
