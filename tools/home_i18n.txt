@@ -806,6 +806,10 @@ A tela inicial de uma criança no Lumos, com imagens grandes, fileiras para a id
 <b>YouTube</b>: los videos que dejaste a la mitad, y un canal que elijas
 <b>YouTube</b>: os vídeos que ficaram pela metade, e um canal que você escolher
 
+<b>And much more</b>: your addons' catalogs as rows, and the quality before you play
+<b>Y mucho más</b>: los catálogos de tus addons como filas, y la calidad antes de ver
+<b>E muito mais</b>: os catálogos dos seus addons como fileiras, e a qualidade antes de assistir
+
 <b>All of YouTube</b>: your recommendations, subscriptions, Shorts and channels
 <b>Todo YouTube</b>: tus recomendaciones, suscripciones, Shorts y canales
 <b>Todo o YouTube</b>: suas recomendações, inscrições, Shorts e canais
