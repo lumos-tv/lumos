@@ -27,7 +27,6 @@ from site_common import PUBLISHED_FIRST, PUBLISHED_ON, SETUP_DL, SITE, UPDATED, 
 DOCS = pathlib.Path(__file__).resolve().parent.parent / "docs"
 LANGS = [content_en, content_es, content_pt]   # the first one is the default (x-default) and lives at docs/
 DEFAULT = LANGS[0]
-OWNER = "Lumos"   # the same name every page shows in its footer
 
 WORDMARK = (
     '<svg width="13" height="35" viewBox="0 0 44 118" fill="none" aria-hidden="true" style="margin-top:-2px;overflow:visible">'
@@ -95,7 +94,7 @@ def render(lang, p):
             "@context": "https://schema.org", "@type": p["kind"], "headline": p["h1"], "description": p["desc"],
             "url": url, "mainEntityOfPage": url, "dateModified": UPDATED_ON.get(p["path"], UPDATED), "datePublished": PUBLISHED_ON.get(p["path"], PUBLISHED_FIRST), "inLanguage": lang.HTML_LANG,
             "image": picture,
-            "author": {"@type": "Person", "name": OWNER, "url": "https://github.com/lumos-tv"},
+            "author": {"@type": "Organization", "name": "Lumos", "url": "https://github.com/lumos-tv"},
             "publisher": {"@type": "Organization", "name": "Lumos", "url": SITE, "logo": SITE + "assets/lumos-mark.png", "sameAs": ["https://github.com/lumos-tv/lumos"]},
         },
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": ld_items},
@@ -169,7 +168,6 @@ def render(lang, p):
     <a href="https://github.com/lumos-tv/lumos">GitHub</a>
   </nav>
 {switcher(lang, p['path'], site)}
-  <p class="owner">{ui['owner']}</p>
   <p>{ui['legal']}</p>
 </footer>
 </body>

@@ -28,7 +28,6 @@ UI = {
     "releases": "Versões",
     "privacy": "Privacidade",
     "lang_aria": "Idioma",
-    "owner": "O Lumos foi criado por Lumos e é de sua propriedade.",
     "legal": "O Lumos é um projeto independente. Projectivy Launcher, Plume Launcher, Stremio, Nuvio, Trakt e Simkl pertencem aos seus donos e não têm afiliação com o Lumos. Android TV e Google TV são marcas registradas da Google LLC.",
 }
 
